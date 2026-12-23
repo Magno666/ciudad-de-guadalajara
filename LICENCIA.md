@@ -1,6 +1,6 @@
 # Licencia
 
-Copyright (c) 2026 Producciones Chafas. Todos los derechos reservados.
+Copyright (c) 2026 Producciones Chafas (https://produccioneschafas.com). Todos los derechos reservados.
 
 El código fuente, las escenas, el arte y el sonido propios de este repositorio
 se publican **solo para consulta**. No se concede ningún permiso para usarlos,

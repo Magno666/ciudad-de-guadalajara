@@ -4,7 +4,13 @@ Mundo abierto en 3D de la **Zona Metropolitana de Guadalajara** a escala real
 (calles, colonias, relieve, monumentos y Tren Ligero sacados de OpenStreetMap),
 hecho en **Godot 4.7** (GL Compatibility: corre en equipos modestos, web y Android).
 
-Juégalo en el navegador: https://ciudad.produccioneschafas.com
+## 🌐 [produccioneschafas.com](https://produccioneschafas.com)
+
+Hecho por **Producciones Chafas**. Ahí están este juego y los demás proyectos.
+
+🎮 **[Juega gratis en el navegador](https://ciudad.produccioneschafas.com)**
+
+![Ciudad de Guadalajara: Historias Tapatías](recursos/ui/titulo.png)
 
 ## Qué hay aquí
 
