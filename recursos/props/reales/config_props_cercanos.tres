@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="ConfigPropsCercanos" load_steps=17 format=3]
+
+[ext_resource type="Script" path="res://scripts/props/config_props_cercanos.gd" id="1"]
+[ext_resource type="ArrayMesh" path="res://recursos/props/reales/poste.res" id="2"]
+[ext_resource type="ArrayMesh" path="res://recursos/props/reales/semaforo.res" id="3"]
+[ext_resource type="ArrayMesh" path="res://recursos/props/reales/banca.res" id="4"]
+[ext_resource type="ArrayMesh" path="res://recursos/props/reales/tinaco.res" id="5"]
+[ext_resource type="ArrayMesh" path="res://recursos/props/reales/puesto.res" id="6"]
+[ext_resource type="ArrayMesh" path="res://recursos/props/reales/bote.res" id="7"]
+[ext_resource type="ArrayMesh" path="res://recursos/props/reales/poste_lejos.res" id="8"]
+[ext_resource type="ArrayMesh" path="res://recursos/props/reales/semaforo_lejos.res" id="9"]
+[ext_resource type="ArrayMesh" path="res://recursos/props/reales/banca_lejos.res" id="10"]
+[ext_resource type="ArrayMesh" path="res://recursos/props/reales/tinaco_lejos.res" id="11"]
+[ext_resource type="ArrayMesh" path="res://recursos/props/reales/puesto_lejos.res" id="12"]
+[ext_resource type="ArrayMesh" path="res://recursos/props/reales/bote_lejos.res" id="13"]
+[ext_resource type="ArrayMesh" path="res://recursos/props/reales/arbol.res" id="14"]
+[ext_resource type="Material" path="res://recursos/props/reales/props_material.tres" id="15"]
+[ext_resource type="Material" path="res://recursos/props/reales/props_material_lejos.tres" id="16"]
+
+[resource]
+script = ExtResource("1")
+mallas = {
+"banca": ExtResource("4"),
+"bote": ExtResource("7"),
+"poste": ExtResource("2"),
+"puesto": ExtResource("6"),
+"semaforo": ExtResource("3"),
+"tinaco": ExtResource("5")
+}
+mallas_lejos = {
+"arbol": ExtResource("14"),
+"banca": ExtResource("10"),
+"bote": ExtResource("13"),
+"poste": ExtResource("8"),
+"puesto": ExtResource("12"),
+"semaforo": ExtResource("9"),
+"tinaco": ExtResource("11")
+}
+radio = 60.0
+paso = 6.0
+materiales = Array[ShaderMaterial]([ExtResource("15"), ExtResource("16")])
+con_sombra = PackedStringArray("poste", "semaforo", "arbol", "puesto", "tinaco")

@@ -1,0 +1,143 @@
+[gd_resource type="Resource" script_class="ConfigTactil" load_steps=15 format=3]
+
+[ext_resource type="Script" path="res://scripts/celular/config_tactil.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/celular/boton_tactil.gd" id="2"]
+
+[sub_resource type="Resource" id="pie_atacar"]
+script = ExtResource("2")
+id = "atacar"
+texto = "Golpe"
+tipo = 0
+accion = "atacar"
+ancla = 0
+posicion = Vector2(0.17, 0.22)
+radio = 0.115
+color = Color(1, 0.702, 0.651, 1)
+
+[sub_resource type="Resource" id="pie_saltar"]
+script = ExtResource("2")
+id = "saltar"
+texto = "Saltar"
+tipo = 0
+accion = "saltar"
+ancla = 0
+posicion = Vector2(0.43, 0.14)
+radio = 0.085
+color = Color(1, 1, 1, 1)
+
+[sub_resource type="Resource" id="pie_correr"]
+script = ExtResource("2")
+id = "correr"
+texto = "Correr"
+tipo = 0
+accion = "correr"
+ancla = 0
+posicion = Vector2(0.14, 0.52)
+radio = 0.085
+color = Color(1, 1, 1, 1)
+
+[sub_resource type="Resource" id="pie_accion"]
+script = ExtResource("2")
+id = "accion"
+texto = "E"
+tipo = 1
+accion = ""
+ancla = 0
+posicion = Vector2(0.41, 0.4)
+radio = 0.09
+color = Color(1, 0.878, 0.541, 1)
+
+[sub_resource type="Resource" id="carro_acelerar"]
+script = ExtResource("2")
+id = "acelerar"
+texto = "Acelerar"
+tipo = 0
+accion = "mover_adelante"
+ancla = 0
+posicion = Vector2(0.17, 0.22)
+radio = 0.12
+color = Color(0.659, 0.941, 0.69, 1)
+
+[sub_resource type="Resource" id="carro_reversa"]
+script = ExtResource("2")
+id = "reversa"
+texto = "Reversa"
+tipo = 0
+accion = "mover_atras"
+ancla = 0
+posicion = Vector2(0.44, 0.14)
+radio = 0.085
+color = Color(1, 1, 1, 1)
+
+[sub_resource type="Resource" id="carro_frenar"]
+script = ExtResource("2")
+id = "frenar"
+texto = "Freno"
+tipo = 0
+accion = "saltar"
+ancla = 0
+posicion = Vector2(0.42, 0.4)
+radio = 0.09
+color = Color(1, 0.702, 0.651, 1)
+
+[sub_resource type="Resource" id="carro_claxon"]
+script = ExtResource("2")
+id = "claxon"
+texto = "Claxon"
+tipo = 0
+accion = "claxon"
+ancla = 0
+posicion = Vector2(0.14, 0.55)
+radio = 0.075
+color = Color(1, 1, 1, 1)
+
+[sub_resource type="Resource" id="carro_bajar"]
+script = ExtResource("2")
+id = "bajar"
+texto = "Bajar"
+tipo = 0
+accion = "subir_carro"
+ancla = 0
+posicion = Vector2(0.40, 0.64)
+radio = 0.07
+color = Color(1, 0.878, 0.541, 1)
+
+[sub_resource type="Resource" id="carro_accion"]
+script = ExtResource("2")
+id = "accion_carro"
+texto = "E"
+tipo = 1
+accion = ""
+ancla = 0
+posicion = Vector2(0.68, 0.40)
+radio = 0.09
+color = Color(1, 0.878, 0.541, 1)
+solo_con_aviso = true
+
+[sub_resource type="Resource" id="siempre_pausa"]
+script = ExtResource("2")
+id = "pausa"
+texto = "II"
+tipo = 3
+accion = ""
+ancla = 1
+posicion = Vector2(0.075, 0.29)
+radio = 0.055
+color = Color(1, 1, 1, 1)
+
+[sub_resource type="Resource" id="siempre_mapa"]
+script = ExtResource("2")
+id = "mapa"
+texto = "Mapa"
+tipo = 2
+accion = ""
+ancla = 1
+posicion = Vector2(0.21, 0.29)
+radio = 0.055
+color = Color(1, 1, 1, 1)
+
+[resource]
+script = ExtResource("1")
+botones_pie = Array[ExtResource("2")]([SubResource("pie_atacar"), SubResource("pie_saltar"), SubResource("pie_correr"), SubResource("pie_accion")])
+botones_carro = Array[ExtResource("2")]([SubResource("carro_acelerar"), SubResource("carro_reversa"), SubResource("carro_frenar"), SubResource("carro_claxon"), SubResource("carro_bajar"), SubResource("carro_accion")])
+botones_siempre = Array[ExtResource("2")]([SubResource("siempre_pausa"), SubResource("siempre_mapa")])

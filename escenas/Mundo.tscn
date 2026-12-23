@@ -1,0 +1,228 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/mundo.gd" id="1"]
+[ext_resource type="PackedScene" path="res://escenas/Jugador.tscn" id="2"]
+[ext_resource type="Script" path="res://scripts/ciudad.gd" id="3"]
+[ext_resource type="PackedScene" path="res://escenas/npc/Peatones.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://escenas/ui/Creditos.tscn" id="5"]
+[ext_resource type="Script" path="res://scripts/vehiculos/estacionados.gd" id="6"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/sedan.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/compacto.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/taxi.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/pickup.tscn" id="10"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/patrulla.tscn" id="11"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/combi.tscn" id="12"]
+[ext_resource type="Script" path="res://scripts/vista/silueta.gd" id="13"]
+[ext_resource type="Script" path="res://scripts/vista/vista.gd" id="14"]
+[ext_resource type="Resource" path="res://recursos/config_vista_baja.tres" id="15"]
+[ext_resource type="Resource" path="res://recursos/config_vista_media.tres" id="16"]
+[ext_resource type="Resource" path="res://recursos/config_vista_alta.tres" id="17"]
+[ext_resource type="PackedScene" path="res://escenas/ui/Opciones.tscn" id="18"]
+[ext_resource type="Script" path="res://scripts/vista/config_vista.gd" id="19"]
+[ext_resource type="Script" path="res://scripts/vehiculos/transito.gd" id="20_transito"]
+[ext_resource type="Resource" path="res://recursos/vehiculos/config_transito.tres" id="21_transito"]
+[ext_resource type="Script" path="res://scripts/ui/nombre_calle.gd" id="30_nombre_calle"]
+[ext_resource type="PackedScene" path="res://escenas/busqueda/Busqueda.tscn" id="40_busqueda"]
+[ext_resource type="PackedScene" path="res://escenas/carreras/Carreras.tscn" id="40_carreras"]
+[ext_resource type="PackedScene" path="res://escenas/misiones/Misiones.tscn" id="40_misiones"]
+[ext_resource type="PackedScene" path="res://escenas/economia/Economia.tscn" id="40_economia"]
+[ext_resource type="PackedScene" path="res://escenas/combate/Combate.tscn" id="40_combate"]
+[ext_resource type="Script" path="res://scripts/monumentos/monumentos.gd" id="50_monumentos"]
+[ext_resource type="PackedScene" path="res://escenas/caos/Caos.tscn" id="40_caos"]
+[ext_resource type="Script" path="res://scripts/props/props_cercanos.gd" id="60_props_cercanos"]
+[ext_resource type="Resource" path="res://recursos/props/reales/config_props_cercanos.tres" id="61_config_props_cercanos"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/moto_reparto.tscn" id="73_moto"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/bici_publica.tscn" id="74_bici"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/camion_urbano.tscn" id="75_camion"]
+[ext_resource type="Script" path="res://scripts/ui/minimapa.gd" id="70_minimapa"]
+[ext_resource type="Resource" path="res://recursos/ui/config_minimapa.tres" id="71_config_minimapa"]
+[ext_resource type="Script" path="res://scripts/ui/titulo.gd" id="72_titulo"]
+[ext_resource type="Script" path="res://scripts/tren/tren_ligero.gd" id="80_tren"]
+[ext_resource type="Resource" path="res://recursos/tren/config_tren.tres" id="81_config_tren"]
+[ext_resource type="Script" path="res://scripts/props/arboles_osm.gd" id="62_arboles_osm"]
+[ext_resource type="Script" path="res://scripts/transporte/transporte_visible.gd" id="90_transporte"]
+[ext_resource type="Resource" path="res://recursos/transporte/config_transporte.tres" id="91_config_transporte"]
+[ext_resource type="Script" path="res://scripts/fisica/colisiones_cercanas.gd" id="90_colisiones"]
+[ext_resource type="Resource" path="res://recursos/fisica/config_colisiones.tres" id="91_config_colisiones"]
+[ext_resource type="Resource" path="res://recursos/props/reales/config_arboles_osm.tres" id="63_config_arboles_osm"]
+[ext_resource type="Script" path="res://scripts/interacciones/interacciones.gd" id="90_interacciones"]
+[ext_resource type="Resource" path="res://recursos/interacciones/config_interacciones.tres" id="91_config_interacciones"]
+[ext_resource type="Script" path="res://scripts/cielo/cielo.gd" id="90_cielo"]
+[ext_resource type="Resource" path="res://recursos/cielo/config_cielo.tres" id="91_config_cielo"]
+[ext_resource type="Material" path="res://recursos/cielo/cielo_material.tres" id="92_cielo_material"]
+[ext_resource type="Script" path="res://scripts/casas/detalles_casas.gd" id="95_detalles_casas"]
+[ext_resource type="Resource" path="res://recursos/casas/config_detalles_casas.tres" id="96_config_detalles_casas"]
+[ext_resource type="Material" path="res://recursos/casas/mat_detalles_casas.tres" id="97_mat_detalles_casas"]
+[ext_resource type="Material" path="res://recursos/casas/mat_cables.tres" id="98_mat_cables"]
+
+[sub_resource type="Sky" id="cielo"]
+sky_material = ExtResource("92_cielo_material")
+radiance_size = 0
+
+[sub_resource type="Environment" id="ambiente"]
+background_mode = 2
+sky = SubResource("cielo")
+ambient_light_source = 2
+ambient_light_color = Color(0.55, 0.6, 0.7, 1)
+ambient_light_energy = 0.6
+reflected_light_source = 1
+tonemap_mode = 3
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.75, 0.8, 0.85, 1)
+fog_depth_begin = 250.0
+fog_depth_end = 550.0
+fog_sky_affect = 0.0
+
+[sub_resource type="PlaneMesh" id="plano"]
+size = Vector2(1400, 1400)
+
+[sub_resource type="StandardMaterial3D" id="suelo_mat"]
+albedo_color = Color(0.6, 0.58, 0.54, 1)
+roughness = 1.0
+
+[sub_resource type="WorldBoundaryShape3D" id="piso_infinito"]
+
+[node name="Mundo" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Sol" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, -0.25, 0.433013, 0, 0.866025, 0.5, -0.5, -0.433013, 0.75, 0, 20, 0)
+light_energy = 0.6
+shadow_enabled = true
+directional_shadow_max_distance = 120.0
+
+[node name="Ambiente" type="WorldEnvironment" parent="."]
+environment = SubResource("ambiente")
+
+[node name="Ciudad" type="Node3D" parent="." node_paths=PackedStringArray("objetivo", "piso_infinito")]
+script = ExtResource("3")
+objetivo = NodePath("../Jugador")
+piso_infinito = NodePath("../PisoInfinito")
+
+[node name="SueloLejano" type="MeshInstance3D" parent="Ciudad"]
+mesh = SubResource("plano")
+material_override = SubResource("suelo_mat")
+
+[node name="Silueta" type="Node3D" parent="." node_paths=PackedStringArray("ciudad")]
+script = ExtResource("13")
+ciudad = NodePath("../Ciudad")
+
+[node name="Monumentos" type="Node3D" parent="." node_paths=PackedStringArray("ciudad")]
+script = ExtResource("50_monumentos")
+ciudad = NodePath("../Ciudad")
+
+[node name="PropsCercanos" type="Node3D" parent="." node_paths=PackedStringArray("ciudad")]
+script = ExtResource("60_props_cercanos")
+ciudad = NodePath("../Ciudad")
+config = ExtResource("61_config_props_cercanos")
+
+[node name="TransporteVisible" type="Node3D" parent="." node_paths=PackedStringArray("ciudad", "jugador")]
+script = ExtResource("90_transporte")
+config = ExtResource("91_config_transporte")
+ciudad = NodePath("../Ciudad")
+jugador = NodePath("../Jugador")
+
+[node name="ArbolesOsm" type="Node" parent="." node_paths=PackedStringArray("ciudad")]
+script = ExtResource("62_arboles_osm")
+ciudad = NodePath("../Ciudad")
+config = ExtResource("63_config_arboles_osm")
+
+[node name="DetallesCasas" type="Node3D" parent="." node_paths=PackedStringArray("ciudad")]
+script = ExtResource("95_detalles_casas")
+ciudad = NodePath("../Ciudad")
+config = ExtResource("96_config_detalles_casas")
+material = ExtResource("97_mat_detalles_casas")
+material_cables = ExtResource("98_mat_cables")
+
+[node name="ColisionesCercanas" type="Node" parent="." node_paths=PackedStringArray("ciudad")]
+script = ExtResource("90_colisiones")
+ciudad = NodePath("../Ciudad")
+config = ExtResource("91_config_colisiones")
+
+[node name="Vista" type="Node" parent="." node_paths=PackedStringArray("ciudad", "silueta", "ambiente", "sol")]
+script = ExtResource("14")
+presets = Array[ExtResource("19")]([ExtResource("15"), ExtResource("16"), ExtResource("17")])
+ciudad = NodePath("../Ciudad")
+silueta = NodePath("../Silueta")
+ambiente = NodePath("../Ambiente")
+sol = NodePath("../Sol")
+
+[node name="Cielo" type="Node" parent="." node_paths=PackedStringArray("ambiente", "sol", "ciudad", "vista")]
+script = ExtResource("90_cielo")
+config = ExtResource("91_config_cielo")
+ambiente = NodePath("../Ambiente")
+sol = NodePath("../Sol")
+ciudad = NodePath("../Ciudad")
+vista = NodePath("../Vista")
+material_cielo = ExtResource("92_cielo_material")
+
+[node name="PisoInfinito" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)
+
+[node name="Forma" type="CollisionShape3D" parent="PisoInfinito"]
+shape = SubResource("piso_infinito")
+
+[node name="Jugador" parent="." instance=ExtResource("2")]
+
+[node name="Peatones" parent="." instance=ExtResource("4")]
+
+[node name="Vehiculos" type="Node3D" parent="."]
+script = ExtResource("6")
+modelos = Array[PackedScene]([ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12"), ExtResource("73_moto"), ExtResource("74_bici"), ExtResource("75_camion")])
+
+[node name="Transito" type="Node3D" parent="."]
+script = ExtResource("20_transito")
+config = ExtResource("21_transito")
+
+[node name="Creditos" parent="." instance=ExtResource("5")]
+
+[node name="Opciones" parent="." instance=ExtResource("18")]
+
+[node name="NombreCalle" type="CanvasLayer" parent="." node_paths=PackedStringArray("ciudad", "jugador")]
+script = ExtResource("30_nombre_calle")
+ciudad = NodePath("../Ciudad")
+jugador = NodePath("../Jugador")
+
+[node name="Busqueda" parent="." instance=ExtResource("40_busqueda")]
+
+[node name="Carreras" parent="." node_paths=PackedStringArray("ciudad", "jugador") instance=ExtResource("40_carreras")]
+ciudad = NodePath("../Ciudad")
+jugador = NodePath("../Jugador")
+
+[node name="Misiones" parent="." node_paths=PackedStringArray("ciudad", "jugador", "busqueda", "carreras") instance=ExtResource("40_misiones")]
+ciudad = NodePath("../Ciudad")
+jugador = NodePath("../Jugador")
+busqueda = NodePath("../Busqueda")
+carreras = NodePath("../Carreras")
+
+[node name="Economia" parent="." node_paths=PackedStringArray("ciudad", "jugador", "busqueda") instance=ExtResource("40_economia")]
+ciudad = NodePath("../Ciudad")
+jugador = NodePath("../Jugador")
+busqueda = NodePath("../Busqueda")
+
+[node name="Combate" parent="." instance=ExtResource("40_combate")]
+
+[node name="Caos" parent="." instance=ExtResource("40_caos")]
+
+[node name="Minimapa" type="CanvasLayer" parent="." node_paths=PackedStringArray("ciudad", "jugador")]
+script = ExtResource("70_minimapa")
+config = ExtResource("71_config_minimapa")
+ciudad = NodePath("../Ciudad")
+jugador = NodePath("../Jugador")
+
+[node name="Titulo" type="CanvasLayer" parent="."]
+script = ExtResource("72_titulo")
+
+[node name="TrenLigero" type="Node3D" parent="." node_paths=PackedStringArray("ciudad", "jugador", "busqueda")]
+script = ExtResource("80_tren")
+config = ExtResource("81_config_tren")
+ciudad = NodePath("../Ciudad")
+jugador = NodePath("../Jugador")
+busqueda = NodePath("../Busqueda")
+
+[node name="Interacciones" type="Node" parent="." node_paths=PackedStringArray("ciudad", "jugador")]
+script = ExtResource("90_interacciones")
+ciudad = NodePath("../Ciudad")
+jugador = NodePath("../Jugador")
+config = ExtResource("91_config_interacciones")

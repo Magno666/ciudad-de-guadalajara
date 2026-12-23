@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="TipoPeaton" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/npc/tipo_peaton.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+nombre = "nino_escolar"
+peso = 4.0
+playera = PackedColorArray(0.9569, 0.9569, 0.949, 1)
+detalle = PackedColorArray(0.1216, 0.1647, 0.2902, 1, 0.5412, 0.1176, 0.1647, 1, 0.1647, 0.2902, 0.1647, 1)
+pantalon = PackedColorArray(0.1216, 0.1647, 0.2902, 1, 0.2275, 0.2392, 0.2667, 1, 0.1686, 0.2275, 0.3529, 1)
+zapatos = PackedColorArray(0.07843, 0.07843, 0.07843, 1)
+accesorio_a = PackedColorArray(0.8784, 0.2902, 0.2275, 1, 0.1647, 0.4784, 0.8471, 1, 0.9412, 0.7529, 0.1882, 1, 0.2275, 0.6588, 0.3529, 1, 0.6039, 0.2902, 0.8157, 1, 1, 0.4784, 0.6588, 1)
+accesorio_b = PackedColorArray(0.1098, 0.1098, 0.1098, 1)
+accesorios = PackedStringArray("mochila")
+accesorios_azar = PackedStringArray("pelo_largo")
+probabilidad_azar = 0.4
+alto = Vector2(0.62, 0.74)
+ancho = Vector2(0.98, 1.06)
+cuerpos = PackedStringArray("p_nino")

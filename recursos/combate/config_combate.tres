@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ConfigCombate" format=3]
+
+[ext_resource type="Script" path="res://scripts/combate/config_combate.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/combate/config_arma.gd" id="5"]
+[ext_resource type="Resource" path="res://recursos/combate/armas/punos.tres" id="2"]
+[ext_resource type="Resource" path="res://recursos/combate/armas/bate.tres" id="3"]
+[ext_resource type="Resource" path="res://recursos/combate/armas/pistola.tres" id="4"]
+[ext_resource type="Texture2D" path="res://recursos/ui/iconos/hospital.png" id="7"]
+
+[resource]
+script = ExtResource("1")
+icono_vida = ExtResource("7")
+bandera_modo = "combate"
+punos_en_mundo = true
+armas_en_mundo = false
+armas = Array[ExtResource("5")]([ExtResource("2"), ExtResource("3"), ExtResource("4")])
+municion_inicial = {
+"pistola": 36
+}

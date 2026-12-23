@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ConfigHorneadoReales" format=3]
+
+[ext_resource type="Script" path="res://scripts/herramientas/config_horneado_reales.gd" id="1"]
+[ext_resource type="Shader" path="res://recursos/vehiculos/carro_real.gdshader" id="2"]
+[ext_resource type="Resource" path="res://recursos/vehiculos/reales/sedan.tres" id="3"]
+[ext_resource type="Script" path="res://scripts/herramientas/config_carro_real.gd" id="4"]
+[ext_resource type="Resource" path="res://recursos/vehiculos/reales/compacto.tres" id="compacto"]
+[ext_resource type="Resource" path="res://recursos/vehiculos/reales/taxi.tres" id="taxi"]
+[ext_resource type="Resource" path="res://recursos/vehiculos/reales/pickup.tres" id="pickup"]
+[ext_resource type="Resource" path="res://recursos/vehiculos/reales/patrulla.tres" id="patrulla"]
+[ext_resource type="Resource" path="res://recursos/vehiculos/reales/combi.tres" id="combi"]
+
+[resource]
+script = ExtResource("1")
+modelos = Array[ExtResource("4")]([ExtResource("compacto"), ExtResource("3"), ExtResource("taxi"), ExtResource("pickup"), ExtResource("patrulla"), ExtResource("combi")])
+shader = ExtResource("2")
+placa = "res://recursos/vehiculos/reales/calcas/placa.png"

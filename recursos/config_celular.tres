@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ConfigCelular" format=3]
+
+[ext_resource type="Script" path="res://scripts/celular/config_celular.gd" id="1"]
+[ext_resource type="Resource" path="res://recursos/celular/config_vista_celular.tres" id="2"]
+[ext_resource type="Resource" path="res://recursos/celular/config_tactil.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+pasos_fisica_max_web = 3
+lado_corto_max_px = 600
+vista = ExtResource("2")
+fps_max = 30
+sin_antialias = true
+lod_umbral_px = 4.0
+peatones = 12
+peatones_realistas = 4
+peatones_realistas_radio_m = 16.0
+transito = 6
+transito_radio_fisica_m = 50.0
+cache_mapa_mb = 64.0
+descargas_simultaneas = 4
+radio_arranque = 1
+tactil = ExtResource("3")

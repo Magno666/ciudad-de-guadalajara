@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ContenidoModo" format=3]
+
+[ext_resource type="Script" path="res://scripts/modo/contenido_modo.gd" id="1"]
+[ext_resource type="Resource" path="res://recursos/personajes/ropa_protagonista.tres" id="2"]
+[ext_resource type="Resource" path="res://recursos/misiones/historias/mision_reta_parque_rojo.tres" id="3"]
+[ext_resource type="Script" path="res://scripts/misiones/mision.gd" id="4"]
+[ext_resource type="Resource" path="res://recursos/misiones/historias/mision_primer_dia.tres" id="5"]
+[ext_resource type="Resource" path="res://recursos/misiones/historias/mision_reparto_mercado.tres" id="6"]
+[ext_resource type="Resource" path="res://recursos/misiones/historias/mision_carrera_huentitan.tres" id="7"]
+
+[resource]
+script = ExtResource("1")
+ropa_jugador = ExtResource("2")
+misiones = Array[ExtResource("4")]([ExtResource("5"), ExtResource("3"), ExtResource("6"), ExtResource("7")])
+colores_hablantes = {
+"Doña Chela": Color(0.6, 1, 0.65, 1),
+"Doña Lupe": Color(0.6, 1, 0.65, 1),
+"Don Toño": Color(0.6, 1, 0.65, 1),
+"El Brayan Turbo": Color(0.45, 0.8, 1, 1),
+"Tú": Color(1, 0.86, 0.55, 1)
+}
+marcador = "Fama {seguidores}   ·   ${dinero}"

@@ -1,0 +1,8308 @@
+{
+"_nota": "Generado por mapa/monumentos/templos_osm.py (no editar: correcciones en templos_manual.json). Datos © colaboradores de OpenStreetMap, ODbL.",
+"templos": [
+{
+"id": "way/1247825421",
+"nombre": "Parroquia de San Roberto Abad",
+"cx": -7165.9,
+"cz": 2229.2,
+"x": -7171.8,
+"z": 2224.18,
+"rot": 22.51,
+"largo": 50.41,
+"ancho": 28.86,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+-13.92,
+-10.68
+],
+[
+-14.43,
+16.54
+],
+[
+-5.73,
+25.2
+],
+[
+2.07,
+17.44
+],
+[
+6.06,
+21.4
+],
+[
+6.06,
+25.07
+],
+[
+14.43,
+25.11
+],
+[
+14.43,
+11.4
+],
+[
+14.43,
+-5.33
+],
+[
+14.43,
+-25.14
+],
+[
+1.02,
+-25.2
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/1380992032",
+"nombre": "Parroquia San Isidro Chapalita",
+"cx": -7007.4,
+"cz": 2519.4,
+"x": -6997.41,
+"z": 2522.71,
+"rot": 88.32,
+"largo": 78.9,
+"ancho": 21.77,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+-10.88,
+-39.45
+],
+[
+-10.88,
+39.45
+],
+[
+-7.86,
+38.5
+],
+[
+7.52,
+2.36
+],
+[
+4.32,
+0.97
+],
+[
+10.88,
+-14.64
+],
+[
+8.11,
+-15.74
+],
+[
+9.46,
+-19.21
+],
+[
+10.74,
+-22.27
+],
+[
+5.93,
+-24.14
+],
+[
+4.79,
+-21.53
+],
+[
+1.68,
+-22.56
+],
+[
+5.8,
+-32.25
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_blanco",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.95,
+0.93,
+0.88
+]
+},
+{
+"id": "way/1525586552",
+"nombre": "Templo de Cristo Sacerdote",
+"cx": -6153.9,
+"cz": 4223.1,
+"x": -6153.52,
+"z": 4235.55,
+"rot": -8.53,
+"largo": 88.92,
+"ancho": 63.41,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+-31.65,
+10.53
+],
+[
+-9.51,
+32.75
+],
+[
+-9.5,
+38.69
+],
+[
+-3.45,
+38.68
+],
+[
+2.34,
+44.46
+],
+[
+8.16,
+38.66
+],
+[
+14.41,
+38.65
+],
+[
+14.41,
+32.68
+],
+[
+31.7,
+15.54
+],
+[
+22.96,
+15.64
+],
+[
+22.88,
+13.87
+],
+[
+31.7,
+13.98
+],
+[
+31.7,
+12.21
+],
+[
+31.7,
+8.36
+],
+[
+31.7,
+-0.25
+],
+[
+31.7,
+-18.32
+],
+[
+31.7,
+-22.25
+],
+[
+1.53,
+-39.71
+],
+[
+1.06,
+-38.77
+],
+[
+11.89,
+-32.53
+],
+[
+10.44,
+-30.16
+],
+[
+11.89,
+-29.37
+],
+[
+13.33,
+-31.86
+],
+[
+23.78,
+-25.47
+],
+[
+21.5,
+-23.03
+],
+[
+21.58,
+-19.19
+],
+[
+-1.19,
+-19.13
+],
+[
+-1.24,
+-22.78
+],
+[
+0.36,
+-22.77
+],
+[
+0.33,
+-26.08
+],
+[
+-1.4,
+-26.08
+],
+[
+-1.37,
+-38.5
+],
+[
+-8.28,
+-42.88
+],
+[
+-8.28,
+-42.3
+],
+[
+-12.35,
+-44.46
+],
+[
+-12.33,
+-39.28
+],
+[
+-10.17,
+-39.38
+],
+[
+-10.28,
+-34.45
+],
+[
+-15.12,
+-34.44
+],
+[
+-15.2,
+-32.81
+],
+[
+-25.88,
+-32.39
+],
+[
+-26.0,
+-36.32
+],
+[
+-31.58,
+-36.16
+],
+[
+-31.61,
+-29.81
+],
+[
+-26.06,
+-30.23
+],
+[
+-25.55,
+-19.35
+],
+[
+-28.79,
+-19.37
+],
+[
+-28.69,
+-16.54
+],
+[
+-27.72,
+-16.74
+],
+[
+-27.37,
+-10.27
+],
+[
+-14.57,
+-11.45
+],
+[
+-14.56,
+-3.54
+],
+[
+-14.03,
+-3.52
+],
+[
+-14.12,
+11.79
+],
+[
+-30.24,
+-4.32
+],
+[
+-31.7,
+-4.39
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "cantera_amarilla",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "way/1247825420",
+"nombre": "Parroquia San Antonio María Claret",
+"cx": -6061.1,
+"cz": 2570.1,
+"x": -6059.14,
+"z": 2573.8,
+"rot": -117.39,
+"largo": 49.31,
+"ancho": 28.49,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+14.24,
+24.36
+],
+[
+14.24,
+-1.94
+],
+[
+0.69,
+-24.66
+],
+[
+-6.3,
+-20.06
+],
+[
+-11.45,
+-13.44
+],
+[
+-14.19,
+-5.51
+],
+[
+-14.24,
+2.91
+],
+[
+-11.59,
+10.91
+],
+[
+-6.52,
+17.64
+],
+[
+0.42,
+22.39
+],
+[
+8.51,
+24.66
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera_amarilla",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "way/362340695",
+"nombre": "Nuestra Señora de Guadalupe",
+"cx": -5603.2,
+"cz": 1390.3,
+"x": -5603.14,
+"z": 1396.29,
+"rot": -156.18,
+"largo": 57.11,
+"ancho": 52.4,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+26.2,
+16.17
+],
+[
+23.9,
+-28.12
+],
+[
+-26.2,
+-28.56
+],
+[
+-26.2,
+28.56
+],
+[
+-5.9,
+28.26
+],
+[
+-6.12,
+16.63
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "aplanado_blanco",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.95,
+0.93,
+0.88
+]
+},
+{
+"id": "way/848968370",
+"nombre": "Iglesia San José María Escrivá de Balaguer",
+"cx": -5589.3,
+"cz": -3364.6,
+"x": -5597.63,
+"z": -3358.42,
+"rot": -35.38,
+"largo": 42.84,
+"ancho": 33.02,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+-16.51,
+21.42
+],
+[
+13.16,
+19.92
+],
+[
+13.36,
+-4.17
+],
+[
+16.51,
+-4.4
+],
+[
+15.35,
+-16.92
+],
+[
+12.08,
+-16.61
+],
+[
+11.97,
+-19.09
+],
+[
+8.56,
+-19.22
+],
+[
+8.3,
+-21.42
+],
+[
+-13.83,
+-20.7
+],
+[
+-14.4,
+-18.65
+],
+[
+-16.51,
+-18.25
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_blanco",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.95,
+0.93,
+0.88
+]
+},
+{
+"id": "way/482736348",
+"nombre": "Parroquia de La Resurrección del Señor",
+"cx": -5448.6,
+"cz": 2787.4,
+"x": -5453.51,
+"z": 2787.85,
+"rot": 59.35,
+"largo": 68.64,
+"ancho": 52.12,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+-14.29,
+-34.32
+],
+[
+-18.94,
+-2.43
+],
+[
+-26.06,
+11.3
+],
+[
+-16.12,
+19.93
+],
+[
+21.37,
+34.32
+],
+[
+25.92,
+25.97
+],
+[
+25.18,
+11.46
+],
+[
+26.06,
+-34.32
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "cantera_rosa",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.88,
+0.7,
+0.62
+]
+},
+{
+"id": "way/884992915",
+"nombre": "Parroquia Santa Eduwiges",
+"cx": -4956.8,
+"cz": 3955.8,
+"x": -4968.24,
+"z": 3949.57,
+"rot": -114.11,
+"largo": 60.82,
+"ancho": 40.24,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+19.15,
+30.41
+],
+[
+18.95,
+-10.61
+],
+[
+11.05,
+-10.61
+],
+[
+11.02,
+-16.53
+],
+[
+20.12,
+-16.53
+],
+[
+20.07,
+-26.95
+],
+[
+7.13,
+-26.95
+],
+[
+7.12,
+-30.41
+],
+[
+-11.31,
+-30.41
+],
+[
+-11.3,
+-28.04
+],
+[
+-19.26,
+-28.04
+],
+[
+-19.16,
+-8.83
+],
+[
+-20.12,
+-8.83
+],
+[
+-19.93,
+30.41
+]
+],
+"torres": 2,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/556763820",
+"nombre": "Iglesia de San Martín de Porres",
+"cx": -4926.7,
+"cz": -745.5,
+"x": -4926.78,
+"z": -745.67,
+"rot": 176.79,
+"largo": 41.8,
+"ancho": 19.92,
+"alto": 14.9,
+"h_caja": 9.9,
+"huella": [
+[
+9.96,
+-20.9
+],
+[
+-9.96,
+-20.9
+],
+[
+-9.55,
+20.9
+],
+[
+9.38,
+20.16
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "aplanado_rosa",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.92,
+0.72,
+0.66
+]
+},
+{
+"id": "mapa/ha6ea259a",
+"nombre": "Templo de La Medalla Milagrosa",
+"cx": -4650.7,
+"cz": 5206.6,
+"x": -4652.29,
+"z": 5207.75,
+"rot": 166.63,
+"largo": 30.77,
+"ancho": 14.51,
+"alto": 10.9,
+"h_caja": 9.9,
+"huella": [
+[
+-7.25,
+-15.38
+],
+[
+-7.25,
+-6.16
+],
+[
+-7.26,
+3.98
+],
+[
+-7.26,
+10.3
+],
+[
+-2.81,
+15.38
+],
+[
+7.25,
+15.39
+],
+[
+7.26,
+3.99
+],
+[
+7.26,
+-15.39
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_ocre",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.9,
+0.76,
+0.52
+]
+},
+{
+"id": "mapa/h9738c9d1",
+"nombre": "Parroquia El Divino Redentor",
+"cx": -4626.1,
+"cz": 1203.3,
+"x": -4625.22,
+"z": 1195.49,
+"rot": -34.11,
+"largo": 63.2,
+"ancho": 42.12,
+"alto": 20.2,
+"h_caja": 19.8,
+"huella": [
+[
+-14.66,
+31.6
+],
+[
+0.33,
+31.6
+],
+[
+11.11,
+31.59
+],
+[
+19.69,
+24.22
+],
+[
+21.06,
+3.04
+],
+[
+19.63,
+-9.08
+],
+[
+18.36,
+-19.7
+],
+[
+14.0,
+-31.6
+],
+[
+-7.22,
+-31.6
+],
+[
+-21.06,
+14.43
+],
+[
+-21.06,
+31.6
+]
+],
+"torres": 2,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/302756363",
+"nombre": "San Pedro Apostol",
+"cx": -4569.2,
+"cz": -4990.0,
+"x": -4572.96,
+"z": -4992.72,
+"rot": -11.26,
+"largo": 58.42,
+"ancho": 36.64,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+-18.32,
+29.21
+],
+[
+13.06,
+27.98
+],
+[
+12.31,
+5.97
+],
+[
+18.28,
+5.88
+],
+[
+18.32,
+-29.21
+],
+[
+-18.32,
+-28.25
+]
+],
+"torres": 2,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "mapa/h3ad2cc29",
+"nombre": "Iglesia de la Madre de Dios",
+"cx": -4137.7,
+"cz": -2453.5,
+"x": -4135.78,
+"z": -2450.92,
+"rot": -130.18,
+"largo": 29.31,
+"ancho": 12.17,
+"alto": 9.1,
+"h_caja": 6.6,
+"huella": [
+[
+-3.42,
+-14.66
+],
+[
+-3.43,
+4.93
+],
+[
+-6.08,
+4.93
+],
+[
+-6.08,
+14.66
+],
+[
+0.48,
+14.65
+],
+[
+0.48,
+7.57
+],
+[
+6.08,
+7.58
+],
+[
+6.08,
+-14.63
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "ladrillo",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.72,
+0.42,
+0.32
+]
+},
+{
+"id": "way/179146931",
+"nombre": ".",
+"cx": -4002.7,
+"cz": 648.6,
+"x": -4002.54,
+"z": 646.58,
+"rot": 123.91,
+"largo": 38.31,
+"ancho": 14.84,
+"alto": 13.6,
+"h_caja": 13.2,
+"huella": [
+[
+-6.0,
+-19.16
+],
+[
+-7.42,
+-17.6
+],
+[
+-7.42,
+19.11
+],
+[
+-2.77,
+19.16
+],
+[
+-3.71,
+14.7
+],
+[
+7.31,
+7.3
+],
+[
+7.42,
+-6.87
+],
+[
+-1.6,
+-13.0
+],
+[
+-0.21,
+-15.26
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera_gris",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.74,
+0.72,
+0.68
+]
+},
+{
+"id": "mapa/h04d6a402",
+"nombre": "Parroquia Nuestra Señora del Tepeyac.",
+"cx": -3865.4,
+"cz": -5328.4,
+"x": -3865.99,
+"z": -5328.71,
+"rot": -97.6,
+"largo": 13.64,
+"ancho": 12.33,
+"alto": 10.3,
+"h_caja": 9.9,
+"huella": [
+[
+6.16,
+-1.8
+],
+[
+0.81,
+-1.8
+],
+[
+0.81,
+-6.82
+],
+[
+-6.16,
+-6.82
+],
+[
+-6.16,
+6.82
+],
+[
+6.16,
+6.82
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "aplanado_rosa",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.92,
+0.72,
+0.66
+]
+},
+{
+"id": "way/1379397767",
+"nombre": "Parroquia El Calvario",
+"cx": -3688.9,
+"cz": 1542.7,
+"x": -3692.04,
+"z": 1540.13,
+"rot": -87.6,
+"largo": 44.86,
+"ancho": 25.0,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+-12.5,
+22.43
+],
+[
+12.41,
+21.84
+],
+[
+12.5,
+-9.01
+],
+[
+8.19,
+-8.89
+],
+[
+8.08,
+-22.43
+],
+[
+-12.5,
+-22.17
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "mapa/h34d2b5cc",
+"nombre": "Parroquia Nuestra Señora de La Dolorosa",
+"cx": -3452.4,
+"cz": 7004.1,
+"x": -3452.97,
+"z": 7006.26,
+"rot": 74.81,
+"largo": 16.9,
+"ancho": 13.68,
+"alto": 10.3,
+"h_caja": 3.3,
+"huella": [
+[
+6.72,
+8.45
+],
+[
+6.73,
+0.05
+],
+[
+6.84,
+0.04
+],
+[
+6.83,
+-8.45
+],
+[
+-6.83,
+-8.45
+],
+[
+-6.84,
+8.45
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "cantera_amarilla",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "mapa/h618e4a64",
+"nombre": "Parroquia El Calvario.",
+"cx": -3334.6,
+"cz": -4903.2,
+"x": -3332.28,
+"z": -4902.36,
+"rot": 176.05,
+"largo": 20.62,
+"ancho": 17.46,
+"alto": 13.1,
+"h_caja": 9.9,
+"huella": [
+[
+-8.73,
+10.31
+],
+[
+4.83,
+10.31
+],
+[
+4.83,
+4.54
+],
+[
+8.73,
+4.56
+],
+[
+8.73,
+-1.8
+],
+[
+4.83,
+-1.79
+],
+[
+4.83,
+-10.31
+],
+[
+-8.73,
+-10.31
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "aplanado_blanco",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.95,
+0.93,
+0.88
+]
+},
+{
+"id": "way/654363384",
+"nombre": "Parroquia de María Reparadora",
+"cx": -3177.8,
+"cz": 1999.3,
+"x": -3177.87,
+"z": 1999.39,
+"rot": -21.28,
+"largo": 38.72,
+"ancho": 24.4,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+-12.14,
+18.94
+],
+[
+12.2,
+19.36
+],
+[
+12.2,
+-19.36
+],
+[
+-12.2,
+-19.19
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera_gris",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.74,
+0.72,
+0.68
+]
+},
+{
+"id": "way/179152125",
+"nombre": "Parroquia de la Santa Cruz",
+"cx": -3125.2,
+"cz": -891.5,
+"x": -3125.67,
+"z": -883.55,
+"rot": 177.47,
+"largo": 43.33,
+"ancho": 29.09,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+13.58,
+-21.66
+],
+[
+-13.51,
+-21.66
+],
+[
+-13.74,
+-15.55
+],
+[
+-8.93,
+-15.46
+],
+[
+-8.89,
+3.51
+],
+[
+-14.44,
+3.51
+],
+[
+-14.54,
+13.62
+],
+[
+-6.65,
+13.71
+],
+[
+-6.57,
+18.35
+],
+[
+-6.03,
+19.49
+],
+[
+-4.9,
+19.75
+],
+[
+-4.74,
+20.6
+],
+[
+-4.41,
+21.2
+],
+[
+-3.84,
+21.66
+],
+[
+3.13,
+21.53
+],
+[
+3.91,
+21.13
+],
+[
+4.48,
+20.31
+],
+[
+4.51,
+19.58
+],
+[
+5.69,
+19.58
+],
+[
+6.46,
+18.82
+],
+[
+6.47,
+13.55
+],
+[
+14.54,
+13.45
+],
+[
+14.41,
+3.54
+],
+[
+8.56,
+3.54
+],
+[
+8.55,
+-14.82
+],
+[
+13.6,
+-14.86
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera_gris",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.74,
+0.72,
+0.68
+]
+},
+{
+"id": "mapa/g1238357503",
+"nombre": "Parroquia Nuestra Señora de La Soledad",
+"cx": -3049.1,
+"cz": 236.0,
+"x": -3049.47,
+"z": 238.56,
+"rot": 137.83,
+"largo": 72.83,
+"ancho": 33.53,
+"alto": 16.0,
+"h_caja": 13.2,
+"huella": [
+[
+-8.8,
+-17.78
+],
+[
+-16.76,
+6.34
+],
+[
+-11.77,
+11.95
+],
+[
+-6.74,
+17.58
+],
+[
+10.05,
+36.42
+],
+[
+16.76,
+30.43
+],
+[
+16.76,
+-31.2
+],
+[
+12.1,
+-36.42
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "cantera_rosa",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.88,
+0.7,
+0.62
+]
+},
+{
+"id": "mapa/hca3d0368",
+"nombre": "Parroquia Nuestra Señora del Consuelo",
+"cx": -2820.3,
+"cz": 6472.5,
+"x": -2823.95,
+"z": 6469.33,
+"rot": 69.8,
+"largo": 37.22,
+"ancho": 20.14,
+"alto": 15.1,
+"h_caja": 3.3,
+"huella": [
+[
+10.07,
+18.58
+],
+[
+10.07,
+10.19
+],
+[
+0.2,
+10.2
+],
+[
+0.19,
+5.3
+],
+[
+3.58,
+5.3
+],
+[
+3.54,
+-18.61
+],
+[
+-2.42,
+-18.6
+],
+[
+-2.41,
+-5.34
+],
+[
+-5.41,
+-5.34
+],
+[
+-5.39,
+4.62
+],
+[
+-7.72,
+4.63
+],
+[
+-7.71,
+16.9
+],
+[
+-10.06,
+16.9
+],
+[
+-10.07,
+18.61
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "cantera_amarilla",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "way/754326044",
+"nombre": "Nuestra Señora del Sagrado Corazón",
+"cx": -2824.3,
+"cz": -1872.2,
+"x": -2820.96,
+"z": -1867.45,
+"rot": -33.98,
+"largo": 58.49,
+"ancho": 56.6,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+-14.27,
+27.55
+],
+[
+21.92,
+29.25
+],
+[
+28.3,
+-29.25
+],
+[
+-28.3,
+-29.25
+],
+[
+-27.17,
+-6.59
+],
+[
+-12.78,
+-4.23
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "relation/19896459",
+"nombre": "Parroquia el Señor Grande",
+"cx": -2695.6,
+"cz": 4527.2,
+"x": -2701.85,
+"z": 4525.04,
+"rot": 68.01,
+"largo": 53.03,
+"ancho": 42.59,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+-21.3,
+-26.51
+],
+[
+-21.18,
+-12.24
+],
+[
+-16.96,
+-8.45
+],
+[
+-21.1,
+-2.13
+],
+[
+-21.01,
+10.0
+],
+[
+-19.5,
+11.74
+],
+[
+-20.97,
+13.5
+],
+[
+-20.87,
+26.51
+],
+[
+4.99,
+26.51
+],
+[
+6.91,
+23.9
+],
+[
+10.97,
+26.51
+],
+[
+18.63,
+26.51
+],
+[
+18.69,
+18.82
+],
+[
+14.37,
+14.44
+],
+[
+18.17,
+8.15
+],
+[
+18.39,
+0.65
+],
+[
+16.28,
+-3.24
+],
+[
+21.3,
+-3.28
+],
+[
+21.1,
+-26.36
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "cantera_rosa",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.88,
+0.7,
+0.62
+]
+},
+{
+"id": "mapa/h017c7712",
+"nombre": "Parroquia el Señor Grande",
+"cx": -2685.6,
+"cz": 4521.8,
+"x": -2688.92,
+"z": 4521.47,
+"rot": -111.3,
+"largo": 34.45,
+"ancho": 24.15,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+12.08,
+-16.55
+],
+[
+11.9,
+-17.22
+],
+[
+-12.07,
+-17.23
+],
+[
+-12.07,
+-16.55
+],
+[
+-12.08,
+-5.74
+],
+[
+-9.55,
+12.81
+],
+[
+2.79,
+17.22
+],
+[
+12.08,
+17.23
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_rosa",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.92,
+0.72,
+0.66
+]
+},
+{
+"id": "way/1454543246",
+"nombre": "Parroquia del Divino Salvador",
+"cx": -2681.7,
+"cz": 3992.3,
+"x": -2681.37,
+"z": 3992.4,
+"rot": -31.03,
+"largo": 46.58,
+"ancho": 30.54,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+-15.27,
+23.29
+],
+[
+15.27,
+23.29
+],
+[
+6.39,
+-23.29
+],
+[
+-7.88,
+-23.04
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "aplanado_rosa",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.92,
+0.72,
+0.66
+]
+},
+{
+"id": "way/479398848",
+"nombre": "Parroquia Santa Emerenciana",
+"cx": -2596.5,
+"cz": -5135.8,
+"x": -2594.38,
+"z": -5134.92,
+"rot": 86.71,
+"largo": 26.91,
+"ancho": 25.17,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+-12.58,
+-13.36
+],
+[
+-12.18,
+12.92
+],
+[
+12.58,
+13.45
+],
+[
+12.58,
+-10.61
+],
+[
+3.53,
+-13.45
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_rosa",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.92,
+0.72,
+0.66
+]
+},
+{
+"id": "mapa/r120948417",
+"nombre": "Nuestra Señora de Fátima",
+"cx": -2587.7,
+"cz": 2954.0,
+"x": -2586.32,
+"z": 2944.05,
+"rot": 171.02,
+"largo": 76.03,
+"ancho": 28.13,
+"alto": 16.0,
+"h_caja": 13.2,
+"huella": [
+[
+8.6,
+-29.06
+],
+[
+-13.68,
+-38.01
+],
+[
+-14.06,
+-37.05
+],
+[
+-14.06,
+35.6
+],
+[
+-7.75,
+38.01
+],
+[
+11.92,
+-9.53
+],
+[
+13.57,
+-13.6
+],
+[
+14.06,
+-26.86
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "cantera_amarilla",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "way/549439158",
+"nombre": "Nuestra Señora de Lourdes",
+"cx": -2560.8,
+"cz": 2157.6,
+"x": -2562.75,
+"z": 2166.29,
+"rot": 157.99,
+"largo": 88.22,
+"ancho": 27.46,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+2.24,
+-44.11
+],
+[
+-13.73,
+-44.05
+],
+[
+-13.73,
+44.11
+],
+[
+2.9,
+44.1
+],
+[
+2.93,
+39.79
+],
+[
+2.97,
+19.42
+],
+[
+13.72,
+19.37
+],
+[
+13.73,
+-0.05
+],
+[
+2.24,
+0.01
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "ladrillo",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.72,
+0.42,
+0.32
+]
+},
+{
+"id": "mapa/1247324658",
+"nombre": "Parroquia de Santa María Magdalena",
+"cx": -2541.6,
+"cz": 5150.9,
+"x": -2545.32,
+"z": 5149.32,
+"rot": 67.39,
+"largo": 41.99,
+"ancho": 38.68,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+-12.67,
+-20.99
+],
+[
+-12.56,
+0.31
+],
+[
+-19.34,
+0.31
+],
+[
+-19.28,
+11.48
+],
+[
+-11.82,
+11.49
+],
+[
+-11.77,
+20.99
+],
+[
+12.1,
+20.99
+],
+[
+12.05,
+11.44
+],
+[
+19.34,
+11.44
+],
+[
+19.29,
+0.89
+],
+[
+12.13,
+0.9
+],
+[
+12.02,
+-20.99
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera_rosa",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.88,
+0.7,
+0.62
+]
+},
+{
+"id": "way/579686954",
+"nombre": "Nuestra Señora de la Paz",
+"cx": -2405.1,
+"cz": 436.2,
+"x": -2404.93,
+"z": 451.22,
+"rot": -179.17,
+"largo": 68.41,
+"ancho": 24.82,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+12.41,
+23.38
+],
+[
+12.41,
+-33.73
+],
+[
+-12.41,
+-34.2
+],
+[
+-11.88,
+23.64
+],
+[
+-10.17,
+28.47
+],
+[
+-6.39,
+32.3
+],
+[
+-0.81,
+34.2
+],
+[
+6.02,
+32.82
+],
+[
+10.48,
+28.75
+]
+],
+"torres": 2,
+"cupula": true,
+"color": "cantera_amarilla",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "way/1384119751",
+"nombre": "Parroquia de Nuestra Señora de Guadalupe",
+"cx": -2284.3,
+"cz": -5763.6,
+"x": -2296.83,
+"z": -5773.92,
+"rot": 79.67,
+"largo": 56.31,
+"ancho": 42.2,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+21.1,
+-28.16
+],
+[
+-21.1,
+12.33
+],
+[
+-17.99,
+15.52
+],
+[
+-20.03,
+19.73
+],
+[
+-20.11,
+24.71
+],
+[
+-18.36,
+28.16
+],
+[
+21.1,
+27.28
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "cantera_amarilla",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "mapa/h4f183f27",
+"nombre": "Parroquia de La Visitación",
+"cx": -2193.0,
+"cz": -7057.6,
+"x": -2191.77,
+"z": -7059.17,
+"rot": 91.65,
+"largo": 33.89,
+"ancho": 22.32,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+-11.16,
+-16.95
+],
+[
+-11.16,
+-4.11
+],
+[
+-11.16,
+16.95
+],
+[
+5.85,
+16.95
+],
+[
+11.12,
+7.58
+],
+[
+11.16,
+-12.14
+],
+[
+-5.1,
+-16.94
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "aplanado_ocre",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.9,
+0.76,
+0.52
+]
+},
+{
+"id": "mapa/hb72aee3f",
+"nombre": "Capilla San Atanasio",
+"cx": -2139.5,
+"cz": -1269.4,
+"x": -2140.05,
+"z": -1264.95,
+"rot": 177.25,
+"largo": 34.19,
+"ancho": 12.78,
+"alto": 10.3,
+"h_caja": 9.9,
+"huella": [
+[
+-6.38,
+13.43
+],
+[
+-1.14,
+13.42
+],
+[
+-1.13,
+17.08
+],
+[
+6.39,
+17.09
+],
+[
+6.39,
+-17.09
+],
+[
+-6.39,
+-17.09
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "mapa/h692ecab9",
+"nombre": "Santa Marta",
+"cx": -2034.9,
+"cz": 5718.8,
+"x": -2034.11,
+"z": 5717.72,
+"rot": -97.98,
+"largo": 21.18,
+"ancho": 11.35,
+"alto": 13.6,
+"h_caja": 13.2,
+"huella": [
+[
+5.68,
+2.96
+],
+[
+5.68,
+-10.58
+],
+[
+-5.68,
+-10.59
+],
+[
+-5.68,
+10.59
+],
+[
+5.67,
+10.59
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "ladrillo",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.72,
+0.42,
+0.32
+]
+},
+{
+"id": "way/273085091",
+"nombre": "Parroquia de Nuestra señora de Guadalupe",
+"cx": -1998.2,
+"cz": -7523.5,
+"x": -1999.95,
+"z": -7523.05,
+"rot": 179.02,
+"largo": 68.02,
+"ancho": 39.58,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+19.79,
+-34.01
+],
+[
+-19.79,
+-31.69
+],
+[
+-19.79,
+33.46
+],
+[
+12.85,
+34.01
+]
+],
+"torres": 2,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/125568781",
+"nombre": "Templo de San Luis Gonzaga y Santo Toribio Romo",
+"cx": -1928.8,
+"cz": 1125.1,
+"x": -1929.13,
+"z": 1130.14,
+"rot": 87.06,
+"largo": 68.31,
+"ancho": 32.29,
+"alto": 16.0,
+"h_caja": 13.2,
+"huella": [
+[
+7.45,
+-34.15
+],
+[
+-16.14,
+34.15
+],
+[
+16.14,
+34.15
+],
+[
+12.61,
+-33.72
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera_amarilla",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "mapa/hd5f89066",
+"nombre": "Parroquia San Francisco de Asís.",
+"cx": -1883.5,
+"cz": -4411.6,
+"x": -1883.46,
+"z": -4411.62,
+"rot": -7.01,
+"largo": 22.29,
+"ancho": 8.44,
+"alto": 10.3,
+"h_caja": 9.9,
+"huella": [
+[
+4.22,
+-11.14
+],
+[
+-4.22,
+-11.14
+],
+[
+-4.22,
+11.14
+],
+[
+4.22,
+11.14
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "mapa/1381267272",
+"nombre": "Parroquia de Santo Domingo Savio y Santa María Goretti",
+"cx": -1874.8,
+"cz": -3576.8,
+"x": -1869.69,
+"z": -3577.17,
+"rot": 53.41,
+"largo": 52.28,
+"ancho": 25.46,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+3.43,
+-25.5
+],
+[
+-2.1,
+-23.26
+],
+[
+-6.78,
+-19.57
+],
+[
+-10.27,
+-14.78
+],
+[
+-12.29,
+-9.21
+],
+[
+-12.73,
+-3.29
+],
+[
+-11.2,
+3.43
+],
+[
+-7.65,
+9.35
+],
+[
+-12.55,
+17.24
+],
+[
+-12.03,
+23.98
+],
+[
+-10.35,
+26.14
+],
+[
+12.73,
+25.69
+],
+[
+12.73,
+-21.18
+],
+[
+9.59,
+-21.0
+],
+[
+9.38,
+-26.14
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/693954559",
+"nombre": "Templo San Bernardo",
+"cx": -1489.2,
+"cz": -2280.4,
+"x": -1489.37,
+"z": -2277.79,
+"rot": 178.75,
+"largo": 62.78,
+"ancho": 42.32,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+21.16,
+18.55
+],
+[
+16.89,
+14.68
+],
+[
+20.13,
+11.47
+],
+[
+16.31,
+8.38
+],
+[
+19.29,
+5.71
+],
+[
+15.14,
+2.58
+],
+[
+18.4,
+-0.44
+],
+[
+14.76,
+-3.15
+],
+[
+17.6,
+-5.9
+],
+[
+14.15,
+-8.65
+],
+[
+16.79,
+-11.52
+],
+[
+13.66,
+-14.36
+],
+[
+17.11,
+-18.12
+],
+[
+2.64,
+-31.21
+],
+[
+-3.9,
+-31.39
+],
+[
+-17.41,
+-18.24
+],
+[
+-13.79,
+-14.57
+],
+[
+-16.91,
+-11.52
+],
+[
+-14.22,
+-8.79
+],
+[
+-17.68,
+-5.97
+],
+[
+-14.58,
+-3.26
+],
+[
+-18.51,
+-0.01
+],
+[
+-15.61,
+2.45
+],
+[
+-19.29,
+5.63
+],
+[
+-16.54,
+8.09
+],
+[
+-20.09,
+11.4
+],
+[
+-16.72,
+14.7
+],
+[
+-21.16,
+19.03
+],
+[
+-19.37,
+20.84
+],
+[
+-18.28,
+24.67
+],
+[
+-11.15,
+31.39
+],
+[
+10.17,
+31.39
+],
+[
+17.58,
+24.4
+],
+[
+19.05,
+20.83
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "ladrillo",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.72,
+0.42,
+0.32
+]
+},
+{
+"id": "way/681516512",
+"nombre": "Templo de Los Santos Ángeles",
+"cx": -1416.5,
+"cz": 360.4,
+"x": -1412.68,
+"z": 359.79,
+"rot": -90.0,
+"largo": 53.21,
+"ancho": 36.2,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+18.02,
+26.6
+],
+[
+18.1,
+12.83
+],
+[
+10.98,
+12.75
+],
+[
+10.98,
+-5.32
+],
+[
+8.56,
+-5.55
+],
+[
+8.56,
+-26.6
+],
+[
+-14.79,
+-26.6
+],
+[
+-15.02,
+0.22
+],
+[
+-18.1,
+0.44
+],
+[
+-18.1,
+15.3
+],
+[
+-1.14,
+15.52
+],
+[
+-0.7,
+26.17
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "aplanado_blanco",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.95,
+0.93,
+0.88
+]
+},
+{
+"id": "way/609058094",
+"nombre": "San Antonio",
+"cx": -1162.1,
+"cz": 1206.4,
+"x": -1164.12,
+"z": 1208.84,
+"rot": 94.99,
+"largo": 33.39,
+"ancho": 27.73,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+-1.75,
+-16.7
+],
+[
+-13.87,
+-8.14
+],
+[
+-13.87,
+7.12
+],
+[
+2.64,
+12.3
+],
+[
+6.41,
+16.7
+],
+[
+13.87,
+11.5
+],
+[
+11.24,
+6.64
+],
+[
+13.4,
+-11.79
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_ocre",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.9,
+0.76,
+0.52
+]
+},
+{
+"id": "way/487083930",
+"nombre": "Parroquia Dulce Nombre de Jesús",
+"cx": -958.2,
+"cz": -513.4,
+"x": -958.14,
+"z": -507.81,
+"rot": -0.74,
+"largo": 42.59,
+"ancho": 23.38,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+-11.69,
+-3.13
+],
+[
+-7.09,
+-3.12
+],
+[
+-7.09,
+21.29
+],
+[
+6.65,
+21.29
+],
+[
+6.65,
+-3.29
+],
+[
+11.69,
+-3.29
+],
+[
+11.69,
+-13.59
+],
+[
+6.65,
+-13.57
+],
+[
+6.65,
+-21.29
+],
+[
+-7.08,
+-21.29
+],
+[
+-7.09,
+-13.55
+],
+[
+-11.69,
+-13.55
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "relation/18441352",
+"nombre": "Templo San Miguel de Mezquitán",
+"cx": -906.4,
+"cz": -2822.2,
+"x": -909.28,
+"z": -2819.55,
+"rot": -96.44,
+"largo": 43.34,
+"ancho": 37.97,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+18.57,
+21.67
+],
+[
+18.99,
+-21.67
+],
+[
+-14.73,
+-21.65
+],
+[
+-18.99,
+-13.04
+],
+[
+-18.84,
+21.67
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "aplanado_ocre",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.9,
+0.76,
+0.52
+]
+},
+{
+"id": "relation/20358886",
+"nombre": "Sagrado Corazón de Jesús",
+"cx": -841.8,
+"cz": -7082.1,
+"x": -842.29,
+"z": -7080.4,
+"rot": 162.01,
+"largo": 46.81,
+"ancho": 26.48,
+"alto": 20.2,
+"h_caja": 19.8,
+"huella": [
+[
+13.24,
+-23.4
+],
+[
+-13.24,
+-16.29
+],
+[
+-12.01,
+23.4
+],
+[
+12.41,
+23.4
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera_amarilla",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "way/106463605",
+"nombre": "Templo de Nuestra Señora del Carmen",
+"cx": -661.8,
+"cz": 239.9,
+"x": -662.32,
+"z": 238.35,
+"rot": 91.82,
+"largo": 37.63,
+"ancho": 34.7,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+7.44,
+-18.82
+],
+[
+-4.34,
+-18.8
+],
+[
+-4.34,
+-5.63
+],
+[
+-17.35,
+-5.63
+],
+[
+-17.35,
+6.93
+],
+[
+-5.41,
+6.91
+],
+[
+-5.41,
+14.9
+],
+[
+-6.86,
+14.9
+],
+[
+-6.86,
+18.82
+],
+[
+16.79,
+18.69
+],
+[
+17.35,
+-13.41
+],
+[
+7.45,
+-13.41
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "mapa/1540138618",
+"nombre": "Parroquia de Cristo Rey",
+"cx": -623.1,
+"cz": 3508.0,
+"x": -627.47,
+"z": 3505.44,
+"rot": -53.04,
+"largo": 47.48,
+"ancho": 39.2,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+-19.6,
+14.3
+],
+[
+10.38,
+14.12
+],
+[
+10.38,
+23.74
+],
+[
+19.6,
+23.67
+],
+[
+19.6,
+-1.79
+],
+[
+16.19,
+-5.28
+],
+[
+11.27,
+-5.25
+],
+[
+11.26,
+-23.74
+],
+[
+-4.19,
+-23.63
+],
+[
+-4.19,
+-18.71
+],
+[
+-19.6,
+-18.62
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "aplanado_rosa",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.92,
+0.72,
+0.66
+]
+},
+{
+"id": "way/635436552",
+"nombre": "Nuestra Señora del Pilar",
+"cx": -521.0,
+"cz": 350.9,
+"x": -508.78,
+"z": 351.85,
+"rot": -89.61,
+"largo": 44.59,
+"ancho": 22.06,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+0.84,
+22.29
+],
+[
+2.08,
+21.95
+],
+[
+3.01,
+21.4
+],
+[
+3.8,
+20.66
+],
+[
+4.38,
+19.73
+],
+[
+11.03,
+19.73
+],
+[
+11.03,
+-22.29
+],
+[
+-11.02,
+-22.29
+],
+[
+-11.02,
+-7.22
+],
+[
+-11.03,
+5.27
+],
+[
+-4.12,
+5.27
+],
+[
+-4.35,
+17.8
+],
+[
+-4.09,
+19.23
+],
+[
+-3.54,
+20.33
+],
+[
+-2.7,
+21.25
+],
+[
+-1.66,
+21.91
+],
+[
+-0.43,
+22.28
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": true,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/680243082",
+"nombre": "Templo de Jesús María",
+"cx": -509.6,
+"cz": 21.5,
+"x": -503.16,
+"z": 20.33,
+"rot": -90.21,
+"largo": 57.48,
+"ancho": 21.71,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+10.85,
+28.74
+],
+[
+10.86,
+24.93
+],
+[
+8.3,
+24.92
+],
+[
+8.33,
+-28.73
+],
+[
+-10.85,
+-28.74
+],
+[
+-10.86,
+0.9
+],
+[
+-3.69,
+0.91
+],
+[
+-3.7,
+28.74
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "mapa/h99168fd3",
+"nombre": "Nuestra Señora de Dolores",
+"cx": -448.9,
+"cz": -1088.0,
+"x": -448.89,
+"z": -1087.96,
+"rot": -179.31,
+"largo": 19.1,
+"ancho": 13.53,
+"alto": 10.1,
+"h_caja": 6.6,
+"huella": [
+[
+-6.77,
+9.55
+],
+[
+6.77,
+9.54
+],
+[
+6.77,
+-9.54
+],
+[
+-6.77,
+-9.55
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "mapa/1342542848",
+"nombre": "Templo de San Felipe Neri",
+"cx": -440.3,
+"cz": -339.4,
+"x": -439.21,
+"z": -335.54,
+"rot": -1.59,
+"largo": 62.7,
+"ancho": 28.57,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+-14.2,
+31.35
+],
+[
+8.53,
+31.13
+],
+[
+8.27,
+3.29
+],
+[
+14.29,
+3.16
+],
+[
+14.2,
+-10.92
+],
+[
+7.54,
+-10.78
+],
+[
+7.46,
+-20.77
+],
+[
+14.14,
+-20.81
+],
+[
+14.07,
+-31.35
+],
+[
+-13.28,
+-31.27
+],
+[
+-13.18,
+-20.57
+],
+[
+-7.21,
+-20.63
+],
+[
+-7.13,
+-10.74
+],
+[
+-13.43,
+-10.74
+],
+[
+-13.42,
+3.31
+],
+[
+-6.57,
+3.31
+],
+[
+-6.41,
+21.76
+],
+[
+-14.29,
+21.83
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": true,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/125569608",
+"nombre": "Templo de Mexicaltzingo",
+"cx": -406.6,
+"cz": 1188.4,
+"x": -408.51,
+"z": 1194.31,
+"rot": -17.65,
+"largo": 51.51,
+"ancho": 16.68,
+"alto": 21.4,
+"h_caja": 21.0,
+"huella": [
+[
+-8.3,
+25.75
+],
+[
+8.18,
+25.76
+],
+[
+8.34,
+-18.78
+],
+[
+8.34,
+-25.76
+],
+[
+-8.34,
+-25.65
+],
+[
+-8.32,
+-18.63
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "mapa/hb54118e6",
+"nombre": "Templo San Diego de Alcalá",
+"cx": -367.4,
+"cz": -475.1,
+"x": -367.44,
+"z": -475.13,
+"rot": -92.55,
+"largo": 11.46,
+"ancho": 9.86,
+"alto": 7.4,
+"h_caja": 6.6,
+"huella": [
+[
+4.93,
+-5.73
+],
+[
+-4.93,
+-5.73
+],
+[
+-4.93,
+5.73
+],
+[
+4.93,
+5.73
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "cantera_rosa",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.88,
+0.7,
+0.62
+]
+},
+{
+"id": "mapa/hc56e95fc",
+"nombre": "Templo del Niño Jesús",
+"cx": -351.2,
+"cz": -2559.0,
+"x": -351.51,
+"z": -2559.52,
+"rot": 83.34,
+"largo": 29.48,
+"ancho": 28.57,
+"alto": 16.0,
+"h_caja": 13.2,
+"huella": [
+[
+-14.29,
+0.43
+],
+[
+-14.28,
+14.74
+],
+[
+4.01,
+14.74
+],
+[
+14.28,
+12.61
+],
+[
+14.29,
+-10.7
+],
+[
+6.6,
+-14.74
+],
+[
+-14.28,
+-14.74
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_ocre",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.9,
+0.76,
+0.52
+]
+},
+{
+"id": "way/680240514",
+"nombre": "Templo de Santa Teresa de Jesús",
+"cx": -332.1,
+"cz": 58.8,
+"x": -333.55,
+"z": 59.84,
+"rot": -88.87,
+"largo": 43.46,
+"ancho": 23.34,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+-7.99,
+21.73
+],
+[
+4.47,
+21.72
+],
+[
+4.47,
+15.46
+],
+[
+4.48,
+-2.43
+],
+[
+11.65,
+-2.44
+],
+[
+11.67,
+-21.73
+],
+[
+-11.67,
+-21.73
+],
+[
+-11.67,
+-17.34
+],
+[
+-7.98,
+-17.34
+],
+[
+-7.99,
+9.42
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/483270145",
+"nombre": "Templo de Nuestra Señora del Rayo",
+"cx": -322.0,
+"cz": 6618.4,
+"x": -322.22,
+"z": 6630.98,
+"rot": -170.52,
+"largo": 71.2,
+"ancho": 35.58,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+17.79,
+35.6
+],
+[
+17.79,
+-35.6
+],
+[
+-11.61,
+4.79
+],
+[
+-17.62,
+22.09
+],
+[
+-17.79,
+35.0
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "aplanado_blanco",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.95,
+0.93,
+0.88
+]
+},
+{
+"id": "mapa/h0b600eef",
+"nombre": "San Gabriel de la Dolorosa",
+"cx": -226.2,
+"cz": 4973.8,
+"x": -224.19,
+"z": 4973.52,
+"rot": -83.19,
+"largo": 15.09,
+"ancho": 7.04,
+"alto": 7.0,
+"h_caja": 6.6,
+"huella": [
+[
+0.13,
+5.94
+],
+[
+3.52,
+5.95
+],
+[
+3.52,
+-7.54
+],
+[
+-3.52,
+-7.54
+],
+[
+-3.52,
+7.54
+],
+[
+0.13,
+7.54
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "aplanado_rosa",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.92,
+0.72,
+0.66
+]
+},
+{
+"id": "way/479140914",
+"nombre": "Parroquia de Nuestra Señora del Sagrario",
+"cx": -181.4,
+"cz": -1551.5,
+"x": -181.45,
+"z": -1551.54,
+"rot": -88.05,
+"largo": 56.86,
+"ancho": 20.04,
+"alto": 15.0,
+"h_caja": 9.9,
+"huella": [
+[
+-10.02,
+28.43
+],
+[
+10.02,
+28.43
+],
+[
+10.02,
+-28.43
+],
+[
+-10.0,
+-28.42
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "ladrillo",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.72,
+0.42,
+0.32
+]
+},
+{
+"id": "way/220547356",
+"nombre": "Iglesia de La Merced",
+"cx": -153.7,
+"cz": -105.9,
+"x": -151.43,
+"z": -104.34,
+"rot": 3.39,
+"largo": 46.93,
+"ancho": 23.74,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+-10.71,
+-23.47
+],
+[
+-11.06,
+-9.23
+],
+[
+-11.87,
+23.47
+],
+[
+11.87,
+23.47
+],
+[
+10.99,
+-22.66
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": true,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/158309223",
+"nombre": "Templo de San José de Gracia",
+"cx": -53.9,
+"cz": -431.4,
+"x": -54.27,
+"z": -420.36,
+"rot": -178.52,
+"largo": 52.23,
+"ancho": 25.21,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+12.52,
+15.06
+],
+[
+12.61,
+3.18
+],
+[
+6.88,
+3.16
+],
+[
+6.93,
+-26.11
+],
+[
+-6.61,
+-26.11
+],
+[
+-6.6,
+3.04
+],
+[
+-12.6,
+3.04
+],
+[
+-12.6,
+7.67
+],
+[
+-12.61,
+15.22
+],
+[
+-6.75,
+15.23
+],
+[
+-6.78,
+22.05
+],
+[
+-5.72,
+24.33
+],
+[
+-3.12,
+25.82
+],
+[
+-0.1,
+26.11
+],
+[
+3.1,
+25.84
+],
+[
+5.85,
+24.35
+],
+[
+6.74,
+22.1
+],
+[
+6.77,
+15.04
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/144358074",
+"nombre": "Sagrario Metropolitano",
+"cx": -19.6,
+"cz": 3.1,
+"x": -20.23,
+"z": 9.01,
+"rot": 91.7,
+"largo": 47.98,
+"ancho": 29.93,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+9.73,
+-23.93
+],
+[
+-14.96,
+-23.99
+],
+[
+-14.96,
+23.99
+],
+[
+9.5,
+23.7
+],
+[
+9.5,
+7.86
+],
+[
+14.96,
+7.86
+],
+[
+14.95,
+4.11
+],
+[
+14.94,
+-6.39
+],
+[
+9.75,
+-6.39
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera_rosa",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.88,
+0.7,
+0.62
+]
+},
+{
+"id": "mapa/hd59753be",
+"nombre": "Parroquia Jesús nuestra pascua",
+"cx": 142.0,
+"cz": -4089.2,
+"x": 140.04,
+"z": -4088.76,
+"rot": -100.56,
+"largo": 43.49,
+"ancho": 29.05,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+14.52,
+-10.28
+],
+[
+13.7,
+-21.75
+],
+[
+5.28,
+-21.14
+],
+[
+-14.52,
+-19.71
+],
+[
+-14.52,
+17.51
+],
+[
+-14.22,
+21.75
+],
+[
+3.85,
+20.44
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/388586512",
+"nombre": "Templo de San Agustín",
+"cx": 228.3,
+"cz": 69.8,
+"x": 228.37,
+"z": 71.73,
+"rot": -177.49,
+"largo": 56.53,
+"ancho": 16.78,
+"alto": 12.6,
+"h_caja": 3.3,
+"huella": [
+[
+8.35,
+28.27
+],
+[
+8.39,
+19.25
+],
+[
+8.39,
+-28.27
+],
+[
+-8.38,
+-28.26
+],
+[
+-8.39,
+-7.63
+],
+[
+-8.39,
+28.21
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/483269938",
+"nombre": "Parroquia de San Tarsicio",
+"cx": 292.2,
+"cz": 7016.6,
+"x": 290.16,
+"z": 7012.71,
+"rot": -70.55,
+"largo": 37.22,
+"ancho": 29.4,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+-12.98,
+18.61
+],
+[
+14.7,
+18.61
+],
+[
+14.04,
+7.12
+],
+[
+14.18,
+-13.27
+],
+[
+11.0,
+-16.35
+],
+[
+-14.7,
+-18.61
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera_gris",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.74,
+0.72,
+0.68
+]
+},
+{
+"id": "way/479088485",
+"nombre": "Parroquia de Nuestra Señora del Refugio",
+"cx": 301.4,
+"cz": -4938.5,
+"x": 297.88,
+"z": -4933.58,
+"rot": 158.41,
+"largo": 42.17,
+"ancho": 19.83,
+"alto": 14.9,
+"h_caja": 9.9,
+"huella": [
+[
+9.91,
+-21.08
+],
+[
+-9.6,
+-20.36
+],
+[
+-9.91,
+17.21
+],
+[
+-4.58,
+17.78
+],
+[
+-4.63,
+21.08
+],
+[
+9.91,
+20.89
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera_gris",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.74,
+0.72,
+0.68
+]
+},
+{
+"id": "way/547307815",
+"nombre": "Templo de Santa María de Gracia",
+"cx": 308.4,
+"cz": -77.8,
+"x": 300.21,
+"z": -77.61,
+"rot": 91.23,
+"largo": 52.9,
+"ancho": 15.78,
+"alto": 11.8,
+"h_caja": 6.6,
+"huella": [
+[
+1.6,
+-26.38
+],
+[
+-7.89,
+-26.45
+],
+[
+-7.89,
+26.45
+],
+[
+-4.24,
+25.76
+],
+[
+7.75,
+24.99
+],
+[
+7.89,
+16.28
+],
+[
+2.66,
+16.38
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera_amarilla",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "way/1271841587",
+"nombre": "Templo de San Sebastián de Analco",
+"cx": 387.1,
+"cz": 1129.4,
+"x": 387.79,
+"z": 1131.72,
+"rot": -108.27,
+"largo": 72.58,
+"ancho": 32.73,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+2.15,
+36.29
+],
+[
+2.14,
+9.63
+],
+[
+16.36,
+9.68
+],
+[
+16.36,
+-4.92
+],
+[
+1.44,
+-4.97
+],
+[
+1.44,
+-36.26
+],
+[
+-7.9,
+-36.29
+],
+[
+-7.9,
+-5.79
+],
+[
+-16.36,
+-5.82
+],
+[
+-16.36,
+9.22
+],
+[
+-7.75,
+9.26
+],
+[
+-7.74,
+36.26
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/479407893",
+"nombre": "Parroquia Madre del Redentor",
+"cx": 443.6,
+"cz": -4673.9,
+"x": 442.33,
+"z": -4674.43,
+"rot": 70.78,
+"largo": 38.56,
+"ancho": 26.0,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+-11.6,
+-19.28
+],
+[
+-13.0,
+-8.14
+],
+[
+-13.0,
+14.64
+],
+[
+-2.56,
+19.28
+],
+[
+5.93,
+17.51
+],
+[
+11.05,
+13.65
+],
+[
+13.0,
+4.1
+],
+[
+3.82,
+-4.54
+],
+[
+3.66,
+-9.22
+],
+[
+1.66,
+-14.13
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_blanco",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.95,
+0.93,
+0.88
+]
+},
+{
+"id": "mapa/g167225075",
+"nombre": "Parroquia San Judas Tadeo",
+"cx": 448.9,
+"cz": -2332.7,
+"x": 449.12,
+"z": -2334.2,
+"rot": 173.52,
+"largo": 28.01,
+"ancho": 21.76,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+3.73,
+-14.0
+],
+[
+-3.27,
+-14.0
+],
+[
+-10.88,
+5.0
+],
+[
+-10.87,
+14.0
+],
+[
+10.88,
+14.0
+],
+[
+10.88,
+-14.0
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera_amarilla",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "way/1263252030",
+"nombre": "Templo de San Juan de Dios",
+"cx": 597.7,
+"cz": 203.2,
+"x": 596.42,
+"z": 200.69,
+"rot": 71.77,
+"largo": 39.36,
+"ancho": 20.01,
+"alto": 15.0,
+"h_caja": 9.9,
+"huella": [
+[
+-5.88,
+-19.68
+],
+[
+-5.91,
+-6.47
+],
+[
+-5.91,
+0.78
+],
+[
+-10.0,
+0.76
+],
+[
+-9.99,
+2.98
+],
+[
+-10.01,
+9.44
+],
+[
+-10.0,
+11.23
+],
+[
+-5.84,
+11.22
+],
+[
+-5.83,
+19.66
+],
+[
+4.49,
+19.68
+],
+[
+4.47,
+9.96
+],
+[
+10.01,
+9.97
+],
+[
+9.99,
+0.69
+],
+[
+4.66,
+0.68
+],
+[
+4.64,
+-19.62
+],
+[
+-0.3,
+-19.65
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/1272083940",
+"nombre": "Templo de San José de Analco",
+"cx": 678.1,
+"cz": 1018.1,
+"x": 670.26,
+"z": 1016.39,
+"rot": 72.61,
+"largo": 47.67,
+"ancho": 40.77,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+-9.77,
+-23.84
+],
+[
+-9.67,
+2.02
+],
+[
+-20.39,
+2.13
+],
+[
+-20.35,
+10.9
+],
+[
+-9.59,
+10.75
+],
+[
+-9.58,
+15.53
+],
+[
+-4.62,
+15.6
+],
+[
+-4.63,
+23.83
+],
+[
+1.6,
+23.83
+],
+[
+6.33,
+23.84
+],
+[
+6.32,
+15.73
+],
+[
+11.66,
+15.79
+],
+[
+11.64,
+10.44
+],
+[
+20.39,
+10.31
+],
+[
+20.36,
+1.71
+],
+[
+11.45,
+1.8
+],
+[
+11.35,
+-23.84
+]
+],
+"torres": 2,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/479407896",
+"nombre": "Parroquia Santa Elena de la Cruz",
+"cx": 686.9,
+"cz": -4080.4,
+"x": 688.09,
+"z": -4080.45,
+"rot": 0.27,
+"largo": 51.71,
+"ancho": 22.88,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+-11.44,
+-0.81
+],
+[
+-10.16,
+8.33
+],
+[
+-5.98,
+16.57
+],
+[
+-0.76,
+21.99
+],
+[
+5.72,
+25.85
+],
+[
+11.44,
+25.74
+],
+[
+11.44,
+-25.73
+],
+[
+5.32,
+-25.85
+],
+[
+-1.54,
+-21.52
+],
+[
+-6.9,
+-15.43
+],
+[
+-10.19,
+-8.43
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/217202638",
+"nombre": "Nuestra Señora del Rosario",
+"cx": 730.4,
+"cz": -1045.4,
+"x": 727.92,
+"z": -1031.99,
+"rot": -175.45,
+"largo": 46.64,
+"ancho": 46.36,
+"alto": 16.0,
+"h_caja": 13.2,
+"huella": [
+[
+23.18,
+21.49
+],
+[
+23.18,
+-23.32
+],
+[
+-22.4,
+-23.18
+],
+[
+-23.18,
+16.63
+],
+[
+-12.14,
+16.54
+],
+[
+-11.97,
+13.11
+],
+[
+-10.47,
+14.63
+],
+[
+-8.58,
+15.43
+],
+[
+-5.54,
+15.34
+],
+[
+-5.16,
+18.71
+],
+[
+-4.39,
+21.13
+],
+[
+-1.83,
+23.05
+],
+[
+0.1,
+23.32
+],
+[
+2.3,
+22.85
+],
+[
+4.27,
+21.18
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "aplanado_ocre",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.9,
+0.76,
+0.52
+]
+},
+{
+"id": "way/1247335727",
+"nombre": "Templo de Santo Domingo",
+"cx": 765.3,
+"cz": -3263.1,
+"x": 763.77,
+"z": -3262.08,
+"rot": 84.08,
+"largo": 30.12,
+"ancho": 28.94,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+-13.69,
+-15.06
+],
+[
+-14.47,
+-8.68
+],
+[
+-14.47,
+-1.83
+],
+[
+-14.14,
+6.85
+],
+[
+-13.23,
+10.14
+],
+[
+-11.35,
+12.85
+],
+[
+-9.05,
+14.23
+],
+[
+-3.84,
+15.06
+],
+[
+1.84,
+14.87
+],
+[
+10.18,
+14.33
+],
+[
+11.99,
+13.67
+],
+[
+13.32,
+12.42
+],
+[
+14.19,
+10.45
+],
+[
+14.47,
+3.15
+],
+[
+14.14,
+-2.38
+],
+[
+13.7,
+-5.54
+],
+[
+13.11,
+-6.66
+],
+[
+12.13,
+-7.58
+],
+[
+8.46,
+-9.57
+],
+[
+3.18,
+-11.57
+],
+[
+-1.79,
+-13.08
+],
+[
+-8.58,
+-14.34
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera_rosa",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.88,
+0.7,
+0.62
+]
+},
+{
+"id": "way/479407905",
+"nombre": "Templo de San José Esposo de María",
+"cx": 844.1,
+"cz": -6352.8,
+"x": 844.71,
+"z": -6352.78,
+"rot": 80.77,
+"largo": 39.46,
+"ancho": 27.47,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+-13.73,
+-19.73
+],
+[
+-11.47,
+17.48
+],
+[
+11.23,
+19.73
+],
+[
+13.73,
+-19.73
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_blanco",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.95,
+0.93,
+0.88
+]
+},
+{
+"id": "way/482939419",
+"nombre": "Parroquia de Nuestra Señora de Guadalupe",
+"cx": 864.1,
+"cz": 7444.0,
+"x": 856.93,
+"z": 7445.59,
+"rot": -79.12,
+"largo": 40.14,
+"ancho": 20.19,
+"alto": 15.1,
+"h_caja": 3.3,
+"huella": [
+[
+-10.1,
+20.07
+],
+[
+5.2,
+20.03
+],
+[
+5.2,
+-14.78
+],
+[
+10.09,
+-14.78
+],
+[
+10.1,
+-20.07
+],
+[
+-6.12,
+-20.03
+],
+[
+-6.11,
+-14.55
+],
+[
+-10.1,
+-14.55
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera_gris",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.74,
+0.72,
+0.68
+]
+},
+{
+"id": "way/1542806998",
+"nombre": "Santo Niño de Atocha",
+"cx": 956.3,
+"cz": -4709.2,
+"x": 949.72,
+"z": -4706.7,
+"rot": -79.71,
+"largo": 50.94,
+"ancho": 41.96,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+-19.04,
+25.47
+],
+[
+11.93,
+9.39
+],
+[
+19.76,
+7.17
+],
+[
+20.98,
+-22.67
+],
+[
+9.79,
+-23.73
+],
+[
+-2.62,
+-25.47
+],
+[
+-9.99,
+-25.22
+],
+[
+-20.98,
+-21.65
+],
+[
+-20.98,
+14.7
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/1299581636",
+"nombre": "Templo de Santa Inés",
+"cx": 966.5,
+"cz": -1737.3,
+"x": 970.26,
+"z": -1736.22,
+"rot": 90.66,
+"largo": 39.36,
+"ancho": 18.51,
+"alto": 13.9,
+"h_caja": 6.6,
+"huella": [
+[
+4.69,
+-19.68
+],
+[
+0.39,
+-19.62
+],
+[
+-0.07,
+-16.21
+],
+[
+-9.26,
+-16.75
+],
+[
+-9.26,
+19.68
+],
+[
+0.79,
+19.11
+],
+[
+1.07,
+8.35
+],
+[
+9.26,
+8.24
+],
+[
+8.94,
+-10.17
+],
+[
+4.26,
+-10.43
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_ocre",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.9,
+0.76,
+0.52
+]
+},
+{
+"id": "way/479407890",
+"nombre": "Templo del Divino Rostro",
+"cx": 999.7,
+"cz": -5149.6,
+"x": 999.3,
+"z": -5147.45,
+"rot": -175.06,
+"largo": 29.26,
+"ancho": 25.88,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+12.94,
+14.53
+],
+[
+12.94,
+-4.96
+],
+[
+12.57,
+-10.73
+],
+[
+-8.31,
+-14.63
+],
+[
+-8.39,
+8.24
+],
+[
+-12.94,
+7.7
+],
+[
+-12.61,
+14.63
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/327908018",
+"nombre": "Nuestra Señora del Refugio",
+"cx": 1091.2,
+"cz": -5857.4,
+"x": 1090.96,
+"z": -5857.45,
+"rot": 58.87,
+"largo": 55.21,
+"ancho": 20.45,
+"alto": 15.3,
+"h_caja": 3.3,
+"huella": [
+[
+-9.36,
+-27.61
+],
+[
+-10.22,
+27.61
+],
+[
+10.22,
+27.61
+],
+[
+9.51,
+-26.63
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "aplanado_ocre",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.9,
+0.76,
+0.52
+]
+},
+{
+"id": "mapa/hf10c323d",
+"nombre": "Parroquia La Purísima Concepción",
+"cx": 1375.9,
+"cz": 478.8,
+"x": 1375.06,
+"z": 478.38,
+"rot": -106.43,
+"largo": 13.04,
+"ancho": 8.48,
+"alto": 10.3,
+"h_caja": 9.9,
+"huella": [
+[
+0.47,
+-6.51
+],
+[
+0.46,
+-2.63
+],
+[
+-4.24,
+-2.63
+],
+[
+-4.24,
+6.52
+],
+[
+4.24,
+6.52
+],
+[
+4.24,
+-6.52
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "cantera_gris",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.74,
+0.72,
+0.68
+]
+},
+{
+"id": "mapa/hc2244b70",
+"nombre": "Parroquia San Vicente de Paúl",
+"cx": 1396.4,
+"cz": -542.2,
+"x": 1393.72,
+"z": -542.13,
+"rot": 91.37,
+"largo": 22.21,
+"ancho": 7.9,
+"alto": 10.3,
+"h_caja": 9.9,
+"huella": [
+[
+-3.95,
+-11.11
+],
+[
+-3.95,
+11.1
+],
+[
+0.02,
+11.11
+],
+[
+0.02,
+6.92
+],
+[
+3.95,
+6.93
+],
+[
+3.94,
+3.84
+],
+[
+0.01,
+3.83
+],
+[
+0.01,
+-11.1
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "cantera_amarilla",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "way/479427266",
+"nombre": "Templo de La Santa Cruz de La Reconciliación",
+"cx": 1444.6,
+"cz": -6914.9,
+"x": 1444.63,
+"z": -6914.9,
+"rot": -102.12,
+"largo": 31.67,
+"ancho": 25.1,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+12.55,
+15.83
+],
+[
+12.55,
+-15.77
+],
+[
+-12.55,
+-15.83
+],
+[
+-12.55,
+15.76
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera_rosa",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.88,
+0.7,
+0.62
+]
+},
+{
+"id": "mapa/hb125a367",
+"nombre": "Iglesia Jesús de Nazareth",
+"cx": 1570.1,
+"cz": 1086.4,
+"x": 1568.73,
+"z": 1086.97,
+"rot": 162.29,
+"largo": 18.05,
+"ancho": 6.58,
+"alto": 7.0,
+"h_caja": 6.6,
+"huella": [
+[
+-3.29,
+-9.02
+],
+[
+-3.29,
+-2.41
+],
+[
+-1.24,
+-2.41
+],
+[
+-1.24,
+6.04
+],
+[
+-3.29,
+6.04
+],
+[
+-3.29,
+9.02
+],
+[
+3.29,
+9.02
+],
+[
+3.29,
+-9.02
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "aplanado_rosa",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.92,
+0.72,
+0.66
+]
+},
+{
+"id": "way/482939430",
+"nombre": "Parroquia Padre Nuestro",
+"cx": 1674.0,
+"cz": 7604.7,
+"x": 1673.46,
+"z": 7609.94,
+"rot": 179.4,
+"largo": 33.71,
+"ancho": 28.71,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+14.36,
+-16.86
+],
+[
+-12.74,
+-16.3
+],
+[
+-14.36,
+16.21
+],
+[
+-10.72,
+16.17
+],
+[
+2.97,
+16.86
+],
+[
+2.63,
+10.76
+],
+[
+14.36,
+10.07
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera_rosa",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.88,
+0.7,
+0.62
+]
+},
+{
+"id": "mapa/ha9d4945b_c",
+"nombre": "Parroquia San Martín de Tours",
+"cx": 1900.1,
+"cz": -274.9,
+"x": 1900.06,
+"z": -274.89,
+"rot": -88.04,
+"largo": 42.48,
+"ancho": 32.7,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+16.35,
+-21.24
+],
+[
+-16.34,
+-21.24
+],
+[
+-16.35,
+21.24
+],
+[
+16.35,
+21.24
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/479402406",
+"nombre": "Parroquia del Señor de los Rayos",
+"cx": 1902.6,
+"cz": -4722.7,
+"x": 1902.92,
+"z": -4724.97,
+"rot": 91.02,
+"largo": 38.06,
+"ancho": 35.89,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+4.4,
+-19.03
+],
+[
+-10.28,
+-19.03
+],
+[
+-17.33,
+-12.98
+],
+[
+-17.94,
+11.69
+],
+[
+-10.28,
+19.03
+],
+[
+4.39,
+19.03
+],
+[
+4.39,
+12.81
+],
+[
+17.94,
+-0.2
+],
+[
+4.4,
+-14.6
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera_rosa",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.88,
+0.7,
+0.62
+]
+},
+{
+"id": "way/572068842",
+"nombre": "Inmaculado Corazon de María",
+"cx": 2039.2,
+"cz": -1742.2,
+"x": 2041.88,
+"z": -1739.1,
+"rot": 64.71,
+"largo": 38.52,
+"ancho": 35.05,
+"alto": 20.4,
+"h_caja": 20.0,
+"huella": [
+[
+-17.53,
+-19.05
+],
+[
+-17.53,
+19.26
+],
+[
+16.53,
+19.24
+],
+[
+17.53,
+-18.92
+],
+[
+9.07,
+-19.26
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/480242792",
+"nombre": "Templo Dulce Corazón de María",
+"cx": 2228.1,
+"cz": -5554.4,
+"x": 2228.06,
+"z": -5554.41,
+"rot": -87.06,
+"largo": 46.21,
+"ancho": 34.97,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+-17.48,
+23.1
+],
+[
+17.47,
+23.08
+],
+[
+17.48,
+-23.1
+],
+[
+-17.48,
+-23.08
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "cantera_amarilla",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "mapa/h8f017106",
+"nombre": "María Reina del Rosario",
+"cx": 2341.5,
+"cz": 4579.1,
+"x": 2340.55,
+"z": 4576.88,
+"rot": 109.51,
+"largo": 30.76,
+"ancho": 23.51,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+-6.15,
+-15.37
+],
+[
+-11.76,
+-2.91
+],
+[
+-11.76,
+6.89
+],
+[
+-9.88,
+15.38
+],
+[
+11.75,
+15.36
+],
+[
+11.76,
+-2.91
+],
+[
+-0.61,
+-15.38
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_rosa",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.92,
+0.72,
+0.66
+]
+},
+{
+"id": "mapa/1380104264",
+"nombre": "Parroquia La Divina Providencia",
+"cx": 2418.2,
+"cz": 1177.0,
+"x": 2418.78,
+"z": 1177.3,
+"rot": 160.75,
+"largo": 64.87,
+"ancho": 39.0,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+19.5,
+-11.79
+],
+[
+11.34,
+-11.78
+],
+[
+11.28,
+-32.43
+],
+[
+-9.52,
+-32.29
+],
+[
+-9.46,
+-11.73
+],
+[
+-19.46,
+-11.7
+],
+[
+-19.5,
+12.19
+],
+[
+-9.39,
+12.16
+],
+[
+-9.35,
+32.43
+],
+[
+11.45,
+32.29
+],
+[
+11.4,
+12.11
+],
+[
+19.5,
+12.09
+]
+],
+"torres": 2,
+"cupula": true,
+"color": "cantera_amarilla",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "way/480242815",
+"nombre": "Parroquia La Divina Providencia",
+"cx": 2446.5,
+"cz": -5897.5,
+"x": 2446.47,
+"z": -5897.52,
+"rot": 164.91,
+"largo": 31.25,
+"ancho": 17.19,
+"alto": 12.9,
+"h_caja": 3.3,
+"huella": [
+[
+8.6,
+-15.63
+],
+[
+-8.58,
+-15.56
+],
+[
+-8.6,
+15.63
+],
+[
+8.6,
+15.57
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_rosa",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.92,
+0.72,
+0.66
+]
+},
+{
+"id": "way/592498677",
+"nombre": "Parroquia de Santa Ana",
+"cx": 2467.2,
+"cz": -1020.5,
+"x": 2467.35,
+"z": -1017.67,
+"rot": -168.39,
+"largo": 32.91,
+"ancho": 29.26,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+14.63,
+10.92
+],
+[
+14.63,
+-6.78
+],
+[
+-0.84,
+-16.46
+],
+[
+-14.35,
+-9.12
+],
+[
+-14.63,
+8.16
+],
+[
+-3.2,
+16.29
+],
+[
+1.13,
+16.46
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera_rosa",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.88,
+0.7,
+0.62
+]
+},
+{
+"id": "mapa/h04798391",
+"nombre": "Templo del Corazón Eucarístico de Jesús",
+"cx": 2491.0,
+"cz": -2669.7,
+"x": 2489.21,
+"z": -2672.43,
+"rot": 116.35,
+"largo": 38.91,
+"ancho": 31.73,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+-10.64,
+-19.45
+],
+[
+-15.84,
+-6.61
+],
+[
+-15.87,
+8.08
+],
+[
+-10.68,
+19.45
+],
+[
+15.84,
+19.45
+],
+[
+15.87,
+1.38
+],
+[
+-1.68,
+-19.45
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/1377593047",
+"nombre": "Parroquia Santa Margarita María Alacoque",
+"cx": 2833.9,
+"cz": -3133.3,
+"x": 2833.43,
+"z": -3132.68,
+"rot": 63.4,
+"largo": 48.74,
+"ancho": 37.35,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+-18.68,
+-24.37
+],
+[
+-18.68,
+16.31
+],
+[
+-11.0,
+16.35
+],
+[
+-11.01,
+21.38
+],
+[
+-1.26,
+24.37
+],
+[
+8.96,
+21.5
+],
+[
+8.96,
+16.94
+],
+[
+12.78,
+16.97
+],
+[
+12.79,
+10.91
+],
+[
+18.64,
+10.96
+],
+[
+18.68,
+-8.48
+],
+[
+13.3,
+-8.51
+],
+[
+13.33,
+-15.5
+],
+[
+8.15,
+-15.54
+],
+[
+-1.56,
+-21.3
+],
+[
+-10.42,
+-16.7
+],
+[
+-14.34,
+-18.34
+],
+[
+-14.34,
+-24.35
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "aplanado_rosa",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.92,
+0.72,
+0.66
+]
+},
+{
+"id": "way/480334288",
+"nombre": "Parroquia Nuestra Señora de la Salud",
+"cx": 2956.1,
+"cz": -6853.4,
+"x": 2958.42,
+"z": -6850.74,
+"rot": 165.0,
+"largo": 45.31,
+"ancho": 39.7,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+19.57,
+0.32
+],
+[
+11.66,
+1.0
+],
+[
+10.67,
+-1.61
+],
+[
+10.95,
+-4.83
+],
+[
+10.84,
+-21.46
+],
+[
+-8.28,
+-22.65
+],
+[
+-9.78,
+-5.6
+],
+[
+-9.1,
+-0.9
+],
+[
+-18.64,
+0.22
+],
+[
+-19.85,
+22.65
+],
+[
+9.07,
+22.65
+],
+[
+10.4,
+16.85
+],
+[
+19.85,
+18.62
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_ocre",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.9,
+0.76,
+0.52
+]
+},
+{
+"id": "mapa/h4454fd99",
+"nombre": "Parroquia Nuestra Señora de la Defensa",
+"cx": 3048.4,
+"cz": 3418.2,
+"x": 3048.37,
+"z": 3419.07,
+"rot": -35.07,
+"largo": 30.47,
+"ancho": 7.6,
+"alto": 7.0,
+"h_caja": 6.6,
+"huella": [
+[
+3.8,
+15.23
+],
+[
+3.8,
+-1.25
+],
+[
+3.79,
+-9.02
+],
+[
+0.15,
+-15.23
+],
+[
+-3.8,
+-15.24
+],
+[
+-3.8,
+-1.25
+],
+[
+-3.8,
+5.44
+],
+[
+-3.8,
+15.24
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/479402381",
+"nombre": "Parroquia de La Encarnación",
+"cx": 3217.7,
+"cz": -4050.7,
+"x": 3218.3,
+"z": -4048.57,
+"rot": -106.3,
+"largo": 42.19,
+"ancho": 25.26,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+0.71,
+21.09
+],
+[
+1.19,
+14.84
+],
+[
+12.63,
+14.41
+],
+[
+12.63,
+-13.24
+],
+[
+3.15,
+-11.06
+],
+[
+1.67,
+-21.09
+],
+[
+-6.72,
+-20.11
+],
+[
+-12.63,
+-11.68
+],
+[
+-12.63,
+3.16
+],
+[
+-12.56,
+16.24
+],
+[
+-7.53,
+20.6
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera_gris",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.74,
+0.72,
+0.68
+]
+},
+{
+"id": "mapa/he1e499da",
+"nombre": "Templo Santa María Reyna",
+"cx": 3271.5,
+"cz": -1254.7,
+"x": 3274.94,
+"z": -1255.28,
+"rot": 157.88,
+"largo": 25.23,
+"ancho": 12.81,
+"alto": 10.3,
+"h_caja": 9.9,
+"huella": [
+[
+-6.41,
+12.61
+],
+[
+6.41,
+12.61
+],
+[
+6.4,
+6.31
+],
+[
+4.28,
+6.3
+],
+[
+4.3,
+-5.8
+],
+[
+6.4,
+-5.79
+],
+[
+6.4,
+-9.68
+],
+[
+4.29,
+-9.67
+],
+[
+4.29,
+-12.61
+],
+[
+-6.41,
+-12.61
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "cantera_rosa",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.88,
+0.7,
+0.62
+]
+},
+{
+"id": "mapa/1377584046",
+"nombre": "Parroquia San José Obrero",
+"cx": 3447.4,
+"cz": -2202.1,
+"x": 3447.39,
+"z": -2202.05,
+"rot": 150.53,
+"largo": 46.11,
+"ancho": 30.91,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+15.45,
+-23.05
+],
+[
+-15.45,
+-22.87
+],
+[
+-15.45,
+23.05
+],
+[
+15.45,
+22.87
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "aplanado_ocre",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.9,
+0.76,
+0.52
+]
+},
+{
+"id": "way/1491325753",
+"nombre": "Santuario de Nuestra Señora de la Soledad",
+"cx": 3578.7,
+"cz": 4113.3,
+"x": 3578.7,
+"z": 4110.76,
+"rot": 1.14,
+"largo": 40.65,
+"ancho": 20.65,
+"alto": 15.5,
+"h_caja": 6.6,
+"huella": [
+[
+-10.33,
+3.05
+],
+[
+-10.33,
+13.53
+],
+[
+-5.32,
+13.52
+],
+[
+-5.29,
+20.32
+],
+[
+5.41,
+20.3
+],
+[
+5.39,
+13.45
+],
+[
+10.32,
+13.43
+],
+[
+10.33,
+3.29
+],
+[
+5.36,
+3.29
+],
+[
+5.32,
+-15.59
+],
+[
+5.31,
+-20.32
+],
+[
+-5.4,
+-20.32
+],
+[
+-5.39,
+-15.62
+],
+[
+-5.35,
+3.04
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera_amarilla",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "way/1191329162",
+"nombre": "Parroquia el Señor de la Misericordia",
+"cx": 3628.2,
+"cz": 1162.7,
+"x": 3627.23,
+"z": 1165.64,
+"rot": 163.68,
+"largo": 36.18,
+"ancho": 34.06,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+17.03,
+6.82
+],
+[
+6.5,
+6.63
+],
+[
+5.72,
+-18.09
+],
+[
+-6.81,
+-17.27
+],
+[
+-6.84,
+5.69
+],
+[
+-17.03,
+5.68
+],
+[
+-16.79,
+17.3
+],
+[
+17.03,
+18.09
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "mapa/g1249963906",
+"nombre": "Parroquia San Pedro Apóstol",
+"cx": 3665.1,
+"cz": 4028.0,
+"x": 3667.92,
+"z": 4027.84,
+"rot": -86.77,
+"largo": 28.01,
+"ancho": 23.11,
+"alto": 20.2,
+"h_caja": 19.8,
+"huella": [
+[
+-0.16,
+14.0
+],
+[
+11.55,
+14.0
+],
+[
+11.55,
+-14.0
+],
+[
+-11.55,
+-14.0
+],
+[
+-11.55,
+14.0
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/479402373",
+"nombre": "Parroquia de Santa Isabel",
+"cx": 3691.1,
+"cz": -4294.8,
+"x": 3689.02,
+"z": -4291.53,
+"rot": -100.04,
+"largo": 71.25,
+"ancho": 39.05,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+19.53,
+34.68
+],
+[
+19.53,
+-35.62
+],
+[
+-19.19,
+-35.56
+],
+[
+-19.53,
+-6.7
+],
+[
+-18.22,
+35.62
+]
+],
+"torres": 2,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "mapa/haf1707d2",
+"nombre": "Parroquia Jesús El Divino Preso",
+"cx": 3734.0,
+"cz": 540.7,
+"x": 3735.15,
+"z": 538.95,
+"rot": -106.76,
+"largo": 18.1,
+"ancho": 14.68,
+"alto": 11.0,
+"h_caja": 9.9,
+"huella": [
+[
+7.34,
+-9.04
+],
+[
+-7.34,
+-9.05
+],
+[
+-7.34,
+1.77
+],
+[
+6.14,
+1.76
+],
+[
+6.14,
+9.05
+],
+[
+7.34,
+9.04
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "aplanado_rosa",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.92,
+0.72,
+0.66
+]
+},
+{
+"id": "mapa/1436576237",
+"nombre": "Templo de Nuestra Señora de La Esperanza",
+"cx": 3843.5,
+"cz": -3351.8,
+"x": 3855.07,
+"z": -3347.65,
+"rot": -108.78,
+"largo": 43.08,
+"ancho": 15.76,
+"alto": 11.8,
+"h_caja": 9.9,
+"huella": [
+[
+7.88,
+-21.47
+],
+[
+-7.88,
+-21.54
+],
+[
+-7.88,
+15.35
+],
+[
+-7.03,
+17.44
+],
+[
+-5.65,
+19.23
+],
+[
+-3.84,
+20.57
+],
+[
+-1.58,
+21.4
+],
+[
+0.8,
+21.54
+],
+[
+3.13,
+20.98
+],
+[
+5.19,
+19.75
+],
+[
+6.84,
+17.92
+],
+[
+7.88,
+15.66
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "aplanado_blanco",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.95,
+0.93,
+0.88
+]
+},
+{
+"id": "mapa/1380071048",
+"nombre": "Templo de Talpita (Santuario de Nuestra Señora de Talpa)",
+"cx": 3951.8,
+"cz": -970.8,
+"x": 3949.67,
+"z": -973.14,
+"rot": -18.05,
+"largo": 41.52,
+"ancho": 27.41,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+-13.7,
+20.76
+],
+[
+13.69,
+20.65
+],
+[
+13.69,
+7.92
+],
+[
+13.7,
+-20.76
+],
+[
+-13.7,
+-20.66
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/481866140",
+"nombre": "Parroquia de San Miguel Árcangel",
+"cx": 3997.9,
+"cz": 5134.8,
+"x": 3993.21,
+"z": 5145.81,
+"rot": 178.95,
+"largo": 70.41,
+"ancho": 48.43,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+24.21,
+-35.21
+],
+[
+-24.21,
+-35.21
+],
+[
+-22.34,
+21.95
+],
+[
+-16.06,
+23.55
+],
+[
+-15.57,
+35.21
+],
+[
+-3.02,
+33.86
+],
+[
+-2.65,
+23.58
+],
+[
+23.85,
+21.16
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "aplanado_ocre",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.9,
+0.76,
+0.52
+]
+},
+{
+"id": "way/480539911",
+"nombre": "Parroquia del Señor del Perdón",
+"cx": 4124.5,
+"cz": -2588.4,
+"x": 4121.27,
+"z": -2588.49,
+"rot": 75.73,
+"largo": 48.43,
+"ancho": 27.91,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+-13.96,
+-23.86
+],
+[
+-13.96,
+15.11
+],
+[
+-10.73,
+21.67
+],
+[
+-3.3,
+24.21
+],
+[
+4.02,
+22.31
+],
+[
+8.02,
+15.9
+],
+[
+8.25,
+-11.52
+],
+[
+13.96,
+-11.51
+],
+[
+13.83,
+-24.21
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "aplanado_blanco",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.95,
+0.93,
+0.88
+]
+},
+{
+"id": "mapa/1380071855",
+"nombre": "San Ramon Nonato",
+"cx": 4287.6,
+"cz": -32.6,
+"x": 4287.77,
+"z": -32.41,
+"rot": 160.47,
+"largo": 30.25,
+"ancho": 29.46,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+14.73,
+-15.12
+],
+[
+-14.64,
+-14.43
+],
+[
+-14.73,
+15.12
+],
+[
+0.88,
+14.74
+],
+[
+14.73,
+0.31
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "ladrillo",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.72,
+0.42,
+0.32
+]
+},
+{
+"id": "way/481829883",
+"nombre": "Capilla María Auxiliadora",
+"cx": 4664.1,
+"cz": 4458.6,
+"x": 4664.01,
+"z": 4458.68,
+"rot": 176.2,
+"largo": 27.82,
+"ancho": 20.49,
+"alto": 15.4,
+"h_caja": 9.9,
+"huella": [
+[
+10.24,
+-13.46
+],
+[
+-10.24,
+-13.91
+],
+[
+-10.24,
+13.91
+],
+[
+9.86,
+13.89
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "aplanado_blanco",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.95,
+0.93,
+0.88
+]
+},
+{
+"id": "way/481829880",
+"nombre": "Templo San Javier y Cristo Resucitado",
+"cx": 4719.8,
+"cz": 4506.6,
+"x": 4733.14,
+"z": 4512.62,
+"rot": 79.04,
+"largo": 63.85,
+"ancho": 30.08,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+6.78,
+-31.9
+],
+[
+-4.66,
+-27.25
+],
+[
+-15.04,
+-26.64
+],
+[
+-15.04,
+31.92
+],
+[
+14.83,
+31.4
+],
+[
+15.04,
+-28.46
+],
+[
+13.8,
+-31.1
+],
+[
+10.95,
+-31.92
+]
+],
+"torres": 2,
+"cupula": true,
+"color": "cantera_amarilla",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "way/480504148",
+"nombre": "Templo de San Gregorio Magno",
+"cx": 4792.5,
+"cz": -3504.1,
+"x": 4798.13,
+"z": -3499.15,
+"rot": -15.57,
+"largo": 50.46,
+"ancho": 42.8,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+-15.69,
+24.33
+],
+[
+21.4,
+25.23
+],
+[
+21.4,
+-12.21
+],
+[
+-13.54,
+-25.23
+],
+[
+-16.16,
+-19.02
+],
+[
+-12.24,
+-16.37
+],
+[
+-21.4,
+-6.62
+],
+[
+-17.82,
+4.19
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "aplanado_blanco",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.95,
+0.93,
+0.88
+]
+},
+{
+"id": "way/817607797",
+"nombre": "Nuestra Señora de la Asunción",
+"cx": 4974.5,
+"cz": -1052.9,
+"x": 4974.57,
+"z": -1053.1,
+"rot": -103.84,
+"largo": 35.74,
+"ancho": 33.83,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+16.92,
+17.87
+],
+[
+16.92,
+-16.95
+],
+[
+-16.92,
+-17.87
+],
+[
+-16.14,
+17.09
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_ocre",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.9,
+0.76,
+0.52
+]
+},
+{
+"id": "way/481822102",
+"nombre": "Parroquia María Madre de la Iglesia",
+"cx": 5075.0,
+"cz": 3368.4,
+"x": 5071.36,
+"z": 3371.88,
+"rot": -94.73,
+"largo": 58.47,
+"ancho": 43.96,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+21.98,
+29.24
+],
+[
+21.76,
+-29.24
+],
+[
+-12.22,
+-29.24
+],
+[
+-12.36,
+-8.85
+],
+[
+-19.8,
+-6.46
+],
+[
+-21.98,
+24.52
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "cantera_rosa",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.88,
+0.7,
+0.62
+]
+},
+{
+"id": "way/1191340304",
+"nombre": "Parroquia San Isidro Labrador Oriente",
+"cx": 5091.5,
+"cz": -377.7,
+"x": 5091.54,
+"z": -377.65,
+"rot": 58.32,
+"largo": 29.4,
+"ancho": 19.08,
+"alto": 14.3,
+"h_caja": 3.3,
+"huella": [
+[
+-9.54,
+-14.7
+],
+[
+-9.54,
+14.59
+],
+[
+9.54,
+14.7
+],
+[
+9.53,
+-14.58
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera_amarilla",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "way/481822127",
+"nombre": "Parroquia de San Alfonso María de Ligorio",
+"cx": 5404.5,
+"cz": 4233.6,
+"x": 5404.53,
+"z": 4233.65,
+"rot": -6.33,
+"largo": 60.5,
+"ancho": 39.05,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+-19.52,
+30.25
+],
+[
+19.52,
+30.19
+],
+[
+19.52,
+-30.25
+],
+[
+-19.52,
+-30.2
+]
+],
+"torres": 2,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/480504166",
+"nombre": "Parroquia San Roberto Belarmino",
+"cx": 5583.6,
+"cz": -3785.9,
+"x": 5584.17,
+"z": -3785.35,
+"rot": -30.25,
+"largo": 35.32,
+"ancho": 34.48,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+-16.55,
+12.52
+],
+[
+-13.31,
+10.31
+],
+[
+-12.35,
+15.85
+],
+[
+-7.83,
+11.94
+],
+[
+-7.74,
+17.66
+],
+[
+9.39,
+17.63
+],
+[
+10.47,
+12.83
+],
+[
+17.24,
+5.02
+],
+[
+17.24,
+-11.04
+],
+[
+13.61,
+-11.16
+],
+[
+13.79,
+-16.42
+],
+[
+2.71,
+-17.66
+],
+[
+2.98,
+-13.32
+],
+[
+0.25,
+-13.01
+],
+[
+-4.78,
+-15.54
+],
+[
+-11.24,
+-8.88
+],
+[
+-10.02,
+-1.24
+],
+[
+-17.24,
+1.36
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_ocre",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.9,
+0.76,
+0.52
+]
+},
+{
+"id": "way/1341349439",
+"nombre": "Parroquia de San Pablo Apostol",
+"cx": 5585.6,
+"cz": 679.2,
+"x": 5586.26,
+"z": 676.6,
+"rot": 30.76,
+"largo": 36.72,
+"ancho": 36.59,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+-16.22,
+-7.44
+],
+[
+-14.26,
+-3.06
+],
+[
+-18.3,
+-0.45
+],
+[
+-18.3,
+3.5
+],
+[
+-14.86,
+6.12
+],
+[
+-16.67,
+8.65
+],
+[
+-17.56,
+11.91
+],
+[
+-15.5,
+16.03
+],
+[
+-10.9,
+18.36
+],
+[
+-7.02,
+16.95
+],
+[
+-4.71,
+14.25
+],
+[
+0.09,
+18.03
+],
+[
+4.51,
+17.51
+],
+[
+7.05,
+12.84
+],
+[
+12.33,
+13.27
+],
+[
+14.99,
+10.39
+],
+[
+14.35,
+4.76
+],
+[
+18.27,
+1.29
+],
+[
+18.3,
+-2.63
+],
+[
+13.71,
+-6.96
+],
+[
+13.94,
+-12.23
+],
+[
+10.03,
+-15.44
+],
+[
+4.37,
+-14.71
+],
+[
+-1.01,
+-18.36
+],
+[
+-5.55,
+-17.33
+],
+[
+-8.05,
+-12.7
+],
+[
+-13.26,
+-12.21
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "ladrillo",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.72,
+0.42,
+0.32
+]
+},
+{
+"id": "mapa/1341349393",
+"nombre": "Templo de Santa Cecilia",
+"cx": 5595.6,
+"cz": -3004.4,
+"x": 5597.8,
+"z": -3005.07,
+"rot": 67.37,
+"largo": 37.55,
+"ancho": 34.54,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+-17.27,
+-18.0
+],
+[
+-17.27,
+18.78
+],
+[
+11.46,
+10.88
+],
+[
+17.27,
+-18.78
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_rosa",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.92,
+0.72,
+0.66
+]
+},
+{
+"id": "mapa/h71899e85",
+"nombre": "Templo de Cantarranas",
+"cx": 5679.5,
+"cz": 2102.1,
+"x": 5683.26,
+"z": 2102.63,
+"rot": 82.56,
+"largo": 36.48,
+"ancho": 17.88,
+"alto": 13.4,
+"h_caja": 9.9,
+"huella": [
+[
+-8.94,
+-11.31
+],
+[
+-8.93,
+18.24
+],
+[
+8.94,
+18.24
+],
+[
+8.94,
+-11.32
+],
+[
+8.93,
+-18.24
+],
+[
+-8.94,
+-18.24
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "cantera",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/480338356",
+"nombre": "Capilla de la Barranca de Huentitán",
+"cx": 5826.7,
+"cz": -5397.6,
+"x": 5826.72,
+"z": -5397.65,
+"rot": 153.87,
+"largo": 11.04,
+"ancho": 7.55,
+"alto": 10.3,
+"h_caja": 9.9,
+"huella": [
+[
+3.78,
+-5.52
+],
+[
+-3.78,
+-5.48
+],
+[
+-3.78,
+5.52
+],
+[
+3.77,
+5.48
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "aplanado_ocre",
+"casilla_cupula": "liso",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.9,
+0.76,
+0.52
+]
+},
+{
+"id": "mapa/g30961007",
+"nombre": "Templo de San Lorenzo Mártir",
+"cx": 5909.5,
+"cz": 1347.6,
+"x": 5915.19,
+"z": 1328.56,
+"rot": 172.78,
+"largo": 110.34,
+"ancho": 36.0,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+-9.0,
+-55.17
+],
+[
+-18.0,
+-55.17
+],
+[
+-18.0,
+-44.27
+],
+[
+3.96,
+55.17
+],
+[
+12.96,
+55.17
+],
+[
+17.99,
+-26.1
+],
+[
+18.0,
+-33.1
+],
+[
+18.0,
+-53.15
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "aplanado_rosa",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.92,
+0.72,
+0.66
+]
+},
+{
+"id": "way/656869835",
+"nombre": "Oracion a Virgen de Hostitapaquillo",
+"cx": 5966.5,
+"cz": -1531.3,
+"x": 5966.77,
+"z": -1529.8,
+"rot": -18.01,
+"largo": 12.97,
+"ancho": 7.22,
+"alto": 10.3,
+"h_caja": 9.9,
+"huella": [
+[
+-3.59,
+6.48
+],
+[
+3.61,
+6.38
+],
+[
+3.61,
+-6.46
+],
+[
+-0.68,
+-6.48
+],
+[
+-3.61,
+-6.46
+],
+[
+-3.58,
+-1.19
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "ladrillo",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.72,
+0.42,
+0.32
+]
+},
+{
+"id": "way/480539942",
+"nombre": "Templo Nuestra Señora del Buen Camino",
+"cx": 6063.9,
+"cz": -2358.7,
+"x": 6063.89,
+"z": -2358.74,
+"rot": 161.15,
+"largo": 23.84,
+"ancho": 12.52,
+"alto": 10.3,
+"h_caja": 9.9,
+"huella": [
+[
+6.26,
+-11.92
+],
+[
+-6.26,
+-11.87
+],
+[
+-6.26,
+11.92
+],
+[
+6.26,
+11.87
+]
+],
+"torres": 0,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/1191320160",
+"nombre": "Parroquia San Miguel Febres Cordero",
+"cx": 6081.9,
+"cz": 2383.6,
+"x": 6082.05,
+"z": 2383.86,
+"rot": 172.84,
+"largo": 52.01,
+"ancho": 22.62,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+11.31,
+-25.11
+],
+[
+-11.31,
+-26.01
+],
+[
+-10.68,
+25.93
+],
+[
+11.31,
+26.01
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "aplanado_blanco",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.95,
+0.93,
+0.88
+]
+},
+{
+"id": "way/1379425127",
+"nombre": "Templo San Juan Diego",
+"cx": 6300.2,
+"cz": -742.1,
+"x": 6300.17,
+"z": -746.03,
+"rot": 131.88,
+"largo": 28.96,
+"ancho": 24.98,
+"alto": 16.0,
+"h_caja": 6.6,
+"huella": [
+[
+5.53,
+-10.14
+],
+[
+-3.0,
+-13.84
+],
+[
+-12.49,
+-14.48
+],
+[
+-12.49,
+12.44
+],
+[
+-7.72,
+14.48
+],
+[
+12.49,
+-3.9
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "aplanado_rosa",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.92,
+0.72,
+0.66
+]
+},
+{
+"id": "way/1341349404",
+"nombre": "Templo La Purificación de María",
+"cx": 6528.9,
+"cz": -2627.4,
+"x": 6530.02,
+"z": -2630.09,
+"rot": -177.57,
+"largo": 25.74,
+"ancho": 25.42,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+12.71,
+12.87
+],
+[
+12.71,
+-12.87
+],
+[
+6.26,
+-12.84
+],
+[
+-12.62,
+-12.74
+],
+[
+-12.71,
+12.51
+]
+],
+"torres": 1,
+"cupula": false,
+"color": "cantera",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.86,
+0.8,
+0.68
+]
+},
+{
+"id": "way/480542851",
+"nombre": "Parroquia San Ildelfonso",
+"cx": 6921.7,
+"cz": -34.4,
+"x": 6917.07,
+"z": -37.61,
+"rot": 94.22,
+"largo": 96.49,
+"ancho": 41.04,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+20.52,
+-47.36
+],
+[
+-18.09,
+-48.24
+],
+[
+-20.52,
+22.45
+],
+[
+-20.19,
+48.24
+],
+[
+20.52,
+47.04
+]
+],
+"torres": 2,
+"cupula": true,
+"color": "aplanado_blanco",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.95,
+0.93,
+0.88
+]
+},
+{
+"id": "way/1379425142",
+"nombre": "Virgen de Guadalupe Reina del Tepeyac",
+"cx": 6931.4,
+"cz": -1732.6,
+"x": 6934.79,
+"z": -1734.01,
+"rot": 14.95,
+"largo": 61.73,
+"ancho": 50.24,
+"alto": 16.0,
+"h_caja": 9.9,
+"huella": [
+[
+-25.12,
+-30.87
+],
+[
+-25.1,
+30.81
+],
+[
+-6.91,
+30.87
+],
+[
+-6.92,
+18.87
+],
+[
+25.12,
+18.98
+],
+[
+25.12,
+-16.98
+],
+[
+-7.75,
+-17.08
+],
+[
+-7.75,
+-30.81
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "cantera_amarilla",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.93,
+0.82,
+0.55
+]
+},
+{
+"id": "way/480542845",
+"nombre": "Parroquia Ave María",
+"cx": 7033.9,
+"cz": -767.7,
+"x": 7040.18,
+"z": -776.94,
+"rot": -178.63,
+"largo": 73.13,
+"ancho": 38.73,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+19.37,
+36.57
+],
+[
+19.37,
+-36.57
+],
+[
+-19.37,
+-27.12
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "cantera_rosa",
+"casilla_cupula": "azulejo_azul",
+"torre_lado": 1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.88,
+0.7,
+0.62
+]
+},
+{
+"id": "way/1189536321",
+"nombre": "Parroquia San Joaquin y Santa Ana",
+"cx": 7308.4,
+"cz": 509.1,
+"x": 7308.65,
+"z": 508.99,
+"rot": -152.07,
+"largo": 35.67,
+"ancho": 20.14,
+"alto": 15.1,
+"h_caja": 6.6,
+"huella": [
+[
+10.07,
+17.83
+],
+[
+10.07,
+-17.46
+],
+[
+-10.07,
+-17.83
+],
+[
+-8.95,
+17.39
+]
+],
+"torres": 1,
+"cupula": true,
+"color": "aplanado_blanco",
+"casilla_cupula": "azulejo_amarillo",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": true,
+"rgb": [
+0.95,
+0.93,
+0.88
+]
+},
+{
+"id": "way/998456870",
+"nombre": "Parroquia La Transfiguración del Señor",
+"cx": 7611.2,
+"cz": 1097.7,
+"x": 7615.28,
+"z": 1097.76,
+"rot": -100.95,
+"largo": 48.31,
+"ancho": 45.69,
+"alto": 16.0,
+"h_caja": 3.3,
+"huella": [
+[
+22.05,
+23.23
+],
+[
+22.85,
+-24.15
+],
+[
+-22.85,
+-22.87
+],
+[
+-22.85,
+12.07
+],
+[
+2.41,
+11.93
+],
+[
+2.74,
+24.15
+]
+],
+"torres": 2,
+"cupula": false,
+"color": "cantera_rosa",
+"casilla_cupula": "liso",
+"torre_lado": -1,
+"salomonicas": false,
+"rectangular": false,
+"rgb": [
+0.88,
+0.7,
+0.62
+]
+}
+]
+}

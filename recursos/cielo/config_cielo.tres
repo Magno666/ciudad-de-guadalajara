@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="ConfigCielo" load_steps=14 format=3]
+
+[ext_resource type="Script" path="res://scripts/cielo/config_cielo.gd" id="1"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/lluvia.ogg" id="2"]
+
+[sub_resource type="Gradient" id="cielo_arriba"]
+offsets = PackedFloat32Array(0, 0.1875, 0.25, 0.29167, 0.375, 0.72917, 0.79167, 0.825, 0.875, 1)
+colors = PackedColorArray(0.02, 0.03, 0.08, 1, 0.02, 0.03, 0.08, 1, 0.12, 0.15, 0.3, 1, 0.28, 0.42, 0.7, 1, 0.3, 0.5, 0.85, 1, 0.3, 0.5, 0.85, 1, 0.22, 0.28, 0.55, 1, 0.1, 0.1, 0.25, 1, 0.03, 0.04, 0.1, 1, 0.02, 0.03, 0.08, 1)
+
+[sub_resource type="Gradient" id="cielo_horizonte"]
+offsets = PackedFloat32Array(0, 0.20833, 0.2625, 0.29167, 0.35417, 0.72917, 0.79167, 0.82083, 0.85417, 1)
+colors = PackedColorArray(0.05, 0.06, 0.12, 1, 0.06, 0.07, 0.14, 1, 0.55, 0.4, 0.42, 1, 0.92, 0.66, 0.45, 1, 0.75, 0.8, 0.85, 1, 0.75, 0.8, 0.85, 1, 0.97, 0.6, 0.35, 1, 0.5, 0.3, 0.36, 1, 0.08, 0.08, 0.16, 1, 0.05, 0.06, 0.12, 1)
+
+[sub_resource type="Gradient" id="niebla"]
+offsets = PackedFloat32Array(0, 0.20833, 0.27083, 0.3125, 0.375, 0.72917, 0.79167, 0.825, 0.8625, 1)
+colors = PackedColorArray(0.04, 0.05, 0.09, 1, 0.05, 0.06, 0.1, 1, 0.45, 0.4, 0.42, 1, 0.78, 0.72, 0.66, 1, 0.75, 0.8, 0.85, 1, 0.75, 0.8, 0.85, 1, 0.82, 0.62, 0.5, 1, 0.3, 0.25, 0.3, 1, 0.06, 0.07, 0.12, 1, 0.04, 0.05, 0.09, 1)
+
+[sub_resource type="Gradient" id="color_sol"]
+offsets = PackedFloat32Array(0, 0.26667, 0.2875, 0.33333, 0.41667, 0.6875, 0.77083, 0.80833, 0.82292, 1)
+colors = PackedColorArray(0.6, 0.7, 1, 1, 0.6, 0.7, 1, 1, 1, 0.55, 0.3, 1, 1, 0.9, 0.78, 1, 1, 1, 0.97, 1, 1, 1, 0.97, 1, 1, 0.8, 0.55, 1, 1, 0.5, 0.25, 1, 0.6, 0.7, 1, 1, 0.6, 0.7, 1, 1)
+
+[sub_resource type="Gradient" id="color_ambiente"]
+offsets = PackedFloat32Array(0, 0.22917, 0.29167, 0.375, 0.72917, 0.8, 0.85417, 1)
+colors = PackedColorArray(0.25, 0.3, 0.5, 1, 0.25, 0.3, 0.5, 1, 0.62, 0.55, 0.55, 1, 0.55, 0.6, 0.7, 1, 0.55, 0.6, 0.7, 1, 0.66, 0.5, 0.5, 1, 0.25, 0.3, 0.5, 1, 0.25, 0.3, 0.5, 1)
+
+[sub_resource type="Curve" id="energia_sol"]
+_data = [Vector2(0, 0.1), 0.0, -0.11613, 1, 1, Vector2(0.25833, 0.07), -0.11613, -4.66667, 1, 1, Vector2(0.27333, 0), -4.66667, 6.0, 1, 1, Vector2(0.28333, 0.06), 6.0, 9.25714, 1, 1, Vector2(0.3125, 0.33), 9.25714, 3.52, 1, 1, Vector2(0.375, 0.55), 3.52, 0.4, 1, 1, Vector2(0.5, 0.6), 0.4, -0.21333, 1, 1, Vector2(0.6875, 0.56), -0.21333, -2.16, 1, 1, Vector2(0.77083, 0.38), -2.16, -7.44, 1, 1, Vector2(0.8125, 0.07), -7.44, -8.84211, 1, 1, Vector2(0.82042, 0), -8.84211, 4.64516, 1, 1, Vector2(0.83333, 0.06), 4.64516, 0.96, 1, 1, Vector2(0.875, 0.1), 0.96, 0.0, 1, 1, Vector2(1, 0.1), 0.0, 0.0, 1, 1]
+point_count = 14
+
+[sub_resource type="Curve" id="energia_ambiente"]
+_data = [Vector2(0, 0.35), 0.0, 0.0, 1, 1, Vector2(0.22917, 0.35), 0.0, 2.4, 1, 1, Vector2(0.29167, 0.5), 2.4, 1.2, 1, 1, Vector2(0.375, 0.6), 1.2, 0.0, 1, 1, Vector2(0.72917, 0.6), 0.0, -1.2, 1, 1, Vector2(0.8125, 0.5), -1.2, -3.6, 1, 1, Vector2(0.85417, 0.35), -3.6, 0.0, 1, 1, Vector2(1, 0.35), 0.0, 0.0, 1, 1]
+point_count = 8
+
+[sub_resource type="Curve" id="noche"]
+_data = [Vector2(0, 1), 0.0, 0.0, 1, 1, Vector2(0.23333, 1), 0.0, -12.0, 1, 1, Vector2(0.275, 0.5), -12.0, -17.14286, 1, 1, Vector2(0.30417, 0), -17.14286, 0.0, 1, 1, Vector2(0.7875, 0), 0.0, 17.14286, 1, 1, Vector2(0.81667, 0.5), 17.14286, 15.0, 1, 1, Vector2(0.85, 1), 15.0, 0.0, 1, 1, Vector2(1, 1), 0.0, 0.0, 1, 1]
+point_count = 8
+
+[sub_resource type="Curve" id="ventanas"]
+_data = [Vector2(0, 0.3), 0.0, -1.8, 1, 1, Vector2(0.083333, 0.15), -1.8, -0.56, 1, 1, Vector2(0.20833, 0.08), -0.56, 2.24, 1, 1, Vector2(0.27083, 0.22), 2.24, -5.28, 1, 1, Vector2(0.3125, 0), -5.28, 0.0, 1, 1, Vector2(0.77083, 0), 0.0, 8.4, 1, 1, Vector2(0.8125, 0.35), 8.4, 2.4, 1, 1, Vector2(0.875, 0.5), 2.4, -1.2, 1, 1, Vector2(0.95833, 0.4), -1.2, -2.4, 1, 1, Vector2(1, 0.3), -2.4, 0.0, 1, 1]
+point_count = 10
+
+[resource]
+script = ExtResource("1")
+cielo_arriba = SubResource("cielo_arriba")
+cielo_horizonte = SubResource("cielo_horizonte")
+niebla = SubResource("niebla")
+color_sol = SubResource("color_sol")
+color_ambiente = SubResource("color_ambiente")
+energia_sol = SubResource("energia_sol")
+energia_ambiente = SubResource("energia_ambiente")
+noche = SubResource("noche")
+ventanas = SubResource("ventanas")
+sonido_lluvia = ExtResource("2")

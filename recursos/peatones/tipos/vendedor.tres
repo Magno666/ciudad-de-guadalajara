@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TipoPeaton" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/npc/tipo_peaton.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+nombre = "vendedor"
+peso = 5.0
+playera = PackedColorArray(0.7686, 0.2353, 0.2353, 1, 0.1843, 0.4275, 0.6902, 1, 0.9412, 0.9412, 0.9176, 1, 0.2353, 0.549, 0.3529, 1, 0.8784, 0.6275, 0.1882, 1, 0.3529, 0.3529, 0.3529, 1)
+pantalon = PackedColorArray(0.1686, 0.1843, 0.2275, 1, 0.2353, 0.2275, 0.2118, 1, 0.1961, 0.2902, 0.4196, 1)
+zapatos = PackedColorArray(0.1647, 0.1412, 0.1255, 1, 0.9412, 0.9412, 0.9255, 1)
+accesorio_a = PackedColorArray(0.7765, 0.1569, 0.1569, 1, 0.1137, 0.3725, 0.6588, 1, 0.9412, 0.9412, 0.9255, 1, 0.1804, 0.4902, 0.1961, 1)
+accesorio_b = PackedColorArray(0.9569, 0.949, 0.9255, 1, 0.5608, 0.7176, 0.8784, 1, 0.9098, 0.8471, 0.6902, 1)
+accesorios = PackedStringArray("gorra", "delantal")
+accesorios_azar = PackedStringArray("hielera")
+probabilidad_azar = 0.6
+alto = Vector2(0.92, 1.02)
+ancho = Vector2(1.0, 1.12)
+cuerpos = PackedStringArray("p_hombre", "p_estudiante")

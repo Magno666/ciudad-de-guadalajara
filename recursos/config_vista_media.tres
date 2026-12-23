@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="ConfigVista" format=3]
+
+[ext_resource type="Script" path="res://scripts/vista/config_vista.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+nombre = "media"
+etiqueta = "Media"
+radio_carga_cuadros = 2
+radio_descarga_cuadros = 3
+factor_mobiliario = 1.0
+niebla_inicio_m = 250.0
+niebla_fin_m = 4500.0
+niebla_curva = 0.8
+niebla_densidad = 0.85
+camara_far_m = 5000.0
+sombras = true
+sombras_distancia_m = 120.0
+sombras_modo = 1
+sombras_division_1 = 0.25
+sombras_tamano = 4096
+escala_3d = 1.0
+silueta = true
+silueta_radio_m = 4000.0
+silueta_detalle_m = 2000.0
+niebla_fin_sin_silueta_m = 550.0

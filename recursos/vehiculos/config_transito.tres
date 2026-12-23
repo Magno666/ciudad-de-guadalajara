@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ConfigTransito" format=3]
+
+[ext_resource type="Script" path="res://scripts/vehiculos/config_transito.gd" id="1"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/sedan.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/compacto.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/taxi.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/pickup.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/combi.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/patrulla.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/camion_urbano.tscn" id="8"]
+
+[resource]
+script = ExtResource("1")
+modelos = Array[PackedScene]([ExtResource("2"), ExtResource("2"), ExtResource("3"), ExtResource("3"), ExtResource("4"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8")])

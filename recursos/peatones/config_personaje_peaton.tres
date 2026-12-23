@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ConfigPersonaje" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/personajes/config_personaje.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+lod_cerca = 12.0
+lod_medio = 40.0
+cuadros_medio = 2
+lod_lejos = 80.0
+cuadros_lejos = 4
+fin_visible = 120.0
+fin_sombra = 22.0
+revisar_lod = 0.3

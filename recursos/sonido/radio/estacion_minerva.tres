@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="EstacionRadio" format=3]
+
+[ext_resource type="Script" path="res://scripts/sonido/estacion_radio.gd" id="1"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/minerva_cancion_1.ogg" id="2"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/minerva_cancion_2.ogg" id="3"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/minerva_cancion_3.ogg" id="4"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/minerva_corte_1.ogg" id="5"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/minerva_corte_2.ogg" id="6"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/minerva_corte_3.ogg" id="7"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/minerva_corte_4.ogg" id="8"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Radio Minerva 88.8"
+lema = "Cumbia sonidera, de la glorieta pa'l mundo"
+color = Color(0.300, 0.850, 0.950, 1)
+canciones = Array[AudioStream]([ExtResource("2"), ExtResource("3"), ExtResource("4")])
+titulos = PackedStringArray("«Cumbia del Tren Ligero» — Sonido Galaxia Tapatía", "«La Cumbia del Tejuino» — Los Acordeones de Oblatos", "«Requinto en la Calzada» — Grupo Glorieta Eléctrica")
+cortes = Array[AudioStream]([ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8")])
+textos_cortes = PackedStringArray("Radio Minerva, ochenta y ocho punto ocho. Desde la glorieta, pa' todo Guadalajara y su área conurbada.", "Tejuino El Glaciar. Más frío que la mirada de tu ex. Con nieve de limón y su pizca de sal.", "Mandan saludos los muchachos del taller de Mezquitán, que dicen que su carro ya mero queda. Desde marzo.", "Sonido Galaxia Tapatía. Amenizamos tu quince años, tu boda y tu divorcio. Pregunte por el paquete completo.")
+canciones_por_corte = 1

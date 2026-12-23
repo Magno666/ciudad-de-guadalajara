@@ -1,0 +1,54 @@
+# Godot 4
+.godot/
+/android/build/
+/builds/
+/export/
+*.tmp
+
+# Export presets pueden traer rutas/keys locales
+export_presets.cfg
+
+# Secretos
+.env
+.env.*
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Mapa generado (se rehace con mapa/generar.sh; la ZMG completa no cabe en git)
+mapa/osm/
+mapa/intermedio/
+mapa/cuadros/
+# carpetas temporales del cambio atómico (importar_osm.py / generar_cuadros.gd)
+mapa/intermedio.nuevo/
+mapa/intermedio.viejo/
+mapa/cuadros.nuevo/
+mapa/cuadros.viejo/
+
+# Python
+__pycache__/
+*.pyc
+mapa/silueta/
+build/
+
+# Relieve (DEM): se rehace con mapa/importar_relieve.py
+mapa/relieve/
+mapa/relieve_fuente/
+
+# Capas de datos abiertos (mapa/fuentes/): crudos y salidas se rehacen con sus scripts
+mapa/fuentes/*/crudo/
+mapa/fuentes/*/capa/
+mapa/fuentes/*/capa.nuevo/
+
+# Índice reducido para la versión web (lo genera herramientas/publicar_web.sh)
+mapa/web/
+# (en worktrees, mapa/cuadros etc. pueden ser symlinks al checkout principal)
+mapa/relieve
+
+# Llave del mapa cifrado: la genera herramientas/publicar_publico.sh solo durante el export público
+scripts/fuente_mapa/llave_mapa.gd
+scripts/fuente_mapa/llave_mapa.gd.uid
+scripts/fuente_mapa/acceso_privado.gd
+scripts/fuente_mapa/acceso_privado.gd.uid
+build/*.apk

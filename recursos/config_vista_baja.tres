@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="ConfigVista" format=3]
+
+[ext_resource type="Script" path="res://scripts/vista/config_vista.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+nombre = "baja"
+etiqueta = "Baja"
+radio_carga_cuadros = 1
+radio_descarga_cuadros = 2
+factor_mobiliario = 0.6
+niebla_inicio_m = 150.0
+niebla_fin_m = 1800.0
+niebla_curva = 0.45
+niebla_densidad = 0.92
+camara_far_m = 2200.0
+sombras = false
+sombras_distancia_m = 60.0
+sombras_modo = 0
+sombras_tamano = 2048
+escala_3d = 0.75
+silueta = true
+silueta_radio_m = 2000.0
+silueta_detalle_m = 1200.0
+niebla_fin_sin_silueta_m = 350.0

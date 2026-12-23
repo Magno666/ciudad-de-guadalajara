@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ConfigCarro" format=3]
+
+[ext_resource type="Script" path="res://scripts/vehiculos/config_carro.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+velocidad_max_kmh = 100.0
+aceleracion = 7.0
+masa_kg = 1100.0

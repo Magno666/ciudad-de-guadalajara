@@ -1,0 +1,38 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/pruebas/carros.gd" id="1"]
+
+[sub_resource type="StandardMaterial3D" id="suelo_mat"]
+albedo_color = Color(0.27, 0.29, 0.29, 1)
+
+[sub_resource type="BoxMesh" id="suelo"]
+material = SubResource("suelo_mat")
+size = Vector3(20, 0.1, 12)
+
+[sub_resource type="Environment" id="ambiente"]
+background_mode = 1
+background_color = Color(0.48, 0.62, 0.7, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.8, 0.87, 1, 1)
+ambient_light_energy = 0.8
+
+[node name="Carros" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Suelo" type="MeshInstance3D" parent="."]
+position = Vector3(0, -0.05, 0)
+mesh = SubResource("suelo")
+
+[node name="Luz" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-55, -35, 0)
+shadow_enabled = true
+
+[node name="Ambiente" type="WorldEnvironment" parent="."]
+environment = SubResource("ambiente")
+
+[node name="Camara" type="Camera3D" parent="."]
+position = Vector3(9, 10, -18)
+rotation_degrees = Vector3(-25, 153, 0)
+projection = 1
+size = 17.0
+current = true

@@ -1,0 +1,30 @@
+{
+ "fenotipo": {
+  "gender": 1.0,
+  "age": 0.95,
+  "muscle": 0.3,
+  "weight": 0.55,
+  "height": 0.4,
+  "proportions": 0.5,
+  "race": {
+   "asian": 0.4,
+   "caucasian": 0.3,
+   "african": 0.3
+  }
+ },
+ "piel": "old_caucasian_male.mhmat",
+ "eyes": "low-poly.mhclo",
+ "eyebrows": "eyebrow008.mhclo",
+ "hair": "short04.mhclo",
+ "ropa": [
+  "male_casualsuit01.mhclo",
+  "shoes01.mhclo"
+ ],
+ "tope_triangulos": {
+  "Human": 4500,
+  "male_casualsuit01": 1600,
+  "shoes01": 500,
+  "short04": 900
+ },
+ "max_textura": 512
+}

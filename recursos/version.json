@@ -1,0 +1,5 @@
+{
+ "_nota": "Versión del juego (docs/actualizaciones.md). «version» sube con cada parche; «base» es la versión del .exe completo al que se le aplican los parches (cambia solo al publicar un demo completo nuevo).",
+ "version": 2,
+ "base": 1
+}

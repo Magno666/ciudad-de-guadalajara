@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="ConfigCarro" format=3]
+
+[ext_resource type="Script" path="res://scripts/vehiculos/config_carro.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+masa_kg = 10500.0
+aceleracion = 3.2
+velocidad_max_kmh = 75.0
+velocidad_reversa_kmh = 15.0
+aceleracion_reversa = 2.0
+freno = 40.0
+giro_max_bajo = 38.0
+aceleracion_lateral_max = 7.0
+suspension_fuerza_max = 150000.0
+suspension_reposo = 0.2
+centro_masa_y = 0.6
+altura_libre = 0.4
+inclinacion_max = 15.0
+camara_distancia = 11.0
+camara_distancia_extra = 2.0
+camara_altura = 4.5
+camara_mira_altura = 2.0
+distancia_subir = 4.0
+pintura_aleatoria = false

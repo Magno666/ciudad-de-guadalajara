@@ -1,0 +1,1709 @@
+{
+ "_nota": "Placas legibles del juego (scripts/placas/placas.gd). REGLA: solo datos verificables, con su fuente; nada de citas inventadas. Si un dato no está confirmado se omite. Investigación del 2026-12-20 (Wikipedia es/en, Letras Históricas UdeG 2018, Cornejo Franco 1960, notas de prensa). Las placas de las estatuas de la Rotonda las ubica el modelo (scripts/monumentos/modelos/rotonda.gd → placas()); las demás, 'ubicaciones' (coordenadas LOCALES del monumento).",
+ "_fuentes_generales": [
+  "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367 (copia: web.archive.org/web/20240912030520/https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367)",
+  "https://es.wikipedia.org/wiki/Rotonda_de_los_Jaliscienses_Ilustres",
+  "https://en.wikipedia.org/wiki/Rotonda_de_los_Jaliscienses_Ilustres"
+ ],
+ "placas": {
+  "ilustre_ignacio_l_vallarta": {
+   "titulo": "Ignacio L. Vallarta",
+   "subtitulo": "Guadalajara, 1830 – Ciudad de México, 1893",
+   "texto": "Jurista. Gobernador de Jalisco, secretario de Gobernación y de Relaciones Exteriores y presidente de la Suprema Corte de Justicia.\nEstatua atribuida a Ignacio Asúnsolo, la primera colocada en esta plaza (1956).",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Ignacio_Luis_Vallarta",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367",
+    "https://en.wikipedia.org/wiki/Statue_of_Ignacio_Vallarta_(Guadalajara)"
+   ]
+  },
+  "ilustre_pedro_moreno": {
+   "titulo": "Pedro Moreno",
+   "subtitulo": "Santa María de los Lagos, 1775 – rancho El Venadito, Guanajuato, 1817",
+   "texto": "Caudillo insurgente de la Independencia; combatió junto a Francisco Xavier Mina.\nEstatua de Miguel Miramontes, inaugurada el 15 de noviembre de 1956.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Pedro_Moreno_(insurgente)",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367",
+    "https://en.wikipedia.org/wiki/Statue_of_Pedro_Moreno"
+   ]
+  },
+  "ilustre_rita_perez_jimenez": {
+   "titulo": "Rita Pérez Jiménez de Moreno",
+   "subtitulo": "Cañada del Cura, Jalisco, 1779 – San Juan de los Lagos, 1861",
+   "texto": "Insurgente de la Independencia y esposa de Pedro Moreno. Benemérita en grado heroico.\nEstatua de Rubén Orozco Loza (2010): lleva en brazos a su hija Guadalupe.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Rita_P%C3%A9rez_de_Moreno",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367",
+    "https://en.wikipedia.org/wiki/Statue_of_Rita_P%C3%A9rez_de_Moreno"
+   ]
+  },
+  "ilustre_valentin_gomez_farias": {
+   "titulo": "Valentín Gómez Farías",
+   "subtitulo": "Guadalajara, 1781 – Ciudad de México, 1858",
+   "texto": "Médico y político liberal. Ocupó la Presidencia de México en cinco ocasiones.\nEstatua inaugurada el 15 de noviembre de 1956.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Valent%C3%ADn_G%C3%B3mez_Far%C3%ADas",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "ilustre_manuel_lopez_cotilla": {
+   "titulo": "Manuel López Cotilla",
+   "subtitulo": "Guadalajara, 1800 – Guadalajara, 1861",
+   "texto": "Educador, impulsor de la enseñanza primaria en Jalisco. Sus restos fueron los primeros trasladados a esta Rotonda.\nEstatua de Miguel Miramontes (1961).",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Manuel_L%C3%B3pez_Cotilla",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "ilustre_mariano_otero": {
+   "titulo": "Mariano Otero",
+   "subtitulo": "Guadalajara, 1817 – Ciudad de México, 1850",
+   "texto": "Jurista. A él y a Manuel Crescencio Rejón se atribuye la creación del juicio de amparo.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Mariano_Otero",
+    "https://en.wikipedia.org/wiki/Statue_of_Mariano_Otero",
+    "https://www.internet2.scjn.gob.mx/red2/comunicados/comunicado.asp?id=4605"
+   ]
+  },
+  "ilustre_enrique_diaz_de_leon": {
+   "titulo": "Enrique Díaz de León",
+   "subtitulo": "Ojuelos, Jalisco – Ciudad de México, 1937",
+   "texto": "Educador. Primer rector de la Universidad de Guadalajara refundada en 1925.\nEstatua de Juan José Méndez Hernández (1988).",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Enrique_D%C3%ADaz_de_Le%C3%B3n",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367",
+    "https://en.wikipedia.org/wiki/Statue_of_Enrique_D%C3%ADaz_de_Le%C3%B3n_(University_of_Guadalajara)"
+   ]
+  },
+  "ilustre_francisco_silva_romero": {
+   "titulo": "Francisco Silva Romero",
+   "subtitulo": "",
+   "texto": "Líder sindical obrero; su placa lo llama «guía social».\nEstatua de Juan José Méndez Hernández, develada el 28 de febrero de 2009.",
+   "fuentes": [
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367",
+    "https://en.wikipedia.org/wiki/Statue_of_Francisco_Silva_Romero"
+   ]
+  },
+  "ilustre_heliodoro_hernandez_loza": {
+   "titulo": "Heliodoro Hernández Loza",
+   "subtitulo": "Tepatitlán, Jalisco, 1899 – Guadalajara, 1990",
+   "texto": "Líder sindical de la Federación de Trabajadores de Jalisco, diputado federal y senador; su placa lo llama «armonizador social».\nEstatua de Ignacio Garibay, develada el 28 de febrero de 2009.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Heliodoro_Hern%C3%A1ndez_Loza",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "ilustre_rafael_preciado_hernandez": {
+   "titulo": "Rafael Preciado Hernández",
+   "subtitulo": "Cucuciapa, El Grullo, Jalisco, 1908 – 1991",
+   "texto": "Jurista y filósofo del derecho, maestro emérito de la UNAM.\nEstatua de Rubén Orozco Loza (2009).",
+   "fuentes": [
+    "https://www.ecured.cu/Rafael_Preciado_Hern%C3%A1ndez",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "ilustre_manuel_m_dieguez": {
+   "titulo": "Manuel M. Diéguez",
+   "subtitulo": "Guadalajara, 1874 – Tuxtla Gutiérrez, Chiapas, 1924",
+   "texto": "General revolucionario, uno de los líderes de la huelga de Cananea. Gobernador de Jalisco.\nEstatua de Miguel Miramontes, inaugurada el 20 de noviembre de 1957.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Manuel_M._Di%C3%A9guez",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "ilustre_leonardo_oliva": {
+   "titulo": "Leonardo Oliva",
+   "subtitulo": "Ahualulco del Mercado, Jalisco, 1814 – Guadalajara, 1872",
+   "texto": "Médico y científico.\nEstatua de Miguel Miramontes (1957).",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Leonardo_Oliva_de_%C3%81lzaga",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "ilustre_dr_atl": {
+   "titulo": "Gerardo Murillo «Dr. Atl»",
+   "subtitulo": "Guadalajara, 1875 – Ciudad de México, 1964",
+   "texto": "Pintor paisajista, escritor y vulcanólogo; estudió el nacimiento del volcán Paricutín.\nEstatua de Miguel Miramontes, colocada en 1975, centenario de su nacimiento.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Dr._Atl",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367",
+    "https://en.wikipedia.org/wiki/Statue_of_Dr._Atl"
+   ]
+  },
+  "ilustre_maria_izquierdo": {
+   "titulo": "María Izquierdo",
+   "subtitulo": "San Juan de los Lagos, Jalisco, 1902 – Ciudad de México, 1955",
+   "texto": "Pintora. Primera mexicana en presentar una exposición individual en Estados Unidos.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Mar%C3%ADa_Izquierdo_(artist)",
+    "https://en.wikipedia.org/wiki/Statue_of_Mar%C3%ADa_Izquierdo",
+    "https://www.milenio.com/cultura/maria-izquierdo-doblemente-ilustre"
+   ]
+  },
+  "ilustre_efrain_gonzalez_luna": {
+   "titulo": "Efraín González Luna",
+   "subtitulo": "Autlán, Jalisco, 1898 – Guadalajara, 1964",
+   "texto": "Abogado, humanista y político; cofundador del Partido Acción Nacional y su primer candidato a la Presidencia.\nEstatua de Miguel Miramontes (2006), de frente a la Catedral.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Efra%C3%ADn_Gonz%C3%A1lez_Luna",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "ilustre_jose_clemente_orozco": {
+   "titulo": "José Clemente Orozco",
+   "subtitulo": "Ciudad Guzmán, Jalisco, 1883 – Ciudad de México, 1949",
+   "texto": "Pintor, uno de los grandes del muralismo mexicano; sus frescos cubren la capilla del Hospicio Cabañas.\nEstatua de Rafael Zamarripa, inaugurada el 23 de noviembre de 1983.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Jos%C3%A9_Clemente_Orozco",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "ilustre_gabriel_flores_garcia": {
+   "titulo": "Gabriel Flores García",
+   "subtitulo": "Guadalajara, 1930 – Guadalajara, 1993",
+   "texto": "Pintor, dibujante y muralista.\nEstatua de Miguel Miramontes, develada el 25 de julio de 2005.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Gabriel_Flores",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "ilustre_marcelino_garcia_barragan": {
+   "titulo": "Marcelino García Barragán",
+   "subtitulo": "Cuautitlán, Jalisco, 1895 – Guadalajara, 1979",
+   "texto": "General revolucionario. Gobernador de Jalisco (1943-1947) y secretario de la Defensa Nacional (1964-1970).\nEstatua de Salvador Andrade Valdivia, develada el 3 de septiembre de 1990.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Marcelino_Garc%C3%ADa_Barrag%C3%A1n",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "ilustre_enrique_gonzalez_martinez": {
+   "titulo": "Enrique González Martínez",
+   "subtitulo": "Guadalajara, 1871 – Ciudad de México, 1952",
+   "texto": "Poeta del modernismo mexicano y miembro fundador de El Colegio Nacional.\nEstatua de Miguel Miramontes.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Enrique_Gonz%C3%A1lez_Mart%C3%ADnez",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367",
+    "https://en.wikipedia.org/wiki/Statue_of_Enrique_Gonz%C3%A1lez_Mart%C3%ADnez"
+   ]
+  },
+  "ilustre_agustin_de_la_rosa": {
+   "titulo": "Agustín de la Rosa",
+   "subtitulo": "1824 – 1907",
+   "texto": "Presbítero, sabio y benefactor social.\nEstatua de Miguel Miramontes (1959): se inclina hacia un niño que lo acompaña.",
+   "fuentes": [
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367",
+    "https://en.wikipedia.org/wiki/Statue_of_Agust%C3%ADn_de_la_Rosa"
+   ]
+  },
+  "ilustre_agustin_yanez": {
+   "titulo": "Agustín Yáñez",
+   "subtitulo": "Guadalajara, 1904 – Ciudad de México, 1980",
+   "texto": "Novelista, autor de «Al filo del agua» (1947). Gobernador de Jalisco (1953-1959).\nEstatua de Miguel Miramontes, develada el 17 de enero de 1981.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Agust%C3%ADn_Y%C3%A1%C3%B1ez",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367",
+    "https://en.wikipedia.org/wiki/Statue_of_Agust%C3%ADn_Y%C3%A1%C3%B1ez"
+   ]
+  },
+  "ilustre_jose_guadalupe_zuno": {
+   "titulo": "José Guadalupe Zuno",
+   "subtitulo": "La Barca, Jalisco, 1891 – Guadalajara, 1980",
+   "texto": "Gobernador de Jalisco (1923-1926) y refundador de la Universidad de Guadalajara; político, maestro, pintor y escritor.\nEstatua de Miguel Miramontes (1992).",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Jos%C3%A9_Guadalupe_Zuno",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "ilustre_luis_barragan": {
+   "titulo": "Luis Barragán",
+   "subtitulo": "Guadalajara, 1902 – Ciudad de México, 1988",
+   "texto": "Arquitecto, Premio Pritzker 1980.\nEstatua de Diego Martínez Negrete (2002), basada en una fotografía de los años cuarenta.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Luis_Barrag%C3%A1n",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "ilustre_juan_jose_arreola": {
+   "titulo": "Juan José Arreola",
+   "subtitulo": "Zapotlán el Grande, Jalisco, 1918 – Guadalajara, 2001",
+   "texto": "Escritor, autor de «Confabulario».\nEstatua de Rubén Orozco Loza (2015); a su lado, un taburete con su libro.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_Arreola",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367",
+    "https://en.wikipedia.org/wiki/Statue_of_Juan_Jos%C3%A9_Arreola"
+   ]
+  },
+  "ilustre_jorge_matute_remus": {
+   "titulo": "Jorge Matute Remus",
+   "subtitulo": "Guadalajara, 1912 – Guadalajara, 2002",
+   "texto": "Ingeniero. En 1950 desplazó el edificio de Teléfonos de la avenida Juárez sin interrumpir el servicio. Rector de la Universidad de Guadalajara (1949-1953).\nEstatua de Carlos Terrés (2014).",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Jorge_Matute_Remus",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367",
+    "https://en.wikipedia.org/wiki/Statue_of_Jorge_Matute_Remus_(Centro,_Guadalajara)"
+   ]
+  },
+  "ilustre_clemente_aguirre": {
+   "titulo": "Clemente Aguirre",
+   "subtitulo": "Ayo el Chico, Jalisco, 1828 – Guadalajara, 1900",
+   "texto": "Compositor, director de orquesta y maestro de música.\nEstatua de Miguel Miramontes (1958), con las manos en actitud de dirigir.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Clemente_Aguirre",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "ilustre_jacobo_galvez": {
+   "titulo": "Jacobo Gálvez",
+   "subtitulo": "1821 – 1882",
+   "texto": "Arquitecto y pintor; dirigió la construcción del Teatro Degollado desde 1856.\nEstatua de Miguel Miramontes (1958).",
+   "fuentes": [
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367",
+    "https://es.wikipedia.org/wiki/Teatro_Degollado"
+   ]
+  },
+  "ilustre_luis_perez_verdia": {
+   "titulo": "Luis Pérez Verdía",
+   "subtitulo": "Guadalajara, 1857 – Ciudad de Guatemala, 1914",
+   "texto": "Historiador, abogado, diplomático y educador.\nEstatua de Miguel Miramontes, develada el 12 de octubre de 1958.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Luis_P%C3%A9rez_Verd%C3%ADa",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "ilustre_francisco_rojas_gonzalez": {
+   "titulo": "Francisco Rojas González",
+   "subtitulo": "Guadalajara, 1904 – Guadalajara, 1951",
+   "texto": "Escritor y etnólogo; Premio Nacional de Literatura 1944.\nEstatua de Dolores Ortiz Minique (1993).",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Francisco_Rojas_Gonz%C3%A1lez",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367",
+    "https://en.wikipedia.org/wiki/Statue_of_Francisco_Rojas_Gonz%C3%A1lez"
+   ]
+  },
+  "ilustre_irene_robledo_garcia": {
+   "titulo": "Irene Robledo García",
+   "subtitulo": "Guadalajara, 1890 – Guadalajara, 1988",
+   "texto": "Educadora. Única mujer que firmó el acta de refundación de la Universidad de Guadalajara (1925) y fundadora de su escuela de Trabajo Social.\nEstatua de Pedro Jiménez Corona (2000), la primera de una mujer en esta plaza.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Irene_Robledo",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367",
+    "https://en.wikipedia.org/wiki/Statue_of_Irene_Robledo"
+   ]
+  },
+  "ilustre_fray_antonio_alcalde": {
+   "titulo": "Fray Antonio Alcalde y Barriga",
+   "subtitulo": "Cigales, España, 1701 – Guadalajara, 1792",
+   "texto": "Fraile dominico y obispo de Guadalajara. Benefactor de la ciudad: impulsó el Santuario de Guadalupe, un hospital y la universidad.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Antonio_Alcalde_y_Barriga",
+    "https://en.wikipedia.org/wiki/Statue_of_Antonio_Alcalde_Barriga_(Rotonda_de_los_Jaliscienses_Ilustres)",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "ilustre_consuelo_velazquez": {
+   "titulo": "Consuelo Velázquez",
+   "subtitulo": "Ciudad Guzmán, Jalisco, 1916 – Ciudad de México, 2005",
+   "texto": "Pianista y compositora, autora de «Bésame mucho».\nEstatua develada en noviembre de 2023.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Consuelo_Vel%C3%A1zquez",
+    "https://theguadalajarareporter.net/index.php/news/news/guadalajara/60687-rotunda-welcomes-four-new-illustrious-citizens",
+    "https://www.milenio.com/politica/comunidad/rotonda-de-los-jaliscienses-ilustres-develan-cuatro-estatuas-mas"
+   ]
+  },
+  "ilustre_jose_guizar": {
+   "titulo": "José «Pepe» Guízar",
+   "subtitulo": "Guadalajara – Ciudad de México, 1980",
+   "texto": "Compositor de música popular, autor de «Guadalajara».\nEstatua develada en noviembre de 2023.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Pepe_Gu%C3%ADzar",
+    "https://theguadalajarareporter.net/index.php/news/news/guadalajara/60687-rotunda-welcomes-four-new-illustrious-citizens",
+    "https://www.milenio.com/politica/comunidad/rotonda-de-los-jaliscienses-ilustres-develan-cuatro-estatuas-mas"
+   ]
+  },
+  "ilustre_guillermo_gonzalez_camarena": {
+   "titulo": "Guillermo González Camarena",
+   "subtitulo": "Guadalajara, 1917 – Amozoc, Puebla, 1965",
+   "texto": "Ingeniero e inventor de un sistema de televisión a color.\nEstatua develada en noviembre de 2023.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Guillermo_Gonz%C3%A1lez_Camarena",
+    "https://theguadalajarareporter.net/index.php/news/news/guadalajara/60687-rotunda-welcomes-four-new-illustrious-citizens",
+    "https://www.milenio.com/politica/comunidad/rotonda-de-los-jaliscienses-ilustres-develan-cuatro-estatuas-mas"
+   ]
+  },
+  "ilustre_luis_manuel_rojas": {
+   "titulo": "Luis Manuel Rojas",
+   "subtitulo": "Ahualulco de Mercado, Jalisco, 1870 – Ciudad de México, 1949",
+   "texto": "Abogado, periodista y político maderista; dirigió la Biblioteca Nacional y El Universal.\nEstatua develada en noviembre de 2023.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Luis_Manuel_Rojas",
+    "https://theguadalajarareporter.net/index.php/news/news/guadalajara/60687-rotunda-welcomes-four-new-illustrious-citizens",
+    "https://www.milenio.com/politica/comunidad/rotonda-de-los-jaliscienses-ilustres-develan-cuatro-estatuas-mas"
+   ]
+  },
+  "rotonda": {
+   "titulo": "Rotonda de los Jaliscienses Ilustres",
+   "subtitulo": "1952 · Arq. Vicente Mendiola",
+   "texto": "Monumento a los hijos ilustres de Jalisco, construido por iniciativa del gobernador José de Jesús González Gallo y ejecutado por el ingeniero Miguel Aldana Mijares. Diecisiete columnas estriadas sin basa ni capitel sostienen un anillo con la leyenda «Jalisco a sus hijos esclarecidos». Al centro, el pebetero; en el basamento, 98 nichos para los restos.\nAntes se llamó Rotonda de los Hombres Ilustres.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Rotonda_de_los_Jaliscienses_Ilustres",
+    "https://en.wikipedia.org/wiki/Rotonda_de_los_Jaliscienses_Ilustres",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "minerva": {
+   "titulo": "La Minerva",
+   "subtitulo": "1957 · Escultor Joaquín Arias · Arq. Julio de la Peña",
+   "texto": "Escultura de bronce de la diosa Minerva, de unos 8 m, con lanza y escudo, sobre una fuente encargada por el gobernador Agustín Yáñez.\nSu pedestal dice: «Justicia, sabiduría y fortaleza custodian a esta leal ciudad».",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Glorieta_La_Minerva",
+    "https://en.wikipedia.org/wiki/Statue_of_Minerva,_Guadalajara"
+   ]
+  },
+  "expiatorio": {
+   "titulo": "Templo Expiatorio del Santísimo Sacramento",
+   "subtitulo": "1897 – 1972",
+   "texto": "Templo neogótico dedicado al Santísimo Sacramento. Su primera piedra se colocó el 15 de agosto de 1897; el proyecto se asocia con el arquitecto italiano Adamo Boari y lo concluyó el arquitecto Ignacio Díaz Morales, a cargo desde 1927.\nLos mosaicos de sus tímpanos vienen del taller del Vaticano; las puertas llevan bronces de Benito Castañeda.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Templo_Expiatorio_del_Sant%C3%ADsimo_Sacramento",
+    "https://en.wikipedia.org/wiki/Templo_Expiatorio_del_Sant%C3%ADsimo_Sacramento"
+   ]
+  },
+  "catedral": {
+   "titulo": "Catedral de Guadalajara",
+   "subtitulo": "Catedral de la Asunción de María Santísima · 1561 – 1618",
+   "texto": "Catedral de tres naves, atribuida al alarife Martín Casillas y consagrada el 12 de octubre de 1716. Los terremotos de 1818 y 1849 derribaron sus torres; las actuales, cubiertas de azulejo, son del arquitecto Manuel Gómez Ibarra (1851-1854).\nEn el entablamento de la fachada lleva inscrito el Salmo 126: «NISI DOMINVS AEDIFICAVERIT DOMVM IN VANVM LABORAVERVNT QVI AEDIFICANT EAM» (Si el Señor no edifica la casa, en vano trabajan los que la construyen).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Guadalajara_Cathedral",
+    "https://archive.org/details/resenadelacatedr00corn",
+    "https://archive.org/download/resenadelacatedr00corn/resenadelacatedr00corn_djvu.txt",
+    "https://archive.org/download/resenadelacatedr00corn/resenadelacatedr00corn_djvu.txt (José Cornejo Franco, Reseña de la Catedral de Guadalajara, 1960)"
+   ]
+  },
+  "degollado": {
+   "titulo": "Teatro Degollado",
+   "subtitulo": "1856 – 1866 · Arq. Jacobo Gálvez",
+   "texto": "El gobernador Santos Degollado colocó su primera piedra en marzo de 1856. Se inauguró el 13 de septiembre de 1866 con «Lucía de Lammermoor», cantada por Ángela Peralta. Sede de la Orquesta Filarmónica de Jalisco.\nEn su pórtico de 16 columnas corintias, bajo el relieve de Apolo y las Musas de Benito Castañeda, se lee: «Que nunca llegue el rumor de la discordia».",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Teatro_Degollado",
+    "https://en.wikipedia.org/wiki/Teatro_Degollado",
+    "https://artsandculture.google.com/asset/teatro-degollado-p%C3%B3rtico/9AGhSgmi93xdVg",
+    "https://visitmexico.com/en/destino/2572/el-teatro-degollado-en-guadalajara",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367",
+    "https://www.escapadah.com/destinos/2024/7/27/teatro-degollado-la-historia-detras-del-teatro-mas-importante-de-guadalajara-23814.html"
+   ]
+  },
+  "cabanas": {
+   "titulo": "Hospicio Cabañas",
+   "subtitulo": "1805 – 1810 · Arq. Manuel Tolsá",
+   "texto": "Casa de Misericordia fundada por el obispo Juan Cruz Ruiz de Cabañas. Funcionó como hospicio hasta 1980. Su capilla mayor guarda los murales al fresco de José Clemente Orozco, entre ellos «El Hombre de Fuego».\nPatrimonio de la Humanidad (UNESCO, 1997).",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hospicio_Caba%C3%B1as",
+    "https://en.wikipedia.org/wiki/Hospicio_Caba%C3%B1as"
+   ]
+  },
+  "arcos": {
+   "titulo": "Los Arcos",
+   "subtitulo": "1939 – 1942 · Ing. y Arq. Aurelio Aceves",
+   "texto": "Monumento construido para celebrar los 400 años de la fundación de Guadalajara, como entrada a la ciudad por la avenida Vallarta, durante el gobierno de Silvano Barba González. En 1959 se le añadió la Sala de Banderas. Sus dos arcos de medio punto miden 8 por 14 metros y el conjunto 21 metros de alto. En la cara poniente se lee «Guadalajara, ciudad hospitalaria» y en la oriente «Una estancia agradable es garantía de regreso».",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Arcos_de_Guadalajara",
+    "https://www.mexicodesconocido.com.mx/arcos-guadalajara-historia.html"
+   ]
+  },
+  "quetzalcoatl": {
+   "titulo": "Inmolación de Quetzalcóatl",
+   "subtitulo": "Plaza Tapatía · Víctor Manuel Contreras",
+   "texto": "Fuente y escultura monumental del artista Víctor Manuel Contreras. La rodean cuatro esculturas menores que representan los puntos cardinales.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Inmolaci%C3%B3n_de_Quetzalc%C3%B3atl",
+    "https://en.wikipedia.org/wiki/Plaza_Tapat%C3%ADa"
+   ]
+  },
+  "ninos_heroes": {
+   "titulo": "Monumento a los Niños Héroes",
+   "subtitulo": "1951 · Arq. Vicente Mendiola · Escultor Juan Fernando Olaguíbel",
+   "texto": "En honor de los seis cadetes que murieron en la defensa del Castillo de Chapultepec en 1847. Una columna de cantera sostiene a La Patria, de cantera rosa, con una guirnalda en las manos; al pie, el grupo de bronce de los seis Niños Héroes con la leyenda «Murieron por la patria».",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Monumento_a_los_Ni%C3%B1os_H%C3%A9roes_(Guadalajara)"
+   ]
+  },
+  "basilica_zapopan": {
+   "titulo": "Basílica de Zapopan",
+   "subtitulo": "Templo iniciado en 1689",
+   "texto": "Santuario y convento franciscano de Nuestra Señora de la Expectación de Zapopan. Guarda la imagen de la Virgen de Zapopan, hecha de caña de maíz en el siglo XVI. El papa Juan Pablo II la visitó en 1979.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Zapopan"
+   ]
+  },
+  "palacio": {
+   "titulo": "Palacio de Gobierno de Jalisco",
+   "subtitulo": "1750 – 1790",
+   "texto": "Edificio de cantera, sede de la Real Audiencia y hoy del Poder Ejecutivo del estado. Aquí Miguel Hidalgo decretó la abolición de la esclavitud el 6 de diciembre de 1810, y en 1858 fue sede temporal del gobierno de Benito Juárez.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Palacio_de_Gobierno_de_Jalisco"
+   ]
+  },
+  "palacio_municipal": {
+   "titulo": "Palacio Municipal de Guadalajara",
+   "subtitulo": "1952 · Arq. Vicente Mendiola",
+   "texto": "Sede del Ayuntamiento, de estilo neocolonial, obra del arquitecto Vicente Mendiola y el ingeniero Marcelino Rodríguez Orozco donde estuvieron la Casa de Moneda y el Palacio Arzobispal. Se inauguró el 31 de diciembre de 1952.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Palacio_Municipal_de_Guadalajara"
+   ]
+  },
+  "plaza_liberacion": {
+   "titulo": "Plaza de la Liberación",
+   "subtitulo": "Plaza de los Tres Poderes",
+   "texto": "Parte de la cruz de plazas del Centro Histórico. La rodean la Catedral, el Teatro Degollado, el Palacio de Gobierno, el Palacio Legislativo y el Museo Regional. Por sus dos grandes fuentes también se le conoce como Plaza de las Dos Copas.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Plaza_de_la_Liberaci%C3%B3n_(Guadalajara)",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "hidalgo_liberacion": {
+   "titulo": "Miguel Hidalgo y Costilla",
+   "subtitulo": "Estatua de bronce · 1952",
+   "texto": "Estatua de 4 m que representa a Hidalgo rompiendo las cadenas de la esclavitud. La diseñó el arquitecto Ignacio Díaz Morales y se inauguró con la plaza.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Statue_of_Miguel_Hidalgo_y_Costilla,_Guadalajara",
+    "https://es.wikipedia.org/wiki/Plaza_de_la_Liberaci%C3%B3n_(Guadalajara)",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "mercado_libertad": {
+   "titulo": "Mercado Libertad (San Juan de Dios)",
+   "subtitulo": "1958 · Arq. Alejandro Zohn",
+   "texto": "Construido entre 1957 y 1958 durante el gobierno de Agustín Yáñez e inaugurado el 30 de diciembre de 1958, en lugar del mercado de 1928 de Pedro Castellanos. Se le considera el mercado techado más grande de América Latina.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Mercado_San_Juan_de_Dios"
+   ]
+  },
+  "museo_regional": {
+   "titulo": "Museo Regional de Guadalajara",
+   "subtitulo": "Antiguo Seminario Conciliar de San José · 1742",
+   "texto": "Fue Colegio Seminario, cuartel y prisión durante la Independencia y Liceo de Varones. Se inauguró como museo el 10 de noviembre de 1918 y pasó al INAH en 1939.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Museo_Regional_de_Guadalajara"
+   ]
+  },
+  "casa_perros": {
+   "titulo": "Casa de los Perros",
+   "subtitulo": "1896 · Ing. Arnulfo Villaseñor",
+   "texto": "Casa construida por encargo de Jesús Flores. Debe su nombre a las dos esculturas de perros, de zinc, que la coronan. Hoy alberga el Museo del Periodismo y las Artes Gráficas.",
+   "fuentes": [
+    "https://www.cronica.com.mx/jalisco/cronomicon/2026/12/12/los-perros-de-la-casa-de-los-perros-vuelven-a-vigilar-guadalajara-tras-su-restauracion/"
+   ]
+  },
+  "mercado_corona": {
+   "titulo": "Mercado Corona",
+   "subtitulo": "1891",
+   "texto": "Primer mercado de Guadalajara, comenzado en 1888 por mandato del gobernador Ramón Corona e inaugurado el 15 de septiembre de 1891, ya muerto Corona. Ocupa el sitio del antiguo Hospital de San Miguel de Belén y la Plaza Venegas.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Mercado_Corona"
+   ]
+  },
+  "san_francisco": {
+   "titulo": "Templo de San Francisco de Asís",
+   "subtitulo": "Terminado en 1692",
+   "texto": "Templo franciscano barroco, junto al Jardín de San Francisco. Su portada luce columnas salomónicas.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Templo_de_San_Francisco_de_As%C3%ADs"
+   ]
+  },
+  "santuario_guadalupe": {
+   "titulo": "Santuario de Guadalupe",
+   "subtitulo": "1777 – 1781",
+   "texto": "Templo promovido y costeado por el obispo fray Antonio Alcalde. La primera piedra se colocó el 7 de enero de 1777 y fue bendecido el 7 de enero de 1781. Junto a él, Alcalde construyó «las cuadritas», casas de renta baja para los pobres del barrio.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Santuario_de_Nuestra_Se%C3%B1ora_de_Guadalupe_(Guadalajara,_Jalisco)"
+   ]
+  },
+  "arcos_milenio": {
+   "titulo": "Arcos del Milenio",
+   "subtitulo": "Enrique Carbajal «Sebastián» · 1999 – 2005",
+   "texto": "Escultura monumental de acero aprobada por el Ayuntamiento de Guadalajara en 1999 para conmemorar el nuevo milenio. El tercer arco se terminó en 2001 y el cuarto en 2005; alcanza 52 m de altura.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Arcos_del_tercer_milenio",
+    "https://en.wikipedia.org/wiki/Arcos_del_Milenio"
+   ]
+  },
+  "glorieta_colon": {
+   "titulo": "Glorieta Colón",
+   "subtitulo": "Estatua de Cristóbal Colón",
+   "texto": "Glorieta con la estatua de Cristóbal Colón sobre una columna, en la avenida Américas. La estatua es obra del escultor Juan José Méndez Hernández.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Statue_of_Christopher_Columbus,_Guadalajara",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "estadio_jalisco": {
+   "titulo": "Estadio Jalisco",
+   "subtitulo": "1960",
+   "texto": "Estadio de futbol proyectado por los ingenieros Javier Vallejo y Jaime de Obeso Orendáin. Su partido inaugural fue el 31 de enero de 1960. Fue sede de las Copas Mundiales de 1970 y 1986.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Estadio_Jalisco",
+    "https://letrashistoricas.cucsh.udg.mx/index.php/LH/article/download/6724/6367"
+   ]
+  },
+  "ninos_miones": {
+   "titulo": "Fuente de los Niños Miones",
+   "subtitulo": "Fuente de los Niños Traviesos · Miguel Miramontes, 1982",
+   "texto": "Conocida popularmente como la fuente de los «Niños Miones». Cuatro niños de bronce, cada uno sobre su pedestal en una esquina del vaso, juegan con el agua en el Centro Histórico de Guadalajara.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Fuente_de_los_Ni%C3%B1os_Miones",
+    "https://commons.wikimedia.org/wiki/Category:Fuente_de_los_Niños_Miones",
+    "https://www.openstreetmap.org/way/547126071"
+   ]
+  },
+  "friso_fundadores": {
+   "titulo": "Friso de los Fundadores",
+   "subtitulo": "Rafael Zamarripa · 1982 · bronce",
+   "texto": "Alto relieve de bronce de 21 por 3 metros en el muro oriente del Teatro Degollado, frente a la Plaza Fundadores. Recuerda a quienes participaron en el asentamiento definitivo de Guadalajara en el valle de Atemajac, el 14 de febrero de 1542, entre ellos Cristóbal de Oñate y doña Beatriz Hernández. Una banda de bronce lleva los nombres de los fundadores.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Plaza_Fundadores_(Guadalajara)",
+    "https://en.wikipedia.org/wiki/Teatro_Degollado",
+    "https://mexicoescultura.com/recinto/66999/plaza-fundadores.html",
+    "https://www.mexicodesconocido.com.mx/"
+   ]
+  },
+  "fundadores_beatriz_hernandez": {
+   "titulo": "Beatriz Hernández",
+   "subtitulo": "Plaza Fundadores · bronce",
+   "texto": "Una de las primeras pobladoras de Guadalajara. La tradición le atribuye haber impulsado que la ciudad se asentara definitivamente en el valle de Atemajac en 1542.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Statue_of_Beatriz_Hern%C3%A1ndez",
+    "https://mexicoescultura.com/recinto/66999/plaza-fundadores.html"
+   ]
+  },
+  "fundadores_miguel_de_ibarra": {
+   "titulo": "Miguel de Ibarra",
+   "subtitulo": "Plaza Fundadores · bronce",
+   "texto": "Primer alcalde de Guadalajara.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Plaza_Fundadores_(Guadalajara)",
+    "https://en.wikipedia.org/wiki/Statue_of_Miguel_de_Ibarra"
+   ]
+  },
+  "fundadores_tenamaxtle": {
+   "titulo": "Francisco Tenamaxtle",
+   "subtitulo": "Plaza Fundadores · 2021",
+   "texto": "Líder caxcán de la Guerra del Mixtón. Su escultura se develó en la Plaza Fundadores en febrero de 2021, en el 479 aniversario de la fundación de Guadalajara.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Plaza_Fundadores_(Guadalajara)",
+    "https://en.wikipedia.org/wiki/Statue_of_Francisco_Tenamaztle"
+   ]
+  },
+  "escudo_gdl": {
+   "titulo": "Escudo de Armas de Guadalajara",
+   "subtitulo": "Versión en bronce de Rafael Zamarripa",
+   "texto": "El emperador Carlos V concedió a Guadalajara el título de ciudad y su escudo de armas en 1539: dos leones enfrentados que apoyan sus garras en un árbol. Las estelas de cantera junto al escudo recuerdan el nombramiento de ciudad y la descripción del escudo.",
+   "fuentes": [
+    "https://zonaguadalajara.com/escudo-de-armas-de-guadalajara/",
+    "https://elciudadanojalisco.mx/5-cosas-que-posiblemente-no-sabias-sobre-la-plaza-tapatia/",
+    "https://www.openstreetmap.org/node/11624027082"
+   ]
+  },
+  "fuente_plaza_guadalajara": {
+   "titulo": "Fuente de la Plaza Guadalajara",
+   "subtitulo": "Antes Plaza de los Laureles · mediados del siglo XX",
+   "texto": "Fuente atribuida al arquitecto Ignacio Díaz Morales. La corona el emblema de la ciudad en bronce: cuatro leones alrededor de un árbol sobre una esfera de aluminio, con un banderín con las cruces del escudo. El emblema se restauró en 2021.",
+   "fuentes": [
+    "https://www.costjalisco.org.mx/documents/1615410645INFORMEEMBLEMA.pdf",
+    "https://www.openstreetmap.org/way/1442726829"
+   ]
+  },
+  "cabeza_quetzalcoatl": {
+   "titulo": "Cabeza de Quetzalcóatl",
+   "subtitulo": "Víctor Manuel Contreras · 1982",
+   "texto": "Cabeza de serpiente de piedra que formaba parte del proyecto de la Inmolación de Quetzalcóatl. Por su gran peso no se colocó en lo alto de la escultura y quedó en la plaza, al poniente de la fuente.",
+   "fuentes": [
+    "https://elciudadanojalisco.mx/5-cosas-que-posiblemente-no-sabias-sobre-la-plaza-tapatia/",
+    "https://ciudadolinka.com/2023/05/26/victor-manuel-contreras-legendario-escultor-de-quetzalcoatl/"
+   ]
+  },
+  "espejo_cabanas": {
+   "titulo": "Las Danzarinas",
+   "subtitulo": "Fuente «del Espejo» · Plaza Tapatía",
+   "texto": "Le dicen «del Espejo» porque en ella se refleja la portada del Hospicio Cabañas, y «danzarina» porque hacia 2001 se le añadieron música, colores y ritmo a sus chorros. En 2026 el Gobierno de Jalisco la reconstruyó como espejo de agua accesible con fuentes interactivas.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Las_Danzarinas",
+    "https://web.archive.org/web/2016/http://www.cronicajalisco.com/notas/2016/69725.html",
+    "https://www.excelsior.com.mx/nacional/rehabilitan-fuente-frente-museo-cabanas-guadalajara"
+   ]
+  },
+  "sala_de_los_magos": {
+   "titulo": "La Sala de los Magos",
+   "subtitulo": "Alejandro Colunga · 1993 · bronce",
+   "texto": "Conjunto de bronce frente al Hospicio Cabañas: magos convertidos en sillas y bancas, pensados para que la gente se siente en ellos y los toque. Restaurado en 2018.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/La_sala_de_los_magos",
+    "https://www.informador.mx/cultura/Los-magos-de-Colunga-seran-restaurados-20180323-0114.html"
+   ]
+  },
+  "magos_universales": {
+   "titulo": "Los Magos Universales",
+   "subtitulo": "Alejandro Colunga · 1999–2000 · bronce",
+   "texto": "Conjunto de bronce que complementa La Sala de los Magos frente al Hospicio Cabañas.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Los_magos_universales"
+   ]
+  },
+  "chapultepec_fuente": {
+   "titulo": "Paseo Chapultepec",
+   "subtitulo": "Fuentes del camellón",
+   "texto": "Las fuentes de cantera adornan los cruceros del camellón de la Avenida Chapultepec, entre la glorieta de los Niños Héroes y la Avenida México.",
+   "fuentes": [
+    "https://guadalajara.cc/paseo-chapultepec/",
+    "https://www.openstreetmap.org/way/435030732"
+   ]
+  },
+  "chapultepec_mercurio": {
+   "titulo": "Jardín del Comercio",
+   "subtitulo": "Paseo Chapultepec",
+   "texto": "Aquí estuvo una escultura de Mercurio, dios del comercio. Se perdieron el original y su réplica; quedan el pedestal y la placa.",
+   "fuentes": [
+    "https://guadalajara.cc/paseo-chapultepec/"
+   ]
+  },
+  "chapultepec_vicente_suarez": {
+   "titulo": "Vicente Suárez",
+   "subtitulo": "Paseo Chapultepec",
+   "texto": "Uno de los seis cadetes del Colegio Militar caídos en la defensa del Castillo de Chapultepec, recordados como los Niños Héroes.",
+   "fuentes": [
+    "https://guadalajara.cc/paseo-chapultepec/"
+   ]
+  },
+  "chapultepec_amparo": {
+   "titulo": "Monumento al Juicio de Amparo",
+   "subtitulo": "Paseo Chapultepec y Av. Vallarta",
+   "texto": "Dos libros abiertos de bronce sobre bases de mármol, en homenaje a los juristas jaliscienses Mariano Otero e Ignacio L. Vallarta, ligados al juicio de amparo.",
+   "fuentes": [
+    "https://guadalajara.cc/paseo-chapultepec/"
+   ]
+  },
+  "letras_guadalajara": {
+   "titulo": "Letras monumentales «Guadalajara»",
+   "subtitulo": "Marca de ciudad «Guadalajara Guadalajara» · 2016",
+   "texto": "Letras de la marca turística de la ciudad lanzada en 2016, inspirada en la canción «Guadalajara» de Pepe Guízar. Punto de foto en la Plaza de la Liberación, entre la Catedral y el Teatro Degollado.",
+   "fuentes": [
+    "https://www.informador.mx/jalisco/A-dos-anos-se-desinfla-marca-Guadalajara-Guadalajara-20180807-0024.html"
+   ]
+  },
+  "palacio_legislativo": {
+   "titulo": "Palacio Legislativo de Jalisco",
+   "subtitulo": "Sede del Congreso del Estado · desde 1982",
+   "texto": "Une dos casonas neoclásicas de dos plantas sobre la Av. Hidalgo, frente a la Plaza de la Liberación; en uno de los predios estuvo la Real Fábrica de Tabaco del virreinato. Se inauguró como recinto del Poder Legislativo el 5 de febrero de 1982. Alberga la Galería de Juristas y Legisladores Jaliscienses y un museo de sitio (2007).",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Palacio_Legislativo_de_Jalisco"
+   ]
+  },
+  "palacio_justicia": {
+   "titulo": "Palacio de Justicia de Jalisco",
+   "subtitulo": "Sede del Supremo Tribunal de Justicia del Estado",
+   "texto": "Aquí estuvo el convento de Santa María de Gracia, fundado en 1588. El edificio actual se levantó entre 1885 y 1890 y lo remodeló el arquitecto Ignacio Díaz Morales en 1952. Fue Liceo de Niñas (1904–1912) y Escuela Normal (1926–1937). En la escalera, mural de Guillermo Chávez Vega (1964).",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Palacio_de_Justicia_de_Jalisco"
+   ]
+  },
+  "biblioteca_octavio_paz": {
+   "titulo": "Biblioteca Iberoamericana Octavio Paz",
+   "subtitulo": "Universidad de Guadalajara · desde 1991",
+   "texto": "Antiguo templo del Colegio de Santo Tomás de Aquino de la Compañía de Jesús (1591). Fue sede del Congreso del Estado, que le dio su fachada neoclásica y le quitó las torres, y después de Telégrafos. Es biblioteca de la Universidad de Guadalajara desde el 19 de julio de 1991; guarda murales de David Alfaro Siqueiros y Amado de la Cueva, entre otros.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Biblioteca_Iberoamericana_Octavio_Paz"
+   ]
+  },
+  "mercado_alcalde": {
+   "titulo": "Mercado Alcalde",
+   "subtitulo": "Mercado municipal · fundado en 1910",
+   "texto": "Mercado del Centro Barranquitas, sobre Pino Suárez; en los años setenta se le sumó junto el Centro Comercial Alcalde. Abarrotes, flores y comida típica.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Mercado_Alcalde"
+   ]
+  },
+  "palacio_velasco": {
+   "titulo": "Palacio de Velasco",
+   "subtitulo": "Arq. Luis Ugarte Vizcaíno · 1908–1910",
+   "texto": "El mejor ejemplo de art nouveau en Guadalajara: planta haussmaniana con desplante ochavado, recubierto de cantera rosa y con herrería francesa hecha para su fachada. En este predio se alojó Miguel Hidalgo cuando decretó la abolición de la esclavitud (1810). Fue tienda departamental y escuela; hoy alberga la Secretaría de la Hacienda Pública de Jalisco.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Palacio_de_Velasco_(Guadalajara)"
+   ]
+  },
+  "palacio_vacas": {
+   "titulo": "Palacio de las Vacas",
+   "subtitulo": "1850–1910 · propiedad privada",
+   "texto": "Palacete ecléctico con matices moriscos de dos plantas, 24 habitaciones y dos patios-jardín, levantado para Segundo Díaz. Fue lechería con vacas en los patios —de ahí su nombre— y desde 1949 universidad femenina. Guarda más de 300 m² de murales atribuidos a Xavier Guerrero; se restauró en 1998.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Palacio_de_las_Vacas"
+   ]
+  },
+  "hospital_civil": {
+   "titulo": "Antiguo Hospital Civil «Fray Antonio Alcalde»",
+   "subtitulo": "Real Hospital de San Miguel de Belén · 1794",
+   "texto": "Lo fundó el obispo Fray Antonio Alcalde: primera piedra en 1787, abrió el 3 de mayo de 1794. Su planta radial la idearon los betlemitas. Hoy es hospital escuela de la Universidad de Guadalajara y patrimonio cultural de Jalisco (2022). Junto a él, el Templo de Nuestra Señora de Belén y el Panteón de Belén.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Hospital_Civil_de_Guadalajara",
+    "https://en.wikipedia.org/wiki/Guadalajara_Civil_Hospital"
+   ]
+  },
+  "panteon_belen": {
+   "titulo": "Panteón de Belén",
+   "subtitulo": "Panteón de Santa Paula · arq. Manuel Gómez Ibarra, 1848",
+   "texto": "Cementerio del siglo XIX con corredores de arcos jónicos y gavetas en sus lados poniente y norte, y al centro la capilla con la pirámide «egipcia» revestida de cerámica de Sayula y cuatro plañideras. Se cerró a los entierros en 1896; hoy es museo con recorridos, también de noche.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Panteón_de_Belén",
+    "https://www.aztecajalisco.com/arte-y-cultura/conoces-el-panteon-de-belen-ubicado-en-guadalajara"
+   ]
+  },
+  "estacion_ferrocarril": {
+   "titulo": "Estación del Ferrocarril de Guadalajara",
+   "subtitulo": "Inaugurada en 1960",
+   "texto": "Edificio moderno de 1957–1960 con muros de cristal; la inauguró el presidente Adolfo López Mateos. Sustituyó a la primera estación (1888), junto al Jardín de San Francisco, demolida hacia 1950. Al frente, una locomotora de vapor de los años veinte sobre base de cantera. Hoy sale de aquí el tren turístico a Tequila.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Estación_de_Guadalajara_(México)",
+    "https://www.aztecajalisco.com/arte-y/que-fue-la-antigua-estacion-del-ferrocarril-en-guadalajara"
+   ]
+  },
+  "casa_lopez_portillo": {
+   "titulo": "Casa Museo López Portillo",
+   "subtitulo": "Museo municipal desde 1982",
+   "texto": "Casona de los siglos XVII y XVIII que perteneció al convento de Santo Domingo hasta su venta en 1753 y fue después casa de la familia de José López Portillo y Rojas; sus ventanas llevan el monograma «J.L.P.». La compró el Ayuntamiento en 1979 y abrió como museo el 10 de mayo de 1982.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Casa_Museo_López_Portillo"
+   ]
+  },
+  "museo_artes_populares": {
+   "titulo": "Museo de las Artes Populares de Jalisco",
+   "subtitulo": "Abierto el 31 de mayo de 2000",
+   "texto": "Casona con planta baja del siglo XVIII y planta alta del XIX; fue casa, escuela y escuela de música. El Gobierno del Estado la restauró entre 1997 y 1999 para el museo, que guarda más de 1,600 piezas de arte popular de Jalisco.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Museo_de_las_Artes_Populares_de_Jalisco"
+   ]
+  },
+  "edificio_camarena": {
+   "titulo": "Edificio Camarena",
+   "subtitulo": "Escuela Judicial del Poder Judicial de Jalisco",
+   "texto": "Edificio ecléctico afrancesado de tres niveles proyectado por el ingeniero Luis Ugarte Vizcaíno para la familia Gómez Camarena, a principios del siglo XX. Lo compró el Gobierno del Estado en 1984; el remate con la palabra «LEX» se le agregó en los años ochenta.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Edificio_Camarena",
+    "https://revisionesgdl.com/2018/09/08/ficha-morelos-161-edificio-camarena/"
+   ]
+  },
+  "teatro_diana": {
+   "titulo": "Teatro Diana",
+   "subtitulo": "Universidad de Guadalajara · teatro desde 2005",
+   "texto": "Abrió como Cine Diana el 20 de julio de 1965, obra del arquitecto Julio de la Peña. La Universidad de Guadalajara lo compró en 2001 y lo reabrió como teatro el 4 de febrero de 2005. Conserva la gradería, el vestíbulo y las escaleras del cine; en el vestíbulo, los murales «El Sol» y «La Luna» de José María Servín.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Teatro_Diana"
+   ]
+  },
+  "cine_variedades": {
+   "titulo": "Cine Variedades (CRÍTICO)",
+   "subtitulo": "Art déco · 4 de junio de 1940",
+   "texto": "Abrió el 4 de junio de 1940 con «Mujer o demonio» y ya tenía aire acondicionado; su sala de luneta y dos balcones recibía a unas 3,296 personas. Cerró en 1996; el Ayuntamiento lo compró en 2000 y hoy es CRÍTICO, Laboratorio de Arte Variedades.",
+   "fuentes": [
+    "https://cinematreasures.org/theaters/59259",
+    "https://theguadalajarareporter.net/index.php/featured/30146-city-takes-over-old-movie-palace"
+   ]
+  },
+  "museo_arte_sacro": {
+   "titulo": "Museo de Arte Sacro de Guadalajara",
+   "subtitulo": "Arquidiócesis de Guadalajara · 2012",
+   "texto": "Museo de la Arquidiócesis detrás de la Catedral, en la esquina de Liceo y Morelos, abierto en 2012. Guarda pintura, escultura, orfebrería y ornamentos religiosos de la Catedral y de templos de Jalisco.",
+   "fuentes": [
+    "https://theguadalajarareporter.net/index.php/arts-entertainment/arts-entertainment/guadalajara/arts-culture/30944-large-sacred-art-museum-opens-in-rear-of-guadalajara-cathedral"
+   ]
+  },
+  "panteon_mezquitan": {
+   "titulo": "Panteón de Mezquitán",
+   "subtitulo": "Inaugurado el 2 de noviembre de 1896",
+   "texto": "Se abrió para reemplazar al Panteón de Belén. La Av. Enrique Díaz de León lo partió en dos en 1963–1964. Su acceso por la Calzada del Federalismo tiene una reja de hierro forjado con calaveritas y huesos cruzados; adentro hay mausoleos neoclásicos, una fuente de piedra en forma de estrella y el obelisco de la sección francesa.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Panteón_de_Mezquitán"
+   ]
+  },
+  "biblioteca_arreola": {
+   "titulo": "Biblioteca Pública del Estado de Jalisco «Juan José Arreola»",
+   "subtitulo": "Universidad de Guadalajara · 2012",
+   "texto": "Biblioteca pública del Estado en el Centro Cultural Universitario de Los Belenes, proyecto del arquitecto Mauricio de Font-Réaulx, abierta en 2012. Su acervo ronda 1.2 millones de volúmenes.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Public_Library_of_the_State_of_Jalisco"
+   ]
+  },
+  "puente_matute_remus": {
+   "titulo": "Puente Matute Remus",
+   "subtitulo": "Inaugurado el 31 de enero de 2011",
+   "texto": "Puente atirantado de la Av. Lázaro Cárdenas sobre la Av. López Mateos: un tramo atirantado de 165 m sostenido por dos pilones blancos en forma de «A» de 40 m. Obra de los arquitectos Miguel Echauri y Álvaro Morales (Metroarquitectura) y del ingeniero Fernando Zamorano Bernal; lleva el nombre del ingeniero Jorge Matute Remus.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Puente_Matute_Remus",
+    "https://metroarquitectura.mx/textos/urbanismo/matute.html"
+   ]
+  },
+  "arbol_adentro": {
+   "titulo": "Árbol adentro",
+   "subtitulo": "José Fors · 2017",
+   "texto": "Cabeza humana de bronce, cortada a la altura de la frente, de la que crece un roble. La inspiró el poema de Octavio Paz «Creció en mi frente un árbol». Obra de José Fors con Gilberto Ortega, develada el 15 de diciembre de 2017 en el Paseo Alcalde. Mide de 4 a 5 metros de alto sin contar el árbol.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/%C3%81rbol_adentro",
+    "https://commons.wikimedia.org/wiki/File:%C3%81rbol_adentro.jpg",
+    "https://www.openstreetmap.org/node/13657108549"
+   ]
+  },
+  "palomar_barragan": {
+   "titulo": "El Palomar",
+   "subtitulo": "Luis Barragán · inaugurado en 2023",
+   "texto": "Torre de 45 metros, color terracota, levantada con los planos que el arquitecto tapatío Luis Barragán dejó para la entrada del fraccionamiento El Palomar, en Tlajomulco, donde nunca se construyó. Remata el tramo sur del Paseo Alcalde, en la Plaza Luis Barragán, inaugurada en marzo de 2023.",
+   "fuentes": [
+    "https://obras.expansion.mx/arquitectura/2023/03/16/inauguran-plaza-luis-barragan-en-el-centro-historico-de-guadalajara",
+    "https://arquine.com/el-palomar-de-luis-barragan-o-la-modernidad-hecha-escenografia/",
+    "https://www.milenio.com/politica/comunidad/guadalajara-inauguran-plaza-luis-barragan-escultura-palomar",
+    "https://theguadalajarareporter.net/index.php/news/news/regional/59536-towering-city-center-monument-nears-completion",
+    "https://www.openstreetmap.org/way/1572303169"
+   ]
+  },
+  "antimonumenta": {
+   "titulo": "Antimonumenta",
+   "subtitulo": "Plaza de Armas · 25 de noviembre de 2020",
+   "texto": "Signo de Venus de acero morado con un puño en alto, contra los feminicidios. Lo colocaron la Red #YoVoy8deMarzo, familias de víctimas y colectivas feministas en la marcha del 25 de noviembre de 2020; ese día nombraron a esta plaza «Plaza Imelda Virgen». En el círculo dice «NI PERDÓN, NI OLVIDO» y en el travesaño, «NO+FEMINICIDIOS».",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Antimonumenta_(Guadalajara)",
+    "https://www.informador.mx/jalisco/Instalan-antimonumenta-en-Guadalajara-exigen-justicia-para-victimas-de-feminicidio-20201125-0094.html",
+    "https://commons.wikimedia.org/wiki/File:Antimonumenta_contra_el_feminicidio_en_Jalisco_04.jpg"
+   ]
+  },
+  "ramon_corona": {
+   "titulo": "Monumento a Ramón Corona",
+   "subtitulo": "1896 · Calzada Independencia desde 1902",
+   "texto": "El general Ramón Corona (Tuxcueca, 1837 – Guadalajara, 1889) fue figura clave en la guerra contra la Intervención francesa (Mazatlán, sitio de Querétaro) y gobernador de Jalisco; murió apuñalado en Guadalajara en noviembre de 1889. Su monumento se inauguró el 5 de mayo de 1896 en el Jardín de San Francisco y en 1902 se trasladó a la Calzada Independencia. La placa dice: «Al Benemérito del Estado C. General Ramón Corona». Lo rodean cuatro águilas de bronce sobre esferas.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Ram%C3%B3n_Corona",
+    "https://ciudadolinka.com/2022/10/18/ramon-corona-hombre-trascendental-para-jalisco-y-mexico/",
+    "https://tequiero.guadalajara.gob.mx/lugares/monumento-a-ramon-corona",
+    "https://commons.wikimedia.org/wiki/Category:Monument_to_Ram%C3%B3n_Corona",
+    "https://www.openstreetmap.org/way/1044395638"
+   ]
+  },
+  "guadalajara_guadalajara": {
+   "titulo": "«Guadalajara, Guadalajara»",
+   "subtitulo": "Plaza de la Reforma",
+   "texto": "Letrero con la marca de ciudad «Guadalajara Guadalajara», en la Plaza de la Reforma (Jardín de San José), frente al Templo de San José de Gracia. La plaza la proyectó el arquitecto Julio de la Peña Lomelín en 1950, con su fuente de cantera.",
+   "fuentes": [
+    "https://commons.wikimedia.org/wiki/File:Santuario_San_Jos%C3%A9_de_Gracia_(Guadalajara,_Jalisco).jpg",
+    "http://infojalisco.blogspot.com/2010/03/parques.html",
+    "https://momogdl.com/listing/plaza-de-la-reforma/",
+    "https://www.openstreetmap.org/node/14049799401"
+   ]
+  }
+ },
+ "ubicaciones": [
+  {
+   "placa": "catedral",
+   "monumento": "catedral",
+   "pos": [
+    -36.5,
+    0.0,
+    -14.0
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "degollado",
+   "monumento": "degollado",
+   "pos": [
+    -48.5,
+    0.0,
+    -15.0
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "minerva",
+   "monumento": "minerva",
+   "pos": [
+    25.76,
+    0.4,
+    0.0
+   ],
+   "normal": [
+    1,
+    0,
+    0
+   ],
+   "soporte": "muro"
+  },
+  {
+   "placa": "expiatorio",
+   "monumento": "expiatorio",
+   "pos": [
+    9.0,
+    0.0,
+    33.0
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "cabanas",
+   "monumento": "cabanas",
+   "pos": [
+    -88.0,
+    0.0,
+    12.0
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "arcos",
+   "monumento": "arcos",
+   "pos": [
+    4.3,
+    1.6,
+    15.5
+   ],
+   "normal": [
+    1,
+    0,
+    0
+   ],
+   "soporte": "muro"
+  },
+  {
+   "placa": "quetzalcoatl",
+   "monumento": "quetzalcoatl",
+   "pos": [
+    0.0,
+    0.0,
+    24.0
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "ninos_heroes",
+   "monumento": "ninos_heroes",
+   "pos": [
+    0.0,
+    0.0,
+    11.0
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "basilica_zapopan",
+   "monumento": "basilica_zapopan",
+   "pos": [
+    40.0,
+    0.0,
+    8.0
+   ],
+   "normal": [
+    1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "palacio",
+   "monumento": "palacio",
+   "pos": [
+    -37.05,
+    1.6,
+    6.0
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "soporte": "muro"
+  },
+  {
+   "placa": "palacio_municipal",
+   "monumento": "palacio_municipal",
+   "pos": [
+    8.0,
+    0.0,
+    -29.0
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "plaza_liberacion",
+   "monumento": "plaza_liberacion",
+   "pos": [
+    -45.0,
+    0.0,
+    8.0
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "hidalgo_liberacion",
+   "monumento": "plaza_liberacion",
+   "pos": [
+    0.0,
+    2.66,
+    -12.54
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "modelo"
+  },
+  {
+   "placa": "mercado_libertad",
+   "monumento": "mercado_libertad",
+   "pos": [
+    -121.0,
+    0.0,
+    0.0
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "museo_regional",
+   "monumento": "museo_regional",
+   "pos": [
+    -35.05,
+    1.6,
+    17.5
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "soporte": "muro"
+  },
+  {
+   "placa": "casa_perros",
+   "monumento": "casa_perros",
+   "pos": [
+    4.0,
+    1.6,
+    -15.05
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "soporte": "muro"
+  },
+  {
+   "placa": "mercado_corona",
+   "monumento": "mercado_corona",
+   "pos": [
+    6.0,
+    1.6,
+    27.05
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "muro"
+  },
+  {
+   "placa": "san_francisco",
+   "monumento": "san_francisco",
+   "pos": [
+    7.0,
+    0.0,
+    -33.0
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "santuario_guadalupe",
+   "monumento": "santuario_guadalupe",
+   "pos": [
+    7.0,
+    0.0,
+    -27.0
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "glorieta_colon",
+   "monumento": "glorieta_colon",
+   "pos": [
+    0.0,
+    0.0,
+    11.0
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "estadio_jalisco",
+   "monumento": "estadio_jalisco",
+   "pos": [
+    0.0,
+    0.0,
+    104.0
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "ninos_miones",
+   "monumento": "ninos_miones",
+   "pos": [
+    -3.4,
+    0.0,
+    -3.0
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "escudo_gdl",
+   "monumento": "escudo_gdl",
+   "pos": [
+    -2.9,
+    0.0,
+    0.0
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "fuente_plaza_guadalajara",
+   "monumento": "fuente_plaza_guadalajara",
+   "pos": [
+    0.0,
+    0.0,
+    9.3
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "cabeza_quetzalcoatl",
+   "monumento": "plaza_tapatia_fuentes",
+   "pos": [
+    12.4,
+    0.0,
+    3.2
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "espejo_cabanas",
+   "monumento": "espejo_cabanas",
+   "pos": [
+    -39.6,
+    0.0,
+    3.0
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "sala_de_los_magos",
+   "monumento": "magos_colunga",
+   "pos": [
+    -1.5,
+    0.0,
+    31.0
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "magos_universales",
+   "monumento": "magos_colunga",
+   "pos": [
+    -1.5,
+    0.0,
+    -31.0
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "chapultepec_fuente",
+   "monumento": "chapultepec_fuente",
+   "pos": [
+    0.0,
+    0.0,
+    5.2
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "chapultepec_amparo",
+   "monumento": "chapultepec_amparo",
+   "pos": [
+    -15.0,
+    0.0,
+    -12.3
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "letras_guadalajara",
+   "monumento": "letras_guadalajara",
+   "pos": [
+    11.8,
+    0,
+    1.4
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "palacio_legislativo",
+   "monumento": "palacio_legislativo",
+   "pos": [
+    -24.0,
+    0,
+    37.4
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "palacio_justicia",
+   "monumento": "palacio_justicia",
+   "pos": [
+    -9.0,
+    0,
+    35.6
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "biblioteca_octavio_paz",
+   "monumento": "biblioteca_octavio_paz",
+   "pos": [
+    -6.8,
+    0,
+    -28.0
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "mercado_alcalde",
+   "monumento": "mercado_alcalde",
+   "pos": [
+    33.2,
+    0,
+    9.0
+   ],
+   "normal": [
+    1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "palacio_velasco",
+   "monumento": "palacio_velasco",
+   "pos": [
+    -37.0,
+    0,
+    -21.0
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "palacio_vacas",
+   "monumento": "palacio_vacas",
+   "pos": [
+    -6.0,
+    0,
+    26.4
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "hospital_civil",
+   "monumento": "hospital_civil",
+   "pos": [
+    30.0,
+    0,
+    60.5
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "panteon_belen",
+   "monumento": "panteon_belen",
+   "pos": [
+    -77.5,
+    0,
+    -6.5
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "estacion_ferrocarril",
+   "monumento": "estacion_ferrocarril",
+   "pos": [
+    -2.0,
+    0,
+    -30.0
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "casa_lopez_portillo",
+   "monumento": "casa_lopez_portillo",
+   "pos": [
+    16.0,
+    0,
+    -9.0
+   ],
+   "normal": [
+    1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "museo_artes_populares",
+   "monumento": "museo_artes_populares",
+   "pos": [
+    -6.5,
+    0,
+    -16.5
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "edificio_camarena",
+   "monumento": "edificio_camarena",
+   "pos": [
+    -12.0,
+    0,
+    -14.4
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "teatro_diana",
+   "monumento": "teatro_diana",
+   "pos": [
+    38.5,
+    0,
+    13.5
+   ],
+   "normal": [
+    1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "cine_variedades",
+   "monumento": "cine_variedades",
+   "pos": [
+    -8.0,
+    0,
+    -30.0
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "museo_arte_sacro",
+   "monumento": "museo_arte_sacro",
+   "pos": [
+    11.0,
+    0,
+    -6.0
+   ],
+   "normal": [
+    1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "panteon_mezquitan",
+   "monumento": "panteon_mezquitan",
+   "pos": [
+    3.0,
+    0,
+    9.0
+   ],
+   "normal": [
+    1,
+    0,
+    0
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "biblioteca_arreola",
+   "monumento": "biblioteca_arreola",
+   "pos": [
+    -12.0,
+    0,
+    -31.0
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "puente_matute_remus",
+   "monumento": "puente_matute_remus",
+   "pos": [
+    -48.0,
+    0,
+    21.5
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "arbol_adentro",
+   "monumento": "arbol_adentro",
+   "pos": [
+    3.3,
+    0.0,
+    2.3
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "palomar_barragan",
+   "monumento": "palomar_barragan",
+   "pos": [
+    -1.0,
+    0.0,
+    -7.0
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "antimonumenta",
+   "monumento": "antimonumenta",
+   "pos": [
+    1.3,
+    0.0,
+    1.4
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "guadalajara_guadalajara",
+   "monumento": "guadalajara_guadalajara",
+   "pos": [
+    3.6,
+    0.0,
+    1.3
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  },
+  {
+   "placa": "ramon_corona",
+   "monumento": "ramon_corona",
+   "pos": [
+    3.0,
+    0.0,
+    7.2
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "soporte": "estela"
+  }
+ ]
+}

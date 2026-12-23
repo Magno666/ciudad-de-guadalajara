@@ -1,0 +1,141 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="pintura"]
+resource_name = "Pintura"
+albedo_color = Color(0.7, 0.12, 0.1, 1)
+metallic = 0.3
+roughness = 0.4
+
+[sub_resource type="StandardMaterial3D" id="vidrio"]
+resource_name = "Vidrio"
+albedo_color = Color(0.08, 0.1, 0.13, 1)
+roughness = 0.15
+
+[sub_resource type="StandardMaterial3D" id="faro"]
+resource_name = "Faro"
+albedo_color = Color(1, 0.97, 0.85, 1)
+emission_enabled = true
+emission = Color(1, 0.95, 0.8, 1)
+emission_energy_multiplier = 0.6
+
+[sub_resource type="StandardMaterial3D" id="calavera"]
+resource_name = "Calavera"
+albedo_color = Color(0.75, 0.05, 0.05, 1)
+emission_enabled = true
+emission = Color(0.8, 0.05, 0.05, 1)
+emission_energy_multiplier = 0.4
+
+[sub_resource type="StandardMaterial3D" id="llanta"]
+resource_name = "Llanta"
+albedo_color = Color(0.09, 0.09, 0.09, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="rin"]
+resource_name = "Rin"
+albedo_color = Color(0.7, 0.7, 0.72, 1)
+metallic = 0.6
+roughness = 0.35
+
+[sub_resource type="BoxMesh" id="caja_baja"]
+material = SubResource("pintura")
+size = Vector3(1.8, 0.55, 4.5)
+
+[sub_resource type="BoxMesh" id="cabina"]
+material = SubResource("pintura")
+size = Vector3(1.58, 0.58, 2.3)
+
+[sub_resource type="BoxMesh" id="vidrio_lados"]
+material = SubResource("vidrio")
+size = Vector3(1.62, 0.36, 2.05)
+
+[sub_resource type="BoxMesh" id="vidrio_frente"]
+material = SubResource("vidrio")
+size = Vector3(1.46, 0.36, 2.34)
+
+[sub_resource type="BoxMesh" id="faro_m"]
+material = SubResource("faro")
+size = Vector3(0.36, 0.14, 0.04)
+
+[sub_resource type="BoxMesh" id="calavera_m"]
+material = SubResource("calavera")
+size = Vector3(0.36, 0.14, 0.04)
+
+[sub_resource type="CylinderMesh" id="llanta_m"]
+material = SubResource("llanta")
+top_radius = 0.32
+bottom_radius = 0.32
+height = 0.22
+radial_segments = 12
+rings = 1
+
+[sub_resource type="BoxMesh" id="rin_m"]
+material = SubResource("rin")
+size = Vector3(0.4, 0.23, 0.08)
+
+[node name="provisional" type="Node3D"]
+metadata/radio_rueda = 0.32
+metadata/masa_kg = 1200.0
+metadata/tipo = "sedan"
+
+[node name="Carroceria" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+mesh = SubResource("caja_baja")
+
+[node name="Cabina" type="MeshInstance3D" parent="Carroceria"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.56, 0.2)
+mesh = SubResource("cabina")
+
+[node name="VidrioLados" type="MeshInstance3D" parent="Carroceria"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.53, 0.2)
+mesh = SubResource("vidrio_lados")
+
+[node name="VidrioFrente" type="MeshInstance3D" parent="Carroceria"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.53, 0.2)
+mesh = SubResource("vidrio_frente")
+
+[node name="FaroI" type="MeshInstance3D" parent="Carroceria"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.1, -2.25)
+mesh = SubResource("faro_m")
+
+[node name="FaroD" type="MeshInstance3D" parent="Carroceria"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.1, -2.25)
+mesh = SubResource("faro_m")
+
+[node name="CalaveraI" type="MeshInstance3D" parent="Carroceria"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.12, 2.25)
+mesh = SubResource("calavera_m")
+
+[node name="CalaveraD" type="MeshInstance3D" parent="Carroceria"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.12, 2.25)
+mesh = SubResource("calavera_m")
+
+[node name="Rueda_DI" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, -0.78, 0.32, -1.38)
+mesh = SubResource("llanta_m")
+
+[node name="Rin" type="MeshInstance3D" parent="Rueda_DI"]
+mesh = SubResource("rin_m")
+
+[node name="Rueda_DD" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.78, 0.32, -1.38)
+mesh = SubResource("llanta_m")
+
+[node name="Rin" type="MeshInstance3D" parent="Rueda_DD"]
+mesh = SubResource("rin_m")
+
+[node name="Rueda_TI" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, -0.78, 0.32, 1.38)
+mesh = SubResource("llanta_m")
+
+[node name="Rin" type="MeshInstance3D" parent="Rueda_TI"]
+mesh = SubResource("rin_m")
+
+[node name="Rueda_TD" type="MeshInstance3D" parent="."]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.78, 0.32, 1.38)
+mesh = SubResource("llanta_m")
+
+[node name="Rin" type="MeshInstance3D" parent="Rueda_TD"]
+mesh = SubResource("rin_m")
+
+[node name="Asiento" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.55, 0.15)

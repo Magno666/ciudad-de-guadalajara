@@ -1,0 +1,47 @@
+[gd_resource type="Resource" script_class="ConfigColisiones" load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/fisica/config_colisiones.gd" id="1"]
+[ext_resource type="ArrayMesh" path="res://recursos/props/reales/bote.res" id="2"]
+
+[sub_resource type="BoxShape3D" id="banca"]
+size = Vector3(2.6, 0.9, 0.62)
+
+[sub_resource type="CylinderShape3D" id="bote"]
+height = 0.95
+radius = 0.3
+
+[sub_resource type="CylinderShape3D" id="arbol"]
+height = 3.0
+radius = 0.22
+
+[sub_resource type="BoxShape3D" id="puesto"]
+size = Vector3(2.3, 2.28, 1.4)
+
+[resource]
+script = ExtResource("1")
+formas = {
+"arbol": SubResource("arbol"),
+"banca": SubResource("banca"),
+"bote": SubResource("bote"),
+"puesto": SubResource("puesto")
+}
+centros = {
+"arbol": Vector3(0, 1.5, 0),
+"banca": Vector3(0, 0.45, 0),
+"bote": Vector3(0, 0.475, 0),
+"puesto": Vector3(0, 1.14, 0)
+}
+radio = 60.0
+paso = 8.0
+celda = 25.0
+capa = 4
+derribables = PackedStringArray("bote")
+capa_ligera = 5
+mallas_derribables = {
+"bote": ExtResource("2")
+}
+masa_derribable = 8.0
+empuje_derribable = 0.7
+brinco_derribable = 1.5
+max_sueltos = 12
+velocidad_tumbar = 1.0

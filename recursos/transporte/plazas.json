@@ -1,0 +1,196 @@
+{
+ "_nota": "Nombres de las plazas comerciales. Por regla (regla del proyecto) van con nombre GENÉRICO inventado. Para usar el nombre real: usar_nombre_real=true (todas) o \"usar_real\": true en una. 'real' es el name de OSM (solo referencia).",
+ "usar_nombre_real": false,
+ "plazas": {
+  "w298328153": {
+   "generico": "Plaza Los Fresnos",
+   "real": "Plaza del Sol",
+   "usar_real": false
+  },
+  "w146309170": {
+   "generico": "Centro Comercial Tres Lomas",
+   "real": "Forum Tlaquepaque",
+   "usar_real": false
+  },
+  "w188974543": {
+   "generico": "Paseo Las Jacarandas",
+   "real": "Plaza Independencia",
+   "usar_real": false
+  },
+  "w151096792": {
+   "generico": "Plaza El Mezquite",
+   "real": "Plaza Fiesta Arboledas",
+   "usar_real": false
+  },
+  "r19027126": {
+   "generico": "Galerías Río Verde",
+   "real": "Centro Comercial Andares",
+   "usar_real": false
+  },
+  "w720801618": {
+   "generico": "Plaza La Cañada",
+   "real": "Ciudadela Urban Village",
+   "usar_real": false
+  },
+  "w186000136": {
+   "generico": "Centro Comercial Las Huertas",
+   "real": "Plaza Patria",
+   "usar_real": false
+  },
+  "w274989113": {
+   "generico": "Plaza Bugambilias",
+   "real": "La Gran Plaza",
+   "usar_real": false
+  },
+  "w96462837": {
+   "generico": "Paseo del Agave",
+   "real": "Plaza México",
+   "usar_real": false
+  },
+  "w389093935": {
+   "generico": "Plaza Los Tabachines",
+   "real": "Plaza Gran Terraza Oblatos",
+   "usar_real": false
+  },
+  "w167157977": {
+   "generico": "Centro Comercial El Roble",
+   "real": "Centro Comercial Plaza Lomas",
+   "usar_real": false
+  },
+  "w612139559": {
+   "generico": "Plaza Arroyo Hondo",
+   "real": "Plaza Punto Oriente",
+   "usar_real": false
+  },
+  "w160185904": {
+   "generico": "Galerías Cerro Alto",
+   "real": "Plaza San Isidro",
+   "usar_real": false
+  },
+  "w1152711144": {
+   "generico": "Plaza San Gaspar",
+   "real": "Gran Patio Patria",
+   "usar_real": false
+  },
+  "w717819903": {
+   "generico": "Paseo Las Palomas",
+   "real": "Midtown Jalisco",
+   "usar_real": false
+  },
+  "w159591899": {
+   "generico": "Plaza Nogales",
+   "real": "Plaza Universidad",
+   "usar_real": false
+  },
+  "w480964504": {
+   "generico": "Centro Comercial La Loma",
+   "real": "Plaza Las Torres",
+   "usar_real": false
+  },
+  "w290044349": {
+   "generico": "Plaza Real del Bosque",
+   "real": "Plaza Tepeyac",
+   "usar_real": false
+  },
+  "w156273658": {
+   "generico": "Galerías del Valle Azul",
+   "real": "Plaza Cordilleras",
+   "usar_real": false
+  },
+  "w159595414": {
+   "generico": "Plaza Los Pinos",
+   "real": "Plaza Pabellon",
+   "usar_real": false
+  },
+  "w155748312": {
+   "generico": "Paseo Las Higueras",
+   "real": "Plaza Bonita",
+   "usar_real": false
+  },
+  "w480552389": {
+   "generico": "Plaza El Encino",
+   "real": "Paseo Alcalde",
+   "usar_real": false
+  },
+  "w298328103": {
+   "generico": "Centro Comercial Primavera",
+   "real": "Plaza del Angel",
+   "usar_real": false
+  },
+  "w161226038": {
+   "generico": "Plaza La Ceiba",
+   "real": "Plaza Soriana Gobernador Curiel",
+   "usar_real": false
+  },
+  "w465331686": {
+   "generico": "Galerías El Sauce",
+   "real": "Plaza Unicenter",
+   "usar_real": false
+  },
+  "w317256456": {
+   "generico": "Plaza Las Fuentes",
+   "real": "Centro Magno",
+   "usar_real": false
+  },
+  "w160432518": {
+   "generico": "Paseo Los Álamos",
+   "real": "Plaza Amistad",
+   "usar_real": false
+  },
+  "w974512131": {
+   "generico": "Plaza Cantera Rosa",
+   "real": "Centro Comercial Andares",
+   "usar_real": false
+  },
+  "w764659211": {
+   "generico": "Centro Comercial El Pedregal",
+   "real": "The Landmark Guadalajara",
+   "usar_real": false
+  },
+  "w482736349": {
+   "generico": "Plaza Los Laureles",
+   "real": "Centro Comercial Condoplaza del Sol",
+   "usar_real": false
+  },
+  "w1380923084": {
+   "generico": "Galerías La Joya",
+   "real": "Iconia Cubos",
+   "usar_real": false
+  },
+  "w907876886": {
+   "generico": "Plaza Mirador del Sol",
+   "real": "Plaza Sur",
+   "usar_real": false
+  },
+  "w179678120": {
+   "generico": "Paseo Las Rosas",
+   "real": "Plaza revolución",
+   "usar_real": false
+  },
+  "w481704059": {
+   "generico": "Plaza El Huizache",
+   "real": "Plaza Viva",
+   "usar_real": false
+  },
+  "w1342998519": {
+   "generico": "Centro Comercial Las Lajas",
+   "real": "Centro Zapopan",
+   "usar_real": false
+  },
+  "w789003017": {
+   "generico": "Plaza Tierra Blanca",
+   "real": "Plaza Juan Pablo II",
+   "usar_real": false
+  },
+  "w481704061": {
+   "generico": "Galerías Los Cedros",
+   "real": "Plaza Viva",
+   "usar_real": false
+  },
+  "w357502944": {
+   "generico": "Plaza Agua Fría",
+   "real": "Plaza Picacho",
+   "usar_real": false
+  }
+ }
+}

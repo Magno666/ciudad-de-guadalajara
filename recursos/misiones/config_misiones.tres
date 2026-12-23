@@ -1,0 +1,77 @@
+[gd_resource type="Resource" script_class="ConfigMisiones" format=3]
+
+[ext_resource type="Script" path="res://scripts/misiones/config_misiones.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/misiones/mision.gd" id="2"]
+[ext_resource type="Resource" path="res://recursos/personajes/rivales.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+misiones = Array[ExtResource("2")]([])
+archivo = "user://misiones.cfg"
+tecla_accion = 69
+tecla_accion_2 = 4194309
+boton_accion = 2
+tecla_saltar = 4194306
+boton_saltar = 9
+tecla_abandonar = 4194308
+radio_activar = 4.0
+radio_activar_carro = 9.0
+radio_aviso = 30.0
+marcador_radio = 1.6
+marcador_alto = 40.0
+marcador_color = Color(1, 0.92, 0.15, 0.4)
+marcador_color_bloqueado = Color(0.6, 0.6, 0.6, 0.25)
+marcador_visible_hasta = 650.0
+letrero_altura = 4.5
+letrero_tamano = 96
+letrero_escala = 0.025
+letrero_visible_hasta = 90.0
+objetivo_color = Color(1, 0.85, 0.1, 0.35)
+objetivo_alto = 2.5
+objetivo_alto_zona = 0.35
+objetivo_faro_alto = 60.0
+objetivo_faro_radio = 0.35
+objetivo_visible_hasta = 900.0
+flecha_color = Color(1, 0.85, 0.1, 0.9)
+flecha_altura_pie = 2.6
+flecha_altura_carro = 3.4
+flecha_largo = 1.4
+flecha_ancho = 0.55
+flecha_inclinacion = 35.0
+objeto_color = Color(1, 0.5, 0.08, 1)
+objeto_tamano = 1.0
+objeto_brillo = 0.35
+objeto_altura = 1.3
+objeto_giro = 1.6
+objeto_letrero_hasta = 60.0
+objeto_letrero_tamano = 160
+rivales = ExtResource("3")
+critico_color = Color(0.55, 0.15, 0.6, 1)
+critico_alto = 1.75
+critico_radio = 0.32
+critico_letrero_tamano = 150
+critico_frases = PackedStringArray("¡Puro humo!", "¿Y tu título de qué?", "¡Ponte a trabajar!", "Eso lo sacaste de un video")
+critico_segundos_huir = 1.5
+critico_velocidad_huir = 6.0
+letras_por_segundo = 45.0
+colores_hablantes = {
+"COUCH PENDEJON ESPNZA": Color(0.55, 1, 0.6, 1),
+"El Brayan Turbo": Color(0.45, 0.8, 1, 1),
+"PENDEZUKO": Color(0.45, 0.8, 1, 1)
+}
+color_hablante = Color(0.85, 0.75, 1, 1)
+dialogo_ancho = 0.62
+dialogo_margen_abajo = 0.05
+dialogo_margen_abajo_carro = 0.28
+tamano_letra = 0.03
+tamano_dialogo = 0.032
+tamano_titulo = 0.06
+tamano_resultado = 0.085
+segundos_titulo = 3.0
+segundos_resultado = 5.0
+segundos_aviso = 2.5
+color_texto = Color(0.95, 0.95, 0.9, 1)
+color_titulo_panel = Color(1, 0.85, 0.2, 1)
+color_cumplida = Color(1, 0.78, 0.15, 1)
+color_fallida = Color(0.95, 0.25, 0.2, 1)
+margen = 0.02

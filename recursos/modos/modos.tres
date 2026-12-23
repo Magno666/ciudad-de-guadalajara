@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ListaModos" format=3]
+
+[ext_resource type="Script" path="res://scripts/modo/lista_modos.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/modo/config_modo.gd" id="2"]
+[ext_resource type="Resource" path="res://recursos/modos/historias_tapatias.tres" id="6"]
+[ext_resource type="Resource" path="res://recursos/modos/guerra_pandillas.tres" id="4"]
+[ext_resource type="Resource" path="res://recursos/modos/zombies.tres" id="5"]
+
+[resource]
+script = ExtResource("1")
+modos = Array[ExtResource("2")]([ExtResource("6"), ExtResource("4"), ExtResource("5")])
+por_defecto = "historias_tapatias"
+archivo = "user://modo.cfg"
+feature_publico = "publico"
+por_defecto_publico = "historias_tapatias"
+leyenda_privado = "Capítulo privado"
+parametro_url = "dlc"

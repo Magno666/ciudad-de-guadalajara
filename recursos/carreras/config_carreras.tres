@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ConfigCarreras" format=3]
+
+[ext_resource type="Script" path="res://scripts/carreras/config_carreras.gd" id="1"]
+[ext_resource type="Resource" path="res://recursos/carreras/ruta_arrancon.tres" id="2"]
+[ext_resource type="Resource" path="res://recursos/carreras/ruta_circuito.tres" id="3"]
+[ext_resource type="Resource" path="res://recursos/carreras/ruta_oriente.tres" id="4"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/compacto.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/sedan.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/pickup.tscn" id="7"]
+[ext_resource type="Script" path="res://scripts/carreras/ruta_carrera.gd" id="8"]
+
+[resource]
+script = ExtResource("1")
+rutas = Array[ExtResource("8")]([ExtResource("2"), ExtResource("3"), ExtResource("4")])
+modelos_rivales = Array[PackedScene]([ExtResource("5"), ExtResource("6"), ExtResource("7")])
+colores_rivales = Array[Color]([Color(0.1, 0.75, 0.2, 1), Color(0.6, 0.15, 0.75, 1), Color(0.95, 0.55, 0.05, 1)])

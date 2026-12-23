@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ConfigModo" format=3]
+
+[ext_resource type="Script" path="res://scripts/modo/config_modo.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "historias_tapatias"
+nombre = "Historias Tapatías"
+disponible = true
+leyenda = ""
+descripcion = "La Perla a escala 1:1 con un tapatío cualquiera: maneja, súbete al Tren Ligero, gana retas y gasta el varo."
+modulos = PackedStringArray("economia", "busqueda", "carreras", "misiones", "transito", "peatones", "caos", "tren")
+en_menu = true
+etiqueta_menu = "DLC"
+color_menu = Color(0.55, 0.85, 1, 1)
+alias = "historias"
+privado = false
+contenido = "res://recursos/modos/contenido_historias.tres"

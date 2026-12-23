@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ConfigArbolesOsm" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/props/config_arboles_osm.gd" id="1"]
+[ext_resource type="ArrayMesh" path="res://recursos/props/reales/arbol.res" id="2"]
+
+[resource]
+script = ExtResource("1")
+malla = ExtResource("2")
+alto_malla = 6.0
+escala_alto = 1.0
+escala_ancho = 0.65
+variacion_tamano = 0.15
+variacion_ancho = 0.12
+tinte_a = Color(0.92, 1, 0.9, 1)
+tinte_b = Color(1.08, 1.04, 0.95, 1)
+distancia_visible = 350.0
+con_sombra = true

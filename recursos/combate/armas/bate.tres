@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="ConfigArma" format=3]
+
+[ext_resource type="Script" path="res://scripts/combate/config_arma.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "bate"
+nombre = "Bate"
+tipo = 1
+ranura = 2
+danos = PackedFloat32Array(24)
+tumba = Array[bool]([true])
+alcance = 1.8
+busqueda = 3.2
+cono = 70.0
+duracion = 0.62
+momento_impacto = 0.42
+ventana_combo = 0.3
+empuje = 0.5
+empuje_tumbar = 5.5
+embestida = 2.0
+calor_por_golpe = 0.6
+calor_por_noqueo = 1.4

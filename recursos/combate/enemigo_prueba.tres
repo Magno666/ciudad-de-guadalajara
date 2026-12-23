@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ConfigEnemigo" format=3]
+
+[ext_resource type="Script" path="res://scripts/combate/config_enemigo.gd" id="1"]
+[ext_resource type="Resource" path="res://recursos/personajes/ropa_pandilla_morada.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Malandrín de prueba"
+ropa = ExtResource("2")

@@ -1,0 +1,14 @@
+{
+ "_nota": "Correcciones a mano de templos.json (las respeta mapa/monumentos/templos_osm.py). Clave: id de OSM de la huella. Campos: torres (0 espadaña, 1, 2), cupula, color (cantera, cantera_rosa, cantera_amarilla, cantera_gris, aplanado_blanco, aplanado_ocre, aplanado_rosa, ladrillo), casilla_cupula (azulejo_amarillo, azulejo_azul, liso), torre_lado (1 / -1: a qué lado de la fachada), torre_remate (0 cupulín, 1 pirámide), salomonicas, alto, invertir_fachada, nombre. Valores del Centro: aproximados con fotos públicas; corregir si se ve distinto.",
+ "way/680240514": {"_lugar": "Santa Teresa de Jesús", "torres": 1, "cupula": true, "color": "cantera", "casilla_cupula": "azulejo_amarillo"},
+ "way/220547356": {"_lugar": "La Merced", "torres": 1, "cupula": true, "color": "cantera", "casilla_cupula": "liso", "salomonicas": true},
+ "way/388586512": {"_lugar": "San Agustín", "torres": 1, "cupula": false, "color": "cantera", "nombre": "Templo de San Agustín"},
+ "way/680243082": {"_lugar": "Jesús María", "torres": 1, "cupula": true, "color": "cantera", "casilla_cupula": "azulejo_amarillo"},
+ "way/106463605": {"_lugar": "El Carmen", "torres": 1, "cupula": true, "color": "cantera", "casilla_cupula": "liso"},
+ "way/1263252030": {"_lugar": "San Juan de Dios", "torres": 1, "cupula": true, "color": "cantera", "casilla_cupula": "azulejo_amarillo"},
+ "way/125569608": {"_lugar": "Mexicaltzingo", "torres": 1, "cupula": true, "color": "cantera"},
+ "way/635436552": {"_lugar": "El Pilar", "torres": 1, "cupula": true, "color": "cantera", "salomonicas": true},
+ "mapa/1342542848": {"_lugar": "San Felipe Neri", "torres": 1, "cupula": true, "color": "cantera", "salomonicas": true, "casilla_cupula": "azulejo_amarillo"},
+ "way/1271841587": {"_lugar": "San Sebastián de Analco", "torres": 1, "cupula": false, "color": "cantera"},
+ "way/1272083940": {"_lugar": "San José de Analco", "torres": 2, "cupula": true, "color": "cantera", "nombre": "Templo de San José de Analco"}
+}

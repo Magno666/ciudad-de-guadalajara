@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ConfigEnemigo" format=3]
+
+[ext_resource type="Script" path="res://scripts/combate/config_enemigo.gd" id="1"]
+[ext_resource type="Resource" path="res://recursos/personajes/ropa_pandilla_roja.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Tirador de prueba"
+vida = 45.0
+dispara = true
+camiseta = Color(0.62, 0.17, 0.13, 1)
+detalle = Color(0.95, 0.95, 0.95, 1)
+ropa = ExtResource("2")

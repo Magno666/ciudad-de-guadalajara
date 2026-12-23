@@ -1,0 +1,61 @@
+[gd_resource type="Resource" script_class="Mision" format=3]
+
+[ext_resource type="Script" path="res://scripts/misiones/mision.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/misiones/paso_mision.gd" id="2"]
+
+[sub_resource type="Resource" id="p1"]
+script = ExtResource("2")
+tipo = "hablar"
+dialogo = PackedStringArray("Doña Lupe: ¿Tú eres el nuevo de la cuadra? Bienvenido a Guadalajara, mijo.", "Doña Lupe: Pa' llegar al Centro, lo más rápido es el Tren Ligero. La estación Santuario está aquí mismo, junto al jardín.", "Tú: ¿Y cómo se paga?", "Doña Lupe: Ten, pa'l pasaje. Párate en la entrada, aprieta E, escoge la Línea 3 y bájate en Plaza Universidad.")
+
+[sub_resource type="Resource" id="p2"]
+script = ExtResource("2")
+tipo = "ir_a"
+objetivo = "Camina a la entrada de la estación Santuario del Tren Ligero."
+nombre_lugar = "Estación Santuario"
+lugar = Vector3(-115.3, 0, -767.2)
+radio = 7.0
+dinero_al_entrar = 30
+radio_alejarse = 1500.0
+motivo_alejarse = "Te perdiste en el barrio"
+
+[sub_resource type="Resource" id="p3"]
+script = ExtResource("2")
+tipo = "ir_a"
+objetivo = "Súbete al Tren Ligero: E en la entrada, Línea 3 y bájate en Plaza Universidad."
+nombre_lugar = "Estación Plaza Universidad"
+lugar = Vector3(-92.8, 0, 110.4)
+radio = 45.0
+
+[sub_resource type="Resource" id="p4"]
+script = ExtResource("2")
+tipo = "hablar"
+dialogo = PackedStringArray("Tú: Ándale, ni diez minutos. Ahora sí, a conocer la Catedral.")
+
+[sub_resource type="Resource" id="p5"]
+script = ExtResource("2")
+tipo = "ir_a"
+objetivo = "Camina a la Catedral, por la Plaza Guadalajara."
+nombre_lugar = "Catedral"
+lugar = Vector3(-70, 0, -25)
+radio = 10.0
+radio_alejarse = 1200.0
+motivo_alejarse = "Te fuiste lejos del Centro"
+
+[sub_resource type="Resource" id="p6"]
+script = ExtResource("2")
+tipo = "hablar"
+dialogo = PackedStringArray("Tú: Las torres de la Catedral. Ahora sí ya llegué a Guadalajara.", "Tú: Mañana a conocer el barrio. Dicen que en el parque rojo hay retas.")
+
+[resource]
+script = ExtResource("1")
+id = "historias_primer_dia"
+titulo = "Primer día en la ciudad"
+quien_la_da = "Doña Lupe"
+inicio = Vector3(-130, 0, -790)
+fama_minima = 0
+pasos = Array[ExtResource("2")]([SubResource("p1"), SubResource("p2"), SubResource("p3"), SubResource("p4"), SubResource("p5"), SubResource("p6")])
+premio_fama = 0
+premio_seguidores = 15
+premio_dinero = 100
+frase_cumplida = "Bienvenido a Guadalajara."

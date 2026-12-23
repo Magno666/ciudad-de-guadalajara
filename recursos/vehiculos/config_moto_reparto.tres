@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ConfigCarro" format=3]
+
+[ext_resource type="Script" path="res://scripts/vehiculos/config_carro.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+masa_kg = 130.0
+aceleracion = 8.0
+velocidad_max_kmh = 100.0
+velocidad_reversa_kmh = 8.0
+traccion_delantera = false
+giro_max_bajo = 30.0
+aceleracion_lateral_max = 10.0
+agarre = 2.2
+centro_masa_y = 0.05
+altura_libre = 0.3
+ancho_dos_ruedas = 0.5
+camara_distancia = 4.0
+camara_altura = 1.9
+camara_mira_altura = 1.0
+distancia_subir = 2.2
+colores = PackedColorArray(0.92, 0.93, 0.9, 1, 0.75, 0.1, 0.1, 1, 0.12, 0.12, 0.13, 1, 0.1, 0.25, 0.6, 1)

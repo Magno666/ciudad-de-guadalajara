@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="ConfigPropsReales" format=3]
+
+[ext_resource type="Script" path="res://scripts/herramientas/config_props_reales.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/herramientas/config_prop_real.gd" id="2"]
+[ext_resource type="Shader" path="res://recursos/props/reales/props_real.gdshader" id="3"]
+[ext_resource type="Shader" path="res://recursos/props/reales/props_arbol.gdshader" id="4"]
+
+[sub_resource type="Resource" id="poste"]
+script = ExtResource("2")
+tipo = "poste"
+archivo = "street_lamp_01/street_lamp_01_1k.gltf"
+nombre_original = "Street Lamp 01"
+autor = "Josh Dean"
+url = "https://polyhaven.com/a/street_lamp_01"
+licencia = "CC0-1.0"
+materiales = {
+"street_lamp_01": "textura",
+"street_lamp_01_glass": "vidrio",
+"street_lamp_01_bulb": "color"
+}
+omitir = PackedStringArray()
+alto_m = 4.6
+tris_max = 1500
+tris_lejos = 400
+
+[sub_resource type="Resource" id="semaforo"]
+script = ExtResource("2")
+tipo = "semaforo"
+nombre_original = "(armado en hornear_props_reales.gd)"
+autor = "Karavun"
+url = ""
+licencia = "propio"
+procedural = "semaforo"
+
+[sub_resource type="Resource" id="banca"]
+script = ExtResource("2")
+tipo = "banca"
+archivo = "modular_street_seating/modular_street_seating_1k.gltf"
+nombre_original = "Modular Street Seating"
+autor = "Stuart Attenborrow"
+url = "https://polyhaven.com/a/modular_street_seating"
+licencia = "CC0-1.0"
+omitir = PackedStringArray("suspended", "connector", "seat_bench")
+alto_m = 0.95
+tris_max = 1500
+tris_lejos = 400
+
+[sub_resource type="Resource" id="tinaco"]
+script = ExtResource("2")
+tipo = "tinaco"
+nombre_original = "(armado en hornear_props_reales.gd)"
+autor = "Karavun"
+url = ""
+licencia = "propio"
+procedural = "tinaco"
+
+[sub_resource type="Resource" id="puesto"]
+script = ExtResource("2")
+tipo = "puesto"
+archivo = "CoffeeCart_01/CoffeeCart_01_1k.gltf"
+nombre_original = "Coffee Cart 01 (solo el carrito) + toldo propio"
+autor = "Joe Seabuhr"
+url = "https://polyhaven.com/a/CoffeeCart_01"
+licencia = "CC0-1.0"
+omitir = PackedStringArray("props", "mugs")
+cajas = Array[Dictionary]([{
+"centro": Vector3(0, 2.25, 0),
+"color": Color(0.78, 0.28, 0.2, 1),
+"tam": Vector3(2.3, 0.06, 1.4)
+}, {
+"centro": Vector3(0, 2.13, -0.69),
+"color": Color(0.92, 0.86, 0.7, 1),
+"tam": Vector3(2.3, 0.2, 0.03)
+}, {
+"centro": Vector3(-1.05, 1.62, 0.5),
+"color": Color(0.6, 0.6, 0.6, 1),
+"tam": Vector3(0.04, 1.2, 0.04)
+}, {
+"centro": Vector3(1.05, 1.62, 0.5),
+"color": Color(0.6, 0.6, 0.6, 1),
+"tam": Vector3(0.04, 1.2, 0.04)
+}])
+alto_m = 1.05
+tris_max = 2000
+
+[sub_resource type="Resource" id="bote"]
+script = ExtResource("2")
+tipo = "bote"
+archivo = "metal_trash_can/metal_trash_can_1k.gltf"
+nombre_original = "Metal Trash Can (la limpia)"
+autor = "GurJas Studios"
+url = "https://polyhaven.com/a/metal_trash_can"
+licencia = "CC0-1.0"
+omitir = PackedStringArray("rust")
+alto_m = 0.92
+tris_max = 900
+
+[sub_resource type="Resource" id="arbol"]
+script = ExtResource("2")
+tipo = "arbol"
+archivo = "jacaranda_tree/jacaranda_tree_1k.gltf"
+nombre_original = "Jacaranda Tree (impostor de 4 fotos)"
+autor = "Rob Tuytel, Rico Cilliers"
+url = "https://polyhaven.com/a/jacaranda_tree"
+licencia = "CC0-1.0"
+alto_m = 6.0
+procedural = "arbol"
+
+[resource]
+script = ExtResource("1")
+props = Array[ExtResource("2")]([SubResource("poste"), SubResource("semaforo"), SubResource("banca"), SubResource("tinaco"), SubResource("puesto"), SubResource("bote"), SubResource("arbol")])
+shader = ExtResource("3")
+shader_arbol = ExtResource("4")

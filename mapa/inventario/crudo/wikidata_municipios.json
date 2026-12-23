@@ -1,0 +1,3756 @@
+{
+"_nota": "Wikidata (CC0): elementos con P131 = Guadalajara/Zapopan/Tlaquepaque/Tonalá (municipio o cabecera) y artículo en es/en.",
+"items": [
+{
+"q": "Q147402",
+"lat": 20.720833333,
+"lon": -103.391111111,
+"es": "Zapopan",
+"en": "Zapopan",
+"nombre": "Zapopan",
+"tipos": [
+"ciudad",
+"gran ciudad",
+"localidad de México",
+"metrópoli"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q155277",
+"lat": 20.6369,
+"lon": -103.3096,
+"es": "Tlaquepaque",
+"en": "Tlaquepaque",
+"nombre": "Tlaquepaque",
+"tipos": [
+"ciudad",
+"gran ciudad",
+"localidad de México",
+"metrópoli"
+],
+"mun_wd": "Municipio de San Pedro Tlaquepaque"
+},
+{
+"q": "Q164028",
+"lat": 20.675,
+"lon": -103.359,
+"es": "Universidad de Guadalajara",
+"en": "University of Guadalajara",
+"nombre": "Universidad de Guadalajara",
+"tipos": [
+"editor de acceso abierto",
+"universidad pública"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q20247422",
+"lat": 20.81583,
+"lon": -103.46139,
+"es": "Palermo (Jalisco)",
+"en": null,
+"nombre": "Palermo",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q20294418",
+"lat": 20.726944444,
+"lon": -103.546666666,
+"es": "La Venta del Astillero",
+"en": null,
+"nombre": "La Venta del Astillero",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q20295249",
+"lat": 20.722812222,
+"lon": -103.528394722,
+"es": "Pinar de la Venta",
+"en": null,
+"nombre": "Pinar de la Venta",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q28175695",
+"lat": 20.623147,
+"lon": -103.285058,
+"es": "Estación Central de Autobuses",
+"en": "Central de Autobuses metro station",
+"nombre": "Estación Central de Autobuses",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q28175300",
+"lat": 20.632144,
+"lon": -103.296231,
+"es": "Estación Lázaro Cárdenas",
+"en": "Lázaro Cárdenas metro station (Tlaquepaque)",
+"nombre": "Estación Lázaro Cárdenas",
+"tipos": [
+"estación de ferrocarril"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q30900556",
+"lat": null,
+"lon": null,
+"es": "Servicios y Transportes OPD",
+"en": null,
+"nombre": "Servicios y Transportes OPD",
+"tipos": [
+"Q30014735"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q19950774",
+"lat": null,
+"lon": null,
+"es": "Verde Valle",
+"en": null,
+"nombre": "Verde Valle",
+"tipos": [],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q19950822",
+"lat": null,
+"lon": null,
+"es": "XEAD-AM",
+"en": "XEAD-AM",
+"nombre": "XEAD-AM",
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Tonalá"
+},
+{
+"q": "Q18709851",
+"lat": null,
+"lon": null,
+"es": "Central Camionera de Tlaquepaque",
+"en": null,
+"nombre": "Central Camionera de Tlaquepaque",
+"tipos": [],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q18596023",
+"lat": 20.62204,
+"lon": -103.28754,
+"es": "Central Camionera de Guadalajara",
+"en": null,
+"nombre": "Nueva Central Camionera",
+"tipos": [
+"estación de autobús"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q20129282",
+"lat": 20.56667,
+"lon": -103.21889,
+"es": "Colonia Guadalupana",
+"en": null,
+"nombre": "Colonia Guadalupana",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Tonalá"
+},
+{
+"q": "Q37066612",
+"lat": 20.738058,
+"lon": -103.349569,
+"es": "Estación Auditorio (Guadalajara)",
+"en": "Auditorio light rail station",
+"nombre": "Auditorio",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q42908056",
+"lat": 20.67655,
+"lon": -103.3376,
+"es": "Instituto Cultural Cabañas",
+"en": null,
+"nombre": "Museo Cabañas",
+"tipos": [
+"museo",
+"museo de arte"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q61062132",
+"lat": 20.66478,
+"lon": -103.44542,
+"es": "Torneo de Guadalajara",
+"en": "Guadalajara 125 Open",
+"nombre": "Torneo de Guadalajara",
+"tipos": [
+"torneo de tenis con múltiples ediciones"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q60966987",
+"lat": null,
+"lon": null,
+"es": "MiBici",
+"en": null,
+"nombre": "MiBici",
+"tipos": [
+"Q1358919"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q60825592",
+"lat": 20.67557,
+"lon": -103.34625,
+"es": "Palacio de Velasco (Guadalajara)",
+"en": null,
+"nombre": "Palacio de Velasco",
+"tipos": [
+"palacio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q1464480",
+"lat": 20.6936,
+"lon": -103.4163,
+"es": "Universidad Autónoma de Guadalajara",
+"en": "Universidad Autónoma de Guadalajara",
+"nombre": "Universidad Autónoma de Guadalajara",
+"tipos": [
+"universidad"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q1575189",
+"lat": null,
+"lon": null,
+"es": "Cártel de Juárez",
+"en": "Juárez Cartel",
+"nombre": "El cartel de Juárez",
+"tipos": [
+"Q21234891"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q1346716",
+"lat": 20.705,
+"lon": -103.328139,
+"es": "Estadio Jalisco",
+"en": "Estadio Jalisco",
+"nombre": "Estadio Jalisco",
+"tipos": [
+"estadio de fútbol"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q1163984",
+"lat": 20.66834,
+"lon": -103.327832,
+"es": "Estadio Felipe Martínez Sandoval",
+"en": "Estadio Felipe Martínez Sandoval",
+"nombre": "Estadio Felipe Martínez Sandoval",
+"tipos": [
+"estadio de fútbol"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q1665244",
+"lat": 20.6084,
+"lon": -103.417,
+"es": "Instituto Tecnológico y de Estudios Superiores de Occidente",
+"en": "ITESO, Universidad Jesuita de Guadalajara",
+"nombre": "Instituto Tecnológico y de Estudios Superiores de Occidente",
+"tipos": [
+"organización sin fines de lucro",
+"universidad católica",
+"universidad jesuita"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q1577816",
+"lat": 20.674447,
+"lon": -103.384798,
+"es": "Arcos de Guadalajara",
+"en": "Arcos de Guadalajara",
+"nombre": "Arcos de Guadalajara",
+"tipos": [
+"monumento"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q666183",
+"lat": 20.681667,
+"lon": -103.462778,
+"es": "Estadio Akron",
+"en": "Estadio Akron",
+"nombre": "Estadio Akron",
+"tipos": [
+"estadio de fútbol"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q579997",
+"lat": 20.693888888,
+"lon": -103.416111111,
+"es": "Estadio Tres de Marzo",
+"en": "Coliseo GNP Seguros",
+"nombre": "Estadio Tres de Marzo",
+"tipos": [
+"estadio de fútbol"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q377665",
+"lat": 20.671388888,
+"lon": -103.356666666,
+"es": "Explosiones de Guadalajara de 1992",
+"en": "1992 Guadalajara explosions",
+"nombre": "Explosiones de Guadalajara de 1992",
+"tipos": [
+"desastre",
+"explosión de gas"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q583726",
+"lat": 20.666666666,
+"lon": -103.35,
+"es": "Museo Guggenheim Guadalajara",
+"en": "Guggenheim Guadalajara",
+"nombre": "Museo Guggenheim de Guadalajara",
+"tipos": [
+"edificio",
+"museo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q13404246",
+"lat": 20.6770615,
+"lon": -103.3444605,
+"es": "Orquesta Filarmónica de Jalisco",
+"en": "Orquesta Filarmónica de Jalisco",
+"nombre": "Orquesta Filarmónica de Jalisco",
+"tipos": [
+"orquesta"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q9032125",
+"lat": 20.6668,
+"lon": -103.355,
+"es": "Estación Mexicaltzingo (Guadalajara)",
+"en": "Mexicaltzingo light rail station",
+"nombre": "Mexicaltzingo (estación del Tren Ligero de Guadalajara)",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6174151",
+"lat": 20.6987,
+"lon": -103.355,
+"es": "Estación Ávila Camacho",
+"en": "Ávila Camacho metro station",
+"nombre": "Estación Ávila Camacho",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q9073986",
+"lat": 20.549444444,
+"lon": -103.441666666,
+"es": "Santa Anita (Tlaquepaque)",
+"en": null,
+"nombre": "Santa Anita",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de San Pedro Tlaquepaque"
+},
+{
+"q": "Q7258534",
+"lat": 20.715171,
+"lon": -103.41928,
+"es": "Puerta de Hierro (Zapopan)",
+"en": "Puerta de Hierro, Zapopan",
+"nombre": "Puerta de Hierro (Guadalajara)",
+"tipos": [
+"colonia"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q7698848",
+"lat": 20.67344,
+"lon": -103.35906,
+"es": "Templo Expiatorio del Santísimo Sacramento",
+"en": "Templo Expiatorio del Santísimo Sacramento",
+"nombre": "Templo Expiatorio del Santísimo Sacramento",
+"tipos": [
+"templo",
+"templo expiatorio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6395329",
+"lat": 20.6727,
+"lon": -103.332,
+"es": "Estación Belisario Domínguez",
+"en": null,
+"nombre": "Estación Belisario Domínguez",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q7203715",
+"lat": 20.65162222,
+"lon": -103.40024722,
+"es": "Plaza del Sol (Zapopan, México)",
+"en": "Plaza del Sol (Mexico)",
+"nombre": "Plaza del Sol",
+"tipos": [
+"centro comercial"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q7919450",
+"lat": 20.64822778,
+"lon": -103.32427778,
+"es": "Velódromo Panamericano",
+"en": "Velódromo Panamericano",
+"nombre": "Velódromo Panamericano",
+"tipos": [
+"velódromo"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q16615133",
+"lat": 20.67763,
+"lon": -103.34791,
+"es": "Palacio Municipal de Guadalajara",
+"en": null,
+"nombre": "Palacio Municipal de Guadalajara",
+"tipos": [
+"casa consistorial",
+"edificio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q7240625",
+"lat": 20.679833333,
+"lon": -103.350527777,
+"es": "Preparatoria de Jalisco",
+"en": "Preparatoria Jalisco",
+"nombre": "Escuela Preparatoria de Jalisco",
+"tipos": [
+"edificio escolar",
+"escuela preparatoria"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6427175",
+"lat": 20.631944444,
+"lon": -103.440555555,
+"es": "El Ixtépete",
+"en": null,
+"nombre": "El Ixtépete",
+"tipos": [
+"yacimiento arqueológico"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q16628333",
+"lat": 20.798611111,
+"lon": -103.477222222,
+"es": "San Francisco Tesistán",
+"en": null,
+"nombre": "San Francisco Tesistán",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q7894351",
+"lat": 20.6572,
+"lon": -103.42,
+"es": "Universidad del Valle de Atemajac",
+"en": "Universidad del Valle de Atemajac",
+"nombre": "Universidad del Valle de Atemajac",
+"tipos": [
+"universidad"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q7414633",
+"lat": 20.675555555,
+"lon": -103.34,
+"es": "Mercado San Juan de Dios",
+"en": "San Juan de Dios Market",
+"nombre": "Mercado San Juan de Dios",
+"tipos": [
+"construcción",
+"mercado"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q7203633",
+"lat": 20.702061111,
+"lon": -103.325308333,
+"es": "Plaza de Toros Nuevo Progreso",
+"en": "Plaza Nuevo Progreso",
+"nombre": "Plaza de toros Nuevo Progreso",
+"tipos": [
+"plaza de toros",
+"plaza de toros de primera categoría"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q7826975",
+"lat": 20.7091,
+"lon": -103.415,
+"es": "Torre Titanium",
+"en": null,
+"nombre": "Torre Titanium",
+"tipos": [
+"rascacielos"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q7370578",
+"lat": 20.677777777,
+"lon": -103.346944444,
+"es": "Rotonda de los Jaliscienses Ilustres",
+"en": "Rotonda de los Jaliscienses Ilustres",
+"nombre": "Rotonda de los Jaliscienses Ilustres",
+"tipos": [
+"monumento"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q7845225",
+"lat": null,
+"lon": null,
+"es": "Trolebús de Guadalajara",
+"en": "Trolleybuses in Guadalajara",
+"nombre": "Trolebús de Guadalajara",
+"tipos": [
+"Q18199879"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q7698850",
+"lat": 20.67221,
+"lon": -103.34682,
+"es": "Templo de San Francisco de Asís (Guadalajara, Jalisco)",
+"en": "Templo de San Francisco de Asís",
+"nombre": "Templo de San Francisco de Asís",
+"tipos": [
+"iglesia"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q61242327",
+"lat": 20.767222222,
+"lon": -103.525833333,
+"es": "Nextipac",
+"en": null,
+"nombre": "Nextipac",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q20247524",
+"lat": 20.56917,
+"lon": -103.19056,
+"es": "Paseo Puente Viejo",
+"en": null,
+"nombre": "Paseo Puente Viejo",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Tonalá"
+},
+{
+"q": "Q20247877",
+"lat": 20.785537777,
+"lon": -103.4583375,
+"es": "Puerta del Llano",
+"en": null,
+"nombre": "Puerta del Llano",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q20248456",
+"lat": 20.79889,
+"lon": -103.37444,
+"es": "San Esteban (Jalisco)",
+"en": null,
+"nombre": "San Esteban",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q20247523",
+"lat": 20.564444444,
+"lon": -103.389166666,
+"es": "Paseo del Prado (Jalisco)",
+"en": null,
+"nombre": "Paseo del Prado",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de San Pedro Tlaquepaque"
+},
+{
+"q": "Q61243504",
+"lat": 20.569166666,
+"lon": -103.209444444,
+"es": "La Punta (Jalisco)",
+"en": null,
+"nombre": "La Punta",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Tonalá"
+},
+{
+"q": "Q61243540",
+"lat": 20.625374166,
+"lon": -103.214861666,
+"es": "El Moral (Jalisco)",
+"en": null,
+"nombre": "El Moral",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Tonalá"
+},
+{
+"q": "Q61243537",
+"lat": 20.60895,
+"lon": -103.157547222,
+"es": "El Vado (Jalisco)",
+"en": null,
+"nombre": "El Vado",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Tonalá"
+},
+{
+"q": "Q5401636",
+"lat": 20.665502,
+"lon": -103.349358,
+"es": "Teatro Diana",
+"en": "Diana Theatre",
+"nombre": "Teatro Diana",
+"tipos": [
+"recinto",
+"teatro"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5400512",
+"lat": 20.634481,
+"lon": -103.299937,
+"es": "Estadio Tlaquepaque",
+"en": "Estadio Tlaquepaque",
+"nombre": "Estadio Tlaquepaque",
+"tipos": [
+"instalación deportiva"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q2917489",
+"lat": 20.67772,
+"lon": -103.34632,
+"es": "Museo Regional de Guadalajara",
+"en": null,
+"nombre": "Museo Regional de Guadalajara",
+"tipos": [
+"museo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q4788916",
+"lat": 20.467222,
+"lon": -103.263333,
+"es": "Arena VFG",
+"en": "Arena VFG",
+"nombre": "Arena VFG",
+"tipos": [
+"estadio cubierto"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q2398791",
+"lat": 20.67702778,
+"lon": -103.34444444,
+"es": "Teatro Degollado",
+"en": "Teatro Degollado",
+"nombre": "Teatro Degollado",
+"tipos": [
+"teatro",
+"teatro de ópera"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q3936203",
+"lat": 20.6878,
+"lon": -103.34535,
+"es": "Panteón de Belén",
+"en": "Panteón de Belén",
+"nombre": "Panteón de Belén",
+"tipos": [
+"cementerio",
+"museo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5411610",
+"lat": 20.7208,
+"lon": -103.353,
+"es": "Estación Dermatológico",
+"en": null,
+"nombre": "Dermatológico",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q3772585",
+"lat": null,
+"lon": null,
+"es": "Anexo:Baloncesto en los Juegos Panamericanos de 2011",
+"en": "Basketball at the 2011 Pan American Games",
+"nombre": "Anexo:Baloncesto en los Juegos Panamericanos de 2011",
+"tipos": [
+"Q51031626"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5400500",
+"lat": 20.7277,
+"lon": -103.381,
+"es": "Estadio Charros",
+"en": "Estadio Panamericano de Béisbol",
+"nombre": "Estadio Telmex de Atletismo",
+"tipos": [
+"estadio"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q2357258",
+"lat": 20.666111111,
+"lon": -103.351944444,
+"es": "Zona metropolitana de Guadalajara",
+"en": "Guadalajara metropolitan area",
+"nombre": "Zona Metropolitana de Guadalajara",
+"tipos": [
+"Áreas metropolitanas de México"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q3576044",
+"lat": 20.7283813,
+"lon": -103.3083326,
+"es": "Zoológico Guadalajara",
+"en": "Guadalajara Zoo",
+"nombre": "Zoológico Guadalajara",
+"tipos": [
+"zoológico"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5014672",
+"lat": 20.74011111,
+"lon": -103.31230556,
+"es": "Centro Universitario de Arte Arquitectura y Diseño",
+"en": "CUAAD",
+"nombre": "Centro Universitario de Arte Arquitectura y Diseño",
+"tipos": [
+"departamento universitario"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5014677",
+"lat": 20.656944444,
+"lon": -103.325333333,
+"es": "Centro Universitario de Ciencias Exactas e Ingenierías",
+"en": "CUCEI",
+"nombre": "Centro Universitario de Ciencias Exactas e Ingenierías",
+"tipos": [
+"institución académica"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q3302696",
+"lat": 20.7331,
+"lon": -103.381,
+"es": "Auditorio Telmex",
+"en": "Telmex Auditorium",
+"nombre": "Auditorio Telmex",
+"tipos": [
+"teatro"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q4867367",
+"lat": 20.72127778,
+"lon": -103.39230556,
+"es": "Basílica de Zapopan",
+"en": "Basilica of Our Lady of Zapopan",
+"nombre": "basílica de Zapopan",
+"tipos": [
+"iglesia"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q5156398",
+"lat": 20.664777777,
+"lon": -103.445416666,
+"es": null,
+"en": "Panamerican Tennis Center",
+"nombre": "Centro Panamericano de Tenis",
+"tipos": [
+"instalación deportiva"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q2887037",
+"lat": null,
+"lon": null,
+"es": "Zoológico Villa Fantasía",
+"en": null,
+"nombre": "Zoológico Villa Fantasía",
+"tipos": [
+"zoológico"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q5964364",
+"lat": 20.674388888,
+"lon": -103.387388888,
+"es": "Glorieta La Minerva",
+"en": "Statue of Minerva, Guadalajara",
+"nombre": "La Minerva",
+"tipos": [
+"estatua"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6079833",
+"lat": 20.6753,
+"lon": -103.348,
+"es": "Estación Plaza Universidad",
+"en": "Plaza Universidad light rail station",
+"nombre": "Plaza Universidad (estación del Tren Ligero de Guadalajara)",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6072486",
+"lat": 20.7308,
+"lon": -103.352,
+"es": "Estación Periférico Norte",
+"en": "Periférico Norte light rail station",
+"nombre": "Periférico Norte",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q6066397",
+"lat": 20.6268,
+"lon": -103.385,
+"es": "Estación Patria",
+"en": null,
+"nombre": "Estación Patria",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6103592",
+"lat": 20.682,
+"lon": -103.354,
+"es": "Estación Refugio (Guadalajara)",
+"en": "Refugio light rail station",
+"nombre": "Refugio",
+"tipos": [
+"estación de ferrocarril",
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6048020",
+"lat": 20.6704,
+"lon": -103.323,
+"es": "Estación Oblatos",
+"en": null,
+"nombre": "Oblatos (estación del Tren Ligero de Guadalajara)",
+"tipos": [
+"estación de ferrocarril",
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5985915",
+"lat": null,
+"lon": null,
+"es": "Mi Macro Calzada",
+"en": "Mi Macro Calzada",
+"nombre": "Mi Macro Calzada",
+"tipos": [
+"Q69502391"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5921876",
+"lat": 20.6327,
+"lon": -103.381,
+"es": "Estación Isla Raza",
+"en": null,
+"nombre": "Isla Raza (estación del Tren Ligero de Guadalajara)",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6062388",
+"lat": 20.741538888,
+"lon": -103.310797222,
+"es": "Parque Mirador Independencia",
+"en": null,
+"nombre": "Parque Mirador Independencia",
+"tipos": [
+"mirador"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6046357",
+"lat": 20.72101,
+"lon": -103.39305,
+"es": "Nuestra Señora de Zapopan",
+"en": null,
+"nombre": "Nuestra Señora de Zapopan",
+"tipos": [
+"advocación mariana"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q5985920",
+"lat": 20.73805833,
+"lon": -103.34956944,
+"es": "Línea 1 del Tren Eléctrico Urbano de Guadalajara",
+"en": "Line 1 (SITEUR)",
+"nombre": "Línea 1 del Tren Eléctrico Urbano de Guadalajara",
+"tipos": [
+"línea de metro ligero"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5986178",
+"lat": 20.67489444,
+"lon": -103.35514722,
+"es": "Línea 2 del Tren Eléctrico Urbano de Guadalajara",
+"en": "Line 2 (SITEUR)",
+"nombre": "Línea 2 del Tren Eléctrico Urbano de Guadalajara",
+"tipos": [
+"línea de metro ligero"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5979585",
+"lat": 20.707777777,
+"lon": -103.392888888,
+"es": "Los Colomos",
+"en": null,
+"nombre": "Los Colomos",
+"tipos": [
+"parque urbano"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5986357",
+"lat": null,
+"lon": null,
+"es": "Línea 3 del Tren Eléctrico Urbano de Guadalajara",
+"en": "Line 3 (SITEUR)",
+"nombre": "Línea 3 del Tren Eléctrico Urbano de Guadalajara",
+"tipos": [
+"línea de metro ligero"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6072491",
+"lat": 20.6066,
+"lon": -103.401,
+"es": "Estación Periférico Sur",
+"en": null,
+"nombre": "Periférico Sur (estación del Tren Ligero de Guadalajara)",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q5962074",
+"lat": 20.6625,
+"lon": -103.286,
+"es": "Estación La Aurora (Guadalajara)",
+"en": null,
+"nombre": "La Aurora (estación del Tren Ligero de Guadalajara) SITEUR",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6012282",
+"lat": 20.6914,
+"lon": -103.354,
+"es": "Estación Mezquitán",
+"en": null,
+"nombre": "Mezquitán (estación del Tren Ligero de Guadalajara)",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6062380",
+"lat": 20.67,
+"lon": -103.44,
+"es": "Parque metropolitano de Guadalajara",
+"en": "Parque Metropolitano de Guadalajara",
+"nombre": "Parque Metropolitano de Guadalajara",
+"tipos": [
+"parque"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q20149487",
+"lat": 20.788739444,
+"lon": -103.443271666,
+"es": "Campo Real (Jalisco)",
+"en": null,
+"nombre": "Campo Real",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q61243607",
+"lat": 20.682151944,
+"lon": -103.218411944,
+"es": "Residencias el Prado",
+"en": null,
+"nombre": "Residencias el Prado",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Tonalá"
+},
+{
+"q": "Q61243622",
+"lat": 20.567222222,
+"lon": -103.184166666,
+"es": "San Francisco de la Soledad",
+"en": null,
+"nombre": "San Francisco de la Soledad",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Tonalá"
+},
+{
+"q": "Q24532857",
+"lat": 20.63907,
+"lon": -103.3144,
+"es": "Museo Regional de la Cerámica",
+"en": null,
+"nombre": "Museo Regional de la Cerámica",
+"tipos": [
+"museo"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q25000494",
+"lat": null,
+"lon": null,
+"es": "Atlas Fútbol Club Premier",
+"en": "Atlas F.C. Premier",
+"nombre": "Atlas Fútbol Club Premier",
+"tipos": [
+"club de fútbol"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q24532749",
+"lat": 20.67428,
+"lon": -103.35893,
+"es": "Museo de las Artes Universidad de Guadalajara",
+"en": null,
+"nombre": "Museo de las Artes Universidad de Guadalajara",
+"tipos": [
+"museo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q24579036",
+"lat": 20.6591,
+"lon": -103.34628,
+"es": "Museo de Paleontología de Guadalajara",
+"en": null,
+"nombre": "Museo de Paleontología de Guadalajara",
+"tipos": [
+"museo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q21574087",
+"lat": 20.72267,
+"lon": -103.43149,
+"es": "Trompo Mágico",
+"en": null,
+"nombre": "Trompo Mágico",
+"tipos": [
+"museo"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q20297446",
+"lat": 20.569166666,
+"lon": -103.154166666,
+"es": "Puente Grande",
+"en": null,
+"nombre": "Puente Grande",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Tonalá"
+},
+{
+"q": "Q24511075",
+"lat": 20.67996,
+"lon": -103.3478,
+"es": "Museo del Periodismo y las Artes Gráficas",
+"en": null,
+"nombre": "Museo del Periodismo y las Artes Gráficas",
+"tipos": [
+"museo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q85879095",
+"lat": 20.651805555,
+"lon": -103.402805555,
+"es": "Universidad de Tecnologías Avanzadas",
+"en": null,
+"nombre": "Universidad de Tecnologías Avanzadas",
+"tipos": [
+"universidad"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q85865958",
+"lat": null,
+"lon": null,
+"es": "Campeonato Panamericano de Judo de 2020",
+"en": "2020 Pan American Judo Championships",
+"nombre": "Campeonato Panamericano de Yudo de 2020",
+"tipos": [
+"edición de evento deportivo recurrente"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q97932798",
+"lat": 20.67565,
+"lon": -103.348488888,
+"es": "Biblioteca Iberoamericana Octavio Paz",
+"en": null,
+"nombre": "Biblioteca Iberoamericana Octavio Paz",
+"tipos": [
+"biblioteca"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q109941534",
+"lat": 20.6721,
+"lon": -103.3476,
+"es": "Templo de Nuestra Señora de Aranzazú",
+"en": "Templo de Nuestra Señora de Aranzazú",
+"nombre": "Templo de Nuestra Señora de Aranzazú",
+"tipos": [
+"edificio religioso"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q110466119",
+"lat": 20.6775,
+"lon": -103.3442,
+"es": "Templo de Santa María de Gracia",
+"en": "Templo de Santa María de Gracia",
+"nombre": "Templo de Santa María de Gracia",
+"tipos": [
+"edificio religioso"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q109875355",
+"lat": 20.675,
+"lon": -103.355833333,
+"es": "Parque Revolución",
+"en": "Parque Revolución",
+"nombre": "Parque Revolución",
+"tipos": [
+"parque"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q111721632",
+"lat": 20.67928,
+"lon": -103.34677,
+"es": "Casa Museo López Portillo",
+"en": null,
+"nombre": "Casa Museo López Portillo",
+"tipos": [
+"museo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q110921945",
+"lat": null,
+"lon": null,
+"es": "Torneo de Guadalajara 2022",
+"en": "2022 Abierto Zapopan",
+"nombre": "Torneo de Guadalajara 2022",
+"tipos": [
+"Q47345468",
+"Q61062132"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q109941421",
+"lat": 20.690833333,
+"lon": -103.350555555,
+"es": "Parque Alcalde",
+"en": "Parque Alcalde",
+"nombre": "Parque Alcalde",
+"tipos": [
+"parque"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q110094684",
+"lat": 20.680277777,
+"lon": -103.340555555,
+"es": "Parque Morelos (Guadalajara)",
+"en": "Parque Morelos",
+"nombre": "Parque Morelos (Guadalajara)",
+"tipos": [
+"parque urbano"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q110307266",
+"lat": 20.6764,
+"lon": -103.3501,
+"es": "Templo de Santa Teresa de Jesús",
+"en": "Templo de Santa Teresa de Jesús",
+"nombre": "Templo de Santa Teresa de Jesús",
+"tipos": [
+"templo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q110373047",
+"lat": 20.6747,
+"lon": -103.3533,
+"es": "Templo de Nuestra Señora del Carmen (Guadalajara, Jalisco)",
+"en": "Templo de Nuestra Señora del Carmen",
+"nombre": "Templo de Nuestra Señora del Carmen (Guadalajara, Jalisco)",
+"tipos": [
+"iglesia"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q110010493",
+"lat": 20.677,
+"lon": -103.3438,
+"es": "Plaza Fundadores (Guadalajara)",
+"en": "Plaza Fundadores",
+"nombre": "Plaza Fundadores (Guadalajara)",
+"tipos": [
+"plaza"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q110123519",
+"lat": 20.6668293,
+"lon": -103.3685865,
+"es": "Glorieta de las y los desaparecidos",
+"en": "Monumento a los Niños Héroes (Guadalajara)",
+"nombre": "Glorieta de las y los desaparecidos",
+"tipos": [
+"escultura",
+"monumento",
+"monumento conmemorativo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q110782943",
+"lat": 20.67617,
+"lon": -103.34479,
+"es": "Templo de San Agustín (Guadalajara, Jalisco)",
+"en": "Templo de San Agustín",
+"nombre": "Templo de San Agustín (Guadalajara)",
+"tipos": [
+"iglesia"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q110307298",
+"lat": 20.6766,
+"lon": -103.3517,
+"es": "Templo de Jesús María",
+"en": "Templo de Jesús María",
+"nombre": "Templo de Jesús María",
+"tipos": [
+"templo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q110269468",
+"lat": 20.601944444,
+"lon": -103.446944444,
+"es": "Ciudad Bugambilias",
+"en": "Ciudad Bugambilias",
+"nombre": "Ciudad Bugambilias",
+"tipos": [
+"barrio"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q111407666",
+"lat": 20.67932,
+"lon": -103.34619,
+"es": "Museo de las Artes Populares de Jalisco",
+"en": null,
+"nombre": "Museo de las Artes Populares de Jalisco",
+"tipos": [
+"museo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q111079811",
+"lat": 20.72162,
+"lon": -103.39206,
+"es": "Museo de Arte Huichol Wixárica",
+"en": null,
+"nombre": "Museo Huichol Wixárika / Galería \"Macuyeika\"",
+"tipos": [
+"museo"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q110284122",
+"lat": 20.6762,
+"lon": -103.3464,
+"es": "Palacio de Gobierno de Jalisco",
+"en": "Palacio de Gobierno de Jalisco",
+"nombre": "Palacio de Gobierno de Jalisco",
+"tipos": [
+"edificio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q20242641",
+"lat": 20.573949722,
+"lon": -103.2779,
+"es": "El Mirador (Jalisco)",
+"en": null,
+"nombre": "El Mirador",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de San Pedro Tlaquepaque"
+},
+{
+"q": "Q61241841",
+"lat": 20.828805555,
+"lon": -103.448472222,
+"es": "Ejido Copalita",
+"en": null,
+"nombre": "Ejido Copalita",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q20293102",
+"lat": 20.62139,
+"lon": -103.19778,
+"es": "Paseo de las Cañadas",
+"en": null,
+"nombre": "Paseo de las Cañadas",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Tonalá"
+},
+{
+"q": "Q115597936",
+"lat": 20.67665,
+"lon": -103.33865,
+"es": "Tragedia de la Plaza de toros El Progreso",
+"en": "Plaza de toros El Progreso disaster",
+"nombre": "Tragedia de la Plaza de toros El Progreso",
+"tipos": [
+"acontecimiento",
+"desastre"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q113799426",
+"lat": 20.68069,
+"lon": -103.34742,
+"es": "Santuario de San José de Gracia",
+"en": null,
+"nombre": "Santuario de San José de Gracia",
+"tipos": [
+"santuario",
+"templo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q116864790",
+"lat": null,
+"lon": null,
+"es": "Pixelatl",
+"en": null,
+"nombre": "Pixelatl",
+"tipos": [
+"Q4801521",
+"Q64272108"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q115798982",
+"lat": 20.69108,
+"lon": -103.35576,
+"es": "Panteón de Mezquitán",
+"en": null,
+"nombre": "Panteón de Mezquitán",
+"tipos": [
+"cementerio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q113841291",
+"lat": null,
+"lon": null,
+"es": "WTA 1000 Guadalajara 2022",
+"en": "2022 Guadalajara Open Akron",
+"nombre": "Guadalajara Open Akron",
+"tipos": [
+"Q114676749",
+"Q47345468"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q113799457",
+"lat": 20.67767,
+"lon": -103.34841,
+"es": "Templo de Nuestra Señora de la Merced (Guadalajara, Jalisco)",
+"en": null,
+"nombre": "Templo de Nuestra Señora de la Merced",
+"tipos": [
+"templo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q113020360",
+"lat": 20.674472222,
+"lon": -103.368666666,
+"es": "Avenida Chapultepec (Guadalajara)",
+"en": null,
+"nombre": "Avenida Chapultepec",
+"tipos": [
+"calle"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q115662550",
+"lat": 20.67856,
+"lon": -103.35163,
+"es": "Templo de Capuchinas (Guadalajara, Jalisco)",
+"en": null,
+"nombre": "Templo de Capuchinas (Guadalajara, Jalisco)",
+"tipos": [
+"iglesia"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q115798817",
+"lat": 20.67647,
+"lon": -103.34421,
+"es": "Edificio Camarena",
+"en": null,
+"nombre": "Edificio Camarena",
+"tipos": [
+"poder judicial"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q115575531",
+"lat": 20.67665,
+"lon": -103.33865,
+"es": "Plaza de toros El Progreso",
+"en": "Plaza de toros El Progreso",
+"nombre": "Plaza de toros El Progreso",
+"tipos": [
+"estructura arquitectónica desaparecida",
+"plaza de toros"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q115662572",
+"lat": 20.67368,
+"lon": -103.35186,
+"es": "Templo de Nuestra Señora del Pilar (Guadalajara, Jalisco)",
+"en": null,
+"nombre": "Templo de Nuestra Señora del Pilar",
+"tipos": [
+"iglesia"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q112867720",
+"lat": 20.67971,
+"lon": -103.35116,
+"es": "Basílica de San Felipe Neri",
+"en": null,
+"nombre": "Basílica de San Felipe Neri",
+"tipos": [
+"basílica menor"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q115662574",
+"lat": 20.68001,
+"lon": -103.34934,
+"es": "Templo de Santa Mónica (Guadalajara, Jalisco)",
+"en": null,
+"nombre": "Templo de Santa Mónica",
+"tipos": [
+"iglesia"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q112617746",
+"lat": 20.6563,
+"lon": -103.3521,
+"es": "Estación de Guadalajara (México)",
+"en": "Guadalajara railway station (Mexico)",
+"nombre": "Estación de Ferrocarriles de Guadalajara",
+"tipos": [
+"edificio de la estación"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q114039960",
+"lat": null,
+"lon": null,
+"es": "Paseo Alcalde",
+"en": null,
+"nombre": "Paseo Alcalde",
+"tipos": [
+"calle"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q115799292",
+"lat": 20.64804,
+"lon": -103.33827,
+"es": "Parque González Gallo",
+"en": null,
+"nombre": "Parque González Gallo",
+"tipos": [
+"parque"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6119146",
+"lat": 20.6753,
+"lon": -103.341,
+"es": "Estación San Juan de Dios (Guadalajara)",
+"en": null,
+"nombre": "San Juan de Dios (estación del Tren Ligero de Guadalajara)",
+"tipos": [
+"estación de ferrocarril",
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6157387",
+"lat": 20.6431,
+"lon": -103.373,
+"es": "Estación Urdaneta",
+"en": null,
+"nombre": "Estación Urdaneta",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6143608",
+"lat": 20.6599,
+"lon": -103.276,
+"es": "Estación Tetlán",
+"en": null,
+"nombre": "Tetlán (estación del Tren Ligero de Guadalajara)",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6156077",
+"lat": 20.6474,
+"lon": -103.369,
+"es": "Estación Unidad Deportiva (Guadalajara)",
+"en": null,
+"nombre": "Unidad Deportiva (estación del Tren Ligero de Guadalajara)",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6118294",
+"lat": 20.6651,
+"lon": -103.306,
+"es": "Estación San Andrés (Guadalajara)",
+"en": null,
+"nombre": "San Andrés (estación del Tren Ligero de Guadalajara)",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6156702",
+"lat": 20.6537,
+"lon": -103.34607,
+"es": "Centro Universitario UTEG",
+"en": null,
+"nombre": "Centro Universitario UTEG",
+"tipos": [
+"institución académica"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6139731",
+"lat": 20.64548,
+"lon": -103.40442,
+"es": "Teatro Galerías",
+"en": null,
+"nombre": "Teatro Galerías",
+"tipos": [
+"edificio"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q6151810",
+"lat": null,
+"lon": null,
+"es": "Tranvía de Guadalajara",
+"en": null,
+"nombre": "Tranvía de Guadalajara",
+"tipos": [
+"Q12162186"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6124403",
+"lat": 20.72373,
+"lon": -103.31211,
+"es": "Selva Mágica",
+"en": null,
+"nombre": "Selva Mágica",
+"tipos": [
+"parque de atracciones"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6120432",
+"lat": 20.6542,
+"lon": -103.364,
+"es": "Estación Santa Filomena",
+"en": null,
+"nombre": "Santa Filomena",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6168736",
+"lat": null,
+"lon": null,
+"es": "XHUDG-FM",
+"en": "XHUDG-FM",
+"nombre": "XHUG-FM",
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6166478",
+"lat": 20.661,
+"lon": -103.357,
+"es": "Estación Washington (Guadalajara)",
+"en": null,
+"nombre": "Washington (estación del Tren Ligero de Guadalajara)",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6114485",
+"lat": null,
+"lon": null,
+"es": "Rutas Alimentadoras (Mi Macro)",
+"en": null,
+"nombre": "Rutas alimentadoras de Mi Macro",
+"tipos": [
+"Q30014735"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6166480",
+"lat": 20.661096,
+"lon": -103.357409,
+"es": "Washington (estación del trolebús de Guadalajara 1976 y 1988)",
+"en": null,
+"nombre": "Washington (estación del trolebús de Guadalajara 1976 y 1988)",
+"tipos": [
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6121478",
+"lat": 20.6138,
+"lon": -103.396,
+"es": "Estación Santuario Mártires de Cristo Rey",
+"en": "Santuario Mártires de Cristo Rey light rail station",
+"nombre": "Santuario Mártires de Cristo Rey (estación del Tren Ligero de Guadalajara)",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6119150",
+"lat": 20.709444444,
+"lon": -103.453333333,
+"es": "San Juan de Ocotán",
+"en": null,
+"nombre": "San Juan de Ocotán",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q6168482",
+"lat": null,
+"lon": null,
+"es": "XEDK-AM",
+"en": "XEDK-AM",
+"nombre": "XEDK-AM",
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6168640",
+"lat": null,
+"lon": null,
+"es": "XHAV-FM",
+"en": "XHAV-FM",
+"nombre": "XHAV-FM",
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6129561",
+"lat": null,
+"lon": null,
+"es": "Sistecozome",
+"en": null,
+"nombre": "Sistecozome",
+"tipos": [
+"Q30014735"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6121508",
+"lat": 20.68444444,
+"lon": -103.3480556,
+"es": "Santuario de Nuestra Señora de Guadalupe (Guadalajara, Jalisco)",
+"en": null,
+"nombre": "Santuario de Nuestra Señora de Guadalupe (Guadalajara, Jalisco)",
+"tipos": [
+"templo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q1798559",
+"lat": 20.623333333,
+"lon": -103.245555555,
+"es": "Tonalá (Jalisco)",
+"en": "Tonalá, Jalisco",
+"nombre": "Tonalá",
+"tipos": [
+"ciudad",
+"gran ciudad",
+"localidad de México",
+"metrópoli"
+],
+"mun_wd": "Municipio de Tonalá"
+},
+{
+"q": "Q2030207",
+"lat": null,
+"lon": null,
+"es": "Campeonato Panamericano de Judo de 2011",
+"en": "2011 Pan American Judo Championships",
+"nombre": "Campeonato Panamericano de Yudo de 2011",
+"tipos": [
+"edición de evento deportivo recurrente"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q2309232",
+"lat": 20.73027778,
+"lon": -103.35222222,
+"es": "Sistema de Tren Eléctrico Urbano",
+"en": "Sistema de Tren Eléctrico Urbano",
+"nombre": "Sistema de Tren Eléctrico Urbano",
+"tipos": [
+"metro",
+"transporte urbano sobre rieles"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q2022378",
+"lat": 20.757777777,
+"lon": -103.434166666,
+"es": "Nuevo México (Jalisco)",
+"en": "Nuevo México, Zapopan",
+"nombre": "Nuevo México",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q107966210",
+"lat": 20.682222222,
+"lon": -103.353055555,
+"es": "Incendio del Teatro Cine Montes en Guadalajara",
+"en": "Montes Movie Theater fire",
+"nombre": "Incendio del Teatro Cine Montes en Guadalajara",
+"tipos": [
+"incendio",
+"incendio de estructura"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q108770399",
+"lat": 20.663861111,
+"lon": -103.391944444,
+"es": "Reminiscencia (escultura)",
+"en": "Reminiscencia",
+"nombre": "Reminiscencia",
+"tipos": [
+"escultura"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q109424202",
+"lat": 20.68356,
+"lon": -103.32811,
+"es": "Centro Médico Nacional de Occidente",
+"en": null,
+"nombre": "Centro Médico Nacional de Occidente",
+"tipos": [
+"hospital"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q104816820",
+"lat": null,
+"lon": null,
+"es": "WTA Finals 2021",
+"en": "2021 WTA Finals",
+"nombre": "WTA Finals 2021",
+"tipos": [
+"Q220347",
+"Q47345468"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q109854098",
+"lat": 20.72788,
+"lon": -103.38535,
+"es": "Palacio Municipal de Zapopan",
+"en": "Palacio Municipal de Zapopan",
+"nombre": "Palacio Municipal de Zapopan",
+"tipos": [
+"edificio"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q105438739",
+"lat": null,
+"lon": null,
+"es": "Torneo de Guadalajara 2021",
+"en": "2021 Abierto Zapopan",
+"nombre": "Torneo de Guadalajara 2021",
+"tipos": [
+"Q47345468",
+"Q61062132"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q108583763",
+"lat": 20.676722222,
+"lon": -103.342944444,
+"es": null,
+"en": "Fuente de los Niños Miones",
+"nombre": "Fuente La alegría de los niños",
+"tipos": [
+"escultura",
+"fuente"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q109312470",
+"lat": null,
+"lon": null,
+"es": "Línea 4 del Tren Eléctrico Urbano de Guadalajara",
+"en": "Line 4 (SITEUR)",
+"nombre": "Línea 4 del Tren Eléctrico Urbano de Guadalajara",
+"tipos": [
+"línea de metro ligero"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q109658365",
+"lat": 20.676019,
+"lon": -103.347267,
+"es": "Antimonumenta (Guadalajara)",
+"en": "Antimonumenta (Guadalajara)",
+"nombre": "Antimonumenta",
+"tipos": [
+"escultura",
+"monumento conmemorativo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q106514664",
+"lat": null,
+"lon": null,
+"es": "Campeonato Panamericano de Judo de 2021",
+"en": "2021 Pan American Judo Championships",
+"nombre": "Campeonato Panamericano de Yudo de 2021",
+"tipos": [
+"edición de evento deportivo recurrente"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q109591802",
+"lat": 20.67625,
+"lon": -103.346944444,
+"es": "Plaza de Armas de Guadalajara",
+"en": "Plaza de Armas (Guadalajara)",
+"nombre": "Plaza de Armas de Guadalajara",
+"tipos": [
+"plaza"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q106489845",
+"lat": 20.662722222,
+"lon": -103.344972222,
+"es": "Estadio Municipal de Guadalajara",
+"en": "Estadio Municipal (Guadalajara)",
+"nombre": "Estadio Municipal de Guadalajara",
+"tipos": [
+"estadio",
+"instalación deportiva",
+"recinto"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q109310997",
+"lat": 20.62237,
+"lon": -103.31717,
+"es": "Bosque Urbano Tlaquepaque",
+"en": null,
+"nombre": "Bosque Urbano Tlaquepaque",
+"tipos": [
+"parque"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q123757524",
+"lat": 20.67245,
+"lon": -103.35822,
+"es": "Instituto Jalisciense de Antropología e Historia",
+"en": null,
+"nombre": "Instituto Jalisciense de Antropología e Historia",
+"tipos": [
+"organismo público"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q122146898",
+"lat": null,
+"lon": null,
+"es": "Torneo de Guadalajara 2023",
+"en": "2023 Guadalajara Open Akron",
+"nombre": "Torneo de Guadalajara 2023",
+"tipos": [
+"Q114676749",
+"Q47345468"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q117818004",
+"lat": 20.8496325,
+"lon": -103.425613333,
+"es": "Valle de los Molinos",
+"en": null,
+"nombre": "Valle de los Molinos",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q123197756",
+"lat": null,
+"lon": null,
+"es": "Calzada del Federalismo",
+"en": null,
+"nombre": "Calzada del Federalismo",
+"tipos": [
+"Q34442"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q123246053",
+"lat": 20.67742087,
+"lon": -103.346708323,
+"es": null,
+"en": "Antimonumenta (Banca Roja)",
+"nombre": "Antimonumenta",
+"tipos": [
+"banco",
+"escultura",
+"monumento",
+"monumento conmemorativo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q123289906",
+"lat": 20.6754,
+"lon": -103.352263888,
+"es": "Café Treve",
+"en": null,
+"nombre": "Café Treve",
+"tipos": [
+"cafetería",
+"negocio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q119269177",
+"lat": 20.73793,
+"lon": -103.38116,
+"es": "Biblioteca Pública del Estado de Jalisco \"Juan José Arreola\"",
+"en": "Public Library of the State of Jalisco",
+"nombre": "Biblioteca Pública del Estado de Jalisco \"Juan José Arreola\"",
+"tipos": [
+"biblioteca pública",
+"sistema de bibliotecas"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q124052148",
+"lat": 20.67044,
+"lon": -103.34864,
+"es": "Plaza de las 9 Esquinas",
+"en": null,
+"nombre": "Plaza de las 9 Esquinas",
+"tipos": [
+"plaza"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q123010599",
+"lat": null,
+"lon": null,
+"es": "Torneo de Guadalajara 2024",
+"en": "2024 Guadalajara Open Akron",
+"nombre": "Torneo de Guadalajara 2024",
+"tipos": [
+"Q114676749",
+"Q47345468"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q119432909",
+"lat": 20.73521,
+"lon": -103.38157,
+"es": "Museo de Ciencias Ambientales",
+"en": null,
+"nombre": "Museo de Ciencias Ambientales",
+"tipos": [
+"museo de historia natural"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q123768058",
+"lat": 20.67529,
+"lon": -103.35908,
+"es": "Rectoría General",
+"en": null,
+"nombre": "Rectoría General",
+"tipos": [
+"universidad"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q123832568",
+"lat": null,
+"lon": null,
+"es": "Real Universidad de Guadalajara",
+"en": null,
+"nombre": "Real Universidad de Guadalajara",
+"tipos": [
+"universidad pública"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q123600546",
+"lat": 20.68124,
+"lon": -103.35311,
+"es": "UDGVirtual",
+"en": null,
+"nombre": "UDGVirtual",
+"tipos": [
+"institución académica"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q119260365",
+"lat": 20.676111111,
+"lon": -103.347222222,
+"es": "Antimonumento 5J",
+"en": "Antimonumento 5J",
+"nombre": "Antimonumento 5J",
+"tipos": [
+"escultura",
+"monumento conmemorativo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q125876364",
+"lat": null,
+"lon": null,
+"es": "Monumento al perro abandonado (Guadalajara)",
+"en": null,
+"nombre": "Monumento al perro abandonado",
+"tipos": [
+"monumento"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q20276636",
+"lat": 20.661666666,
+"lon": -103.228888888,
+"es": "Coyula (Jalisco)",
+"en": "Coyula, Tonalá",
+"nombre": "Coyula",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Tonalá"
+},
+{
+"q": "Q20275048",
+"lat": 20.817777777,
+"lon": -103.451666666,
+"es": "Campestre las Palomas",
+"en": null,
+"nombre": "Campestre las Palomas",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q141220257",
+"lat": null,
+"lon": null,
+"es": "Torneo de Guadalajara 2026",
+"en": "2026 Guadalajara Open",
+"nombre": "Torneo de Guadalajara 2026",
+"tipos": [
+"Q114676749",
+"Q47345468"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q141331414",
+"lat": null,
+"lon": null,
+"es": "Caudillos (bar)",
+"en": null,
+"nombre": "Caudillos (bar)",
+"tipos": [
+"bar LGBTQ"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q20285086",
+"lat": 20.85028,
+"lon": -103.45167,
+"es": "Residencial Albaterra",
+"en": null,
+"nombre": "Residencial Albaterra",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q20285130",
+"lat": 20.570200833,
+"lon": -103.436348333,
+"es": "Los Magueyes",
+"en": null,
+"nombre": "Los Magueyes",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de San Pedro Tlaquepaque"
+},
+{
+"q": "Q5811807",
+"lat": 20.7073,
+"lon": -103.355,
+"es": "Estación División del Norte (Guadalajara)",
+"en": null,
+"nombre": "División del Norte (estación del Tren Ligero de Guadalajara)",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5741609",
+"lat": 20.66238,
+"lon": -103.34874,
+"es": "Calzada Independencia",
+"en": null,
+"nombre": "Calzada Independencia",
+"tipos": [
+"calle"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5761365",
+"lat": 20.67399722,
+"lon": -103.3807972,
+"es": "Centro Magno",
+"en": null,
+"nombre": "Centro Magno",
+"tipos": [
+"centro comercial"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5710516",
+"lat": 20.7161,
+"lon": -103.354,
+"es": "Estación Atemajac",
+"en": null,
+"nombre": "Atemajac (estación del Tren Ligero de Guadalajara)",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q5782578",
+"lat": 20.6642,
+"lon": -103.34966,
+"es": "Condominio Guadalajara",
+"en": null,
+"nombre": "Condominio Guadalajara",
+"tipos": [
+"edificio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5816925",
+"lat": 20.674722,
+"lon": -103.354722,
+"es": "Estación Juárez",
+"en": "Juárez light rail station",
+"nombre": "Estación Juárez",
+"tipos": [
+"estación de ferrocarril",
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5839902",
+"lat": 20.6214,
+"lon": -103.389,
+"es": "Estación España",
+"en": null,
+"nombre": "España",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5613183",
+"lat": null,
+"lon": null,
+"es": "Marcha de la diversidad de Guadalajara",
+"en": "Guadalajara Gay Pride",
+"nombre": "Marcha de la diversidad Guadalajara",
+"tipos": [
+"Q15275719",
+"Q51404"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5485857",
+"lat": 20.6381,
+"lon": -103.377,
+"es": "Estación 18 de Marzo",
+"en": null,
+"nombre": "18 de Marzo",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5613189",
+"lat": 20.66155,
+"lon": -103.42307,
+"es": "Templo de Guadalajara (México)",
+"en": "Guadalajara Mexico Temple",
+"nombre": "Templo de Guadalajara (México)",
+"tipos": [
+"templo"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q5613186",
+"lat": null,
+"lon": null,
+"es": "Mi Macro",
+"en": "Mi Macro",
+"nombre": "Mi Macro",
+"tipos": [
+"Q2878855"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5660214",
+"lat": 20.659888888,
+"lon": -103.348194444,
+"es": "Parque Agua Azul",
+"en": null,
+"nombre": "Parque Agua Azul",
+"tipos": [
+"parque"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5903456",
+"lat": 20.66564,
+"lon": -103.39358,
+"es": "Hotel Riu Plaza Guadalajara",
+"en": "Hotel Riu Plaza Guadalajara",
+"nombre": "Hotel Riu Plaza Guadalajara",
+"tipos": [
+"hotel"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5791935",
+"lat": 20.6676,
+"lon": -103.313,
+"es": "Estación Cristóbal de Oñate",
+"en": null,
+"nombre": "Cristóbal de Oñate (estación del Tren Ligero de Guadalajara)",
+"tipos": [
+"estación de ferrocarril",
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5669405",
+"lat": null,
+"lon": null,
+"es": "Mi Transporte Tren Ligero",
+"en": "Sistema Integral del Tren Ligero",
+"nombre": "SITREN",
+"tipos": [
+"Q2878855"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5562258",
+"lat": 20.6638,
+"lon": -103.298,
+"es": "Estación San Jacinto (Guadalajara)",
+"en": null,
+"nombre": "San Jacinto",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5773961",
+"lat": 20.711672,
+"lon": -103.357562,
+"es": "Club Deportivo Occidente",
+"en": null,
+"nombre": "Club Deportivo Occidente",
+"tipos": [
+"club de fútbol"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q5703238",
+"lat": 20.659202777,
+"lon": -103.383791666,
+"es": "Arcos del tercer milenio",
+"en": "Arcos del Milenio",
+"nombre": "Arcos del tercer Milenio",
+"tipos": [
+"escultura"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5643720",
+"lat": 20.676111111,
+"lon": -103.346666666,
+"es": "Centro histórico de Guadalajara",
+"en": "Centro, Guadalajara",
+"nombre": "Centro Histórico de Guadalajara",
+"tipos": [
+"barrio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5874753",
+"lat": 20.676763888,
+"lon": -103.431777777,
+"es": "Galerías Guadalajara",
+"en": "Galerías Guadalajara",
+"nombre": "Galerías Guadalajara",
+"tipos": [
+"centro comercial"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q5647575",
+"lat": 20.5762,
+"lon": -103.3737,
+"es": "Toluquilla",
+"en": null,
+"nombre": "Toluquilla",
+"tipos": [
+"asentamiento"
+],
+"mun_wd": "Municipio de San Pedro Tlaquepaque"
+},
+{
+"q": "Q5720875",
+"lat": 20.675938888,
+"lon": -103.337725,
+"es": "Barrio San Juan (Guadalajara)",
+"en": null,
+"nombre": "Barrio San Juan de Dios",
+"tipos": [
+"barrio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q5713684",
+"lat": 20.6392071,
+"lon": -103.3555552,
+"es": "Avenida Gobernador Luis Curiel",
+"en": null,
+"nombre": "Avenida Gobernador Luis Gonzalo Curiel",
+"tipos": [
+"calle"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q131157129",
+"lat": 20.670666666,
+"lon": -103.355755555,
+"es": "Impronta Casa Editora",
+"en": null,
+"nombre": "Impronta Casa Editora",
+"tipos": [
+"editorial independiente",
+"imprenta"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q135006309",
+"lat": 20.787899722,
+"lon": -103.450733611,
+"es": "La Moraleja (Jalisco)",
+"en": null,
+"nombre": "La Moraleja",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q137384798",
+"lat": 20.607964,
+"lon": -103.340769,
+"es": "Estación Las Juntas",
+"en": null,
+"nombre": "Estación Las Juntas",
+"tipos": [
+"parada de tranvía"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q137364131",
+"lat": null,
+"lon": null,
+"es": "Centro histórico de Zapopan",
+"en": null,
+"nombre": "Centro, Zapopan",
+"tipos": [
+"barrio"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q134997110",
+"lat": 20.614431666,
+"lon": -103.202913333,
+"es": "Colinas de Tonalá",
+"en": null,
+"nombre": "Colinas de Tonalá",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Tonalá"
+},
+{
+"q": "Q130213593",
+"lat": null,
+"lon": null,
+"es": "Challenger WTA de Guadalajara 2024",
+"en": "2024 Guadalajara 125 Open",
+"nombre": "Challenger WTA de Guadalajara 2024",
+"tipos": [
+"Q47345468",
+"Q61062132"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q133890839",
+"lat": 20.679388888,
+"lon": -103.389777777,
+"es": null,
+"en": "Alcalde (restaurant)",
+"nombre": "Alcalde",
+"tipos": [
+"restaurante"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q130348779",
+"lat": null,
+"lon": null,
+"es": "Torneo de Guadalajara 2025",
+"en": "2025 Guadalajara Open Akron",
+"nombre": "Torneo de Guadalajara 2025",
+"tipos": [
+"Q114676749",
+"Q47345468"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q28416",
+"lat": 20.676897222,
+"lon": -103.337333333,
+"es": "Hospicio Cabañas",
+"en": "Hospicio Cabañas",
+"nombre": "Hospicio Cabañas",
+"tipos": [
+"hospicio",
+"hospital clausurado"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q135006308",
+"lat": 20.855385277,
+"lon": -103.446736944,
+"es": "Mirador del Bosque",
+"en": null,
+"nombre": "Mirador del Bosque",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q137384802",
+"lat": 20.575989,
+"lon": -103.355219,
+"es": "Estación Jalisco 200 Años",
+"en": null,
+"nombre": "Estación Jalisco 200 Años",
+"tipos": [
+"parada de tranvía"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q135006307",
+"lat": 20.809229722,
+"lon": -103.455118611,
+"es": "Amaranto Residencial",
+"en": null,
+"nombre": "Amaranto Residencial",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q135006310",
+"lat": 20.739486111,
+"lon": -103.540058333,
+"es": "El Campestre",
+"en": null,
+"nombre": "El Campestre",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q135006311",
+"lat": 20.869447222,
+"lon": -103.435113888,
+"es": "Hacienda Copala",
+"en": null,
+"nombre": "Hacienda Copala",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q20244719",
+"lat": 20.775478888,
+"lon": -103.465394722,
+"es": "La Cuchilla (Jalisco)",
+"en": null,
+"nombre": "La Cuchilla",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q61242233",
+"lat": 20.723055555,
+"lon": -103.564861111,
+"es": "La Primavera (Jalisco)",
+"en": null,
+"nombre": "La Primavera",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Zapopan"
+},
+{
+"q": "Q28175042",
+"lat": 20.637553,
+"lon": -103.299969,
+"es": "Estación Tlaquepaque Centro",
+"en": "Tlaquepaque Centro metro station",
+"nombre": "Estación Tlaquepaque Centro",
+"tipos": [
+"estación de ferrocarril"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q28155506",
+"lat": 20.676194,
+"lon": -103.347394,
+"es": "Estación Guadalajara Centro",
+"en": "Guadalajara Centro metro station",
+"nombre": "Estación Guadalajara Centro",
+"tipos": [
+"estación de ferrocarril",
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q28132056",
+"lat": 20.7381,
+"lon": -103.403092,
+"es": "Estación Periférico Belenes",
+"en": "Periférico Belenes metro station",
+"nombre": "Estación Periférico Belenes",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q25414980",
+"lat": 20.67808,
+"lon": -103.35212,
+"es": "Museo de la Ciudad de Guadalajara",
+"en": null,
+"nombre": "Museo de la Ciudad",
+"tipos": [
+"museo"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q28133472",
+"lat": 20.741111111,
+"lon": -103.407222222,
+"es": "Estación Arcos de Zapopan",
+"en": "Arcos de Zapopan metro station",
+"nombre": "Estación Arcos de Zapopan",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q28173256",
+"lat": 20.665131,
+"lon": -103.332725,
+"es": "Estación Plaza de la Bandera",
+"en": "Plaza de la Bandera metro station",
+"nombre": "Estación Plaza de la Bandera",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25415046",
+"lat": 20.67656,
+"lon": -103.34517,
+"es": "Museo de Cera (Guadalajara)",
+"en": null,
+"nombre": "Museo de Cera",
+"tipos": [
+"museo",
+"museo de cera"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q28131447",
+"lat": 20.72059,
+"lon": -103.38689,
+"es": "Estación Zapopan Centro",
+"en": "Zapopan Centro metro station",
+"nombre": "Estación Zapopan Centro",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q28173779",
+"lat": 20.659642,
+"lon": -103.324031,
+"es": "Estación CUCEI",
+"en": "CUCEI metro station",
+"nombre": "Estación CUCEI",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25409659",
+"lat": 20.72039,
+"lon": -103.38987,
+"es": "Museo de Arte Zapopan",
+"en": null,
+"nombre": "Museo de Arte de Zapopan",
+"tipos": [
+"museo",
+"museo de arte"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q28171375",
+"lat": 20.67095,
+"lon": -103.34467,
+"es": "Estación Independencia (Guadalajara)",
+"en": "Independencia metro station (Guadalajara)",
+"nombre": "Estación Independencia",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q28131698",
+"lat": 20.728888888,
+"lon": -103.389166666,
+"es": "Estación Mercado del Mar",
+"en": "Mercado del Mar metro station",
+"nombre": "Estación Mercado del Mar",
+"tipos": [
+"estación de ferrocarril",
+"parada de tranvía"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q25412415",
+"lat": 20.70646667,
+"lon": -103.36601389,
+"es": "Estación Circunvalación Country",
+"en": "Circunvalación Country metro station",
+"nombre": "Estación Circunvalación Country",
+"tipos": [
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q27825543",
+"lat": 20.60694,
+"lon": -103.17139,
+"es": "Mismaloya (Tonalá)",
+"en": null,
+"nombre": "Mismaloya",
+"tipos": [
+"localidad de México"
+],
+"mun_wd": "Municipio de Tonalá"
+},
+{
+"q": "Q28174107",
+"lat": 20.650969,
+"lon": -103.310275,
+"es": "Estación Revolución",
+"en": "Revolución metro station (Guadalajara)",
+"nombre": "Estación Revolución",
+"tipos": [
+"estación de ferrocarril"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25412410",
+"lat": 20.712142,
+"lon": -103.374867,
+"es": "Estación Plaza Patria",
+"en": "Plaza Patria metro station",
+"nombre": "Estación Plaza Patria",
+"tipos": [
+"estación de metro",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q28154960",
+"lat": 20.684044,
+"lon": -103.347867,
+"es": "Estación Santuario",
+"en": "Santuario metro station",
+"nombre": "Estación Santuario",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q28174665",
+"lat": 20.644789,
+"lon": -103.304111,
+"es": "Estación Río Nilo",
+"en": "Río Nilo metro station",
+"nombre": "Estación Río Nilo",
+"tipos": [
+"estación de ferrocarril"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q28147653",
+"lat": 20.69511,
+"lon": -103.34871,
+"es": "Estación La Normal",
+"en": "La Normal metro station",
+"nombre": "Estación La Normal (CETRAM)",
+"tipos": [
+"estación subterránea",
+"parada de tranvía"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25408631",
+"lat": 20.677727777,
+"lon": -103.349313888,
+"es": "Mercado Corona",
+"en": null,
+"nombre": "Mercado Corona",
+"tipos": [
+"construcción",
+"mercado"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25407758",
+"lat": null,
+"lon": null,
+"es": "Campeonato Panamericano de Judo de 1997",
+"en": null,
+"nombre": "Campeonato Panamericano de Yudo de 1997",
+"tipos": [
+"edición de evento deportivo recurrente"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q62015393",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "2019 Abierto Zapopan",
+"nombre": null,
+"tipos": [
+"Q47345468",
+"Q61062132"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q109875334",
+"lat": 20.641981224,
+"lon": -103.310243201,
+"es": null,
+"en": "Puente Artesanal",
+"nombre": null,
+"tipos": [
+"puente"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q108770245",
+"lat": 20.695833333,
+"lon": -103.373055555,
+"es": null,
+"en": "Statue of Christopher Columbus, Guadalajara",
+"nombre": null,
+"tipos": [
+"estatua"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q109631605",
+"lat": 20.677,
+"lon": -103.3409,
+"es": null,
+"en": "Plaza Tapatía",
+"nombre": null,
+"tipos": [
+"plaza"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q140053223",
+"lat": 20.682944444,
+"lon": -103.365194444,
+"es": null,
+"en": "Xokol",
+"nombre": null,
+"tipos": [
+"restaurante"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q114676749",
+"lat": 20.66478,
+"lon": -103.44542,
+"es": null,
+"en": "Guadalajara Open Akron",
+"nombre": null,
+"tipos": [
+"torneo de tenis con múltiples ediciones"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q109847114",
+"lat": 20.7267,
+"lon": -103.3878,
+"es": null,
+"en": "Panteón Zapopan Centro",
+"nombre": null,
+"tipos": [
+"cementerio"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q108584069",
+"lat": 20.677583333,
+"lon": -103.347333333,
+"es": null,
+"en": "Statue of José Clemente Orozco (Centro, Guadalajara)",
+"nombre": null,
+"tipos": [
+"estatua"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q134596796",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "2025 Judo Grand Prix Guadalajara",
+"nombre": null,
+"tipos": [
+"Q30936962"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q19600461",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XEDKR-AM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Tonalá"
+},
+{
+"q": "Q18168493",
+"lat": 20.5992,
+"lon": -103.366,
+"es": null,
+"en": "XEJB-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q5562762",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "Gimnasio San Rafael",
+"nombre": null,
+"tipos": [
+"instalación deportiva"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25000440",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XHOY-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25000470",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XEBA-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25000471",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XHBIO-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25000474",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XETIA-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25000464",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XHLS-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25000478",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XEAD-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25000479",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XEHL-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25000472",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XHGEO-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25001205",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XEDKN-AM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25001207",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XHBON-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25001204",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XHGDL-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25001262",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XEGAJ-AM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25001289",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XEDKT-AM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25001341",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XEHK-AM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25001355",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XEUNO-AM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25001350",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XHKB-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q21071226",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XHLC-FM (Guadalajara)",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25001288",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XETIA-AM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Tonalá"
+},
+{
+"q": "Q25001286",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XHESP-FM (Jalisco)",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q25001343",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XEPJ-AM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q22092175",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "American School Foundation of Guadalajara",
+"nombre": null,
+"tipos": [
+"escuela",
+"organización sin fines de lucro"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q6905378",
+"lat": 20.734342,
+"lon": -103.455902,
+"es": null,
+"en": "Monterrey Institute of Technology and Higher Education, Guadalajara",
+"nombre": null,
+"tipos": [
+"Q209465",
+"escuela secundaria superior",
+"universidad"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q5156395",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "Complejo Nissan de Gimnasia",
+"nombre": null,
+"tipos": [
+"instalación deportiva"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q7435589",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "Scotiabank Aquatics Center",
+"nombre": null,
+"tipos": [
+"instalación deportiva"
+],
+"mun_wd": "Zapopan"
+},
+{
+"q": "Q21010337",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XEPBGJ-AM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q21010409",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XHGDA-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q21010425",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XHMBM-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q21010448",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XHRA-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q23020953",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XHVOZ-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q25058642",
+"lat": 20.644328,
+"lon": -103.368908,
+"es": null,
+"en": "1998 Junior World Boxing Championships",
+"nombre": null,
+"tipos": [
+"temporada"
+],
+"mun_wd": "Tlaquepaque"
+},
+{
+"q": "Q24263955",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XHPI-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q24263953",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XHQJ-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Guadalajara"
+},
+{
+"q": "Q23020951",
+"lat": null,
+"lon": null,
+"es": null,
+"en": "XHDK-FM",
+"nombre": null,
+"tipos": [
+"emisora de radio"
+],
+"mun_wd": "Tlaquepaque"
+}
+]
+}

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="RutaCarrera" format=3]
+
+[ext_resource type="Script" path="res://scripts/carreras/ruta_carrera.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Circuito del Centro"
+trazo = PackedVector2Array(-825.4, 300.03, -827.55, 456.39, -830.09, 707.02, -832.76, 844.98, -836.67, 875.14, -878.93, 1040.69, -928, 1231.06, -1097.07, 1178.52, -1262.83, 1129.94, -1301.84, 1119.03, -1309.94, 1113.61, -1303.72, 943.86, -1298.98, 772.37, -1299.08, 583.24, -1301.06, 387.51, -1303.65, 315.4, -1303.08, 227.47, -1100.09, 222.24, -840.48, 215.42)
+anchos = PackedFloat32Array(9.6, 9.6, 9.6, 9.6, 9.6, 9.6, 9.6, 12.8, 12.8, 12.8, 9.6, 16, 16, 16, 16, 16, 16, 12.8, 12.8)
+controles = PackedFloat32Array(336.5, 673.01, 1009.51, 1346.02, 1682.52, 2019.02, 2355.53, 2692.03)
+premio_dinero = 1200
+premio_seguidores = 25

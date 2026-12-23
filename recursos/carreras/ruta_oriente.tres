@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="RutaCarrera" format=3]
+
+[ext_resource type="Script" path="res://scripts/carreras/ruta_carrera.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Bajada del Oriente"
+trazo = PackedVector2Array(2571.46, -2050.22, 2484.28, -1912.82, 2463.95, -1874.73, 2401.29, -1679.1, 2340.68, -1492.16, 2278.76, -1301.39, 2219.23, -1114.1, 2168.67, -956.74, 2071.48, -654.19, 1999.07, -430.62, 1931.85, -223.16, 1898.29, -112.44, 1691.94, -105.79, 1532.07, -100.9, 1367.42, -94.54, 1209.73, -92.01, 986.88, -84.91)
+anchos = PackedFloat32Array(12.8, 12.8, 12.8, 12.8, 12.8, 12.8, 12.8, 12.8, 9.6, 9.6, 9.6, 9.6, 12.8, 12.8, 12.8, 12.8, 12.8)
+controles = PackedFloat32Array(329.85, 659.69, 989.54, 1319.38, 1649.23, 1979.08, 2308.92, 2638.77, 2968.62)
+premio_dinero = 1000
+premio_seguidores = 20

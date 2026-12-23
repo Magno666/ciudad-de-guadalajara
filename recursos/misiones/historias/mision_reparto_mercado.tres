@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="Mision" format=3]
+
+[ext_resource type="Script" path="res://scripts/misiones/mision.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/misiones/paso_mision.gd" id="2"]
+
+[sub_resource type="Resource" id="p1"]
+script = ExtResource("2")
+tipo = "hablar"
+dialogo = PackedStringArray("Doña Chela: ¡Qué bueno que llegas! Tengo un pedido de birria para el Parián de Tlaquepaque y mi repartidor no llegó.", "Doña Chela: Recógelo atrás del mercado, por Dionisio Rodríguez. Y vuélale, que la birria fría no la pagan.", "Tú: Voy.")
+
+[sub_resource type="Resource" id="p2"]
+script = ExtResource("2")
+tipo = "recoger"
+objetivo = "Recoge el pedido atrás del Mercado San Juan de Dios (calle Dionisio Rodríguez)."
+lugar = Vector3(771.1, 0, 100.4)
+radio = 3.5
+nombre_objeto = "El pedido de birria"
+radio_alejarse = 800.0
+motivo_alejarse = "Te fuiste sin el pedido"
+
+[sub_resource type="Resource" id="p3"]
+script = ExtResource("2")
+tipo = "hablar"
+dialogo = PackedStringArray("Tú: Ya lo traigo. Ahora un carro y derecho a Tlaquepaque.")
+
+[sub_resource type="Resource" id="p4"]
+script = ExtResource("2")
+tipo = "llegar_en_carro"
+objetivo = "Lleva el pedido EN CARRO al Parián de Tlaquepaque antes de que se enfríe."
+nombre_lugar = "El Parián"
+lugar = Vector3(3715, 0, 4250)
+radio = 18.0
+limite_s = 600.0
+motivo_tiempo = "Se enfrió la birria"
+
+[sub_resource type="Resource" id="p5"]
+script = ExtResource("2")
+tipo = "hablar"
+dialogo = PackedStringArray("Don Toño: ¡Llegó la birria! Calientita, como debe ser.", "Don Toño: Dile a Doña Chela que aquí la esperamos el domingo.", "Tú: Le digo.")
+
+[resource]
+script = ExtResource("1")
+id = "historias_reparto_mercado"
+titulo = "Reparto del mercado"
+quien_la_da = "Doña Chela"
+inicio = Vector3(774, 0, 209.2)
+fama_minima = 0
+pasos = Array[ExtResource("2")]([SubResource("p1"), SubResource("p2"), SubResource("p3"), SubResource("p4"), SubResource("p5")])
+premio_fama = 0
+premio_seguidores = 40
+premio_dinero = 400
+frase_cumplida = "Pedido entregado en el Parián."

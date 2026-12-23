@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="Mision" format=3]
+
+[ext_resource type="Script" path="res://scripts/misiones/mision.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/misiones/paso_mision.gd" id="2"]
+[ext_resource type="Resource" path="res://recursos/carreras/ruta_huentitan.tres" id="3"]
+
+[sub_resource type="Resource" id="p1"]
+script = ExtResource("2")
+tipo = "hablar"
+dialogo = PackedStringArray("El Brayan Turbo: ¿Ya te sabes la bajada de Huentitán? De aquí, junto al Mirador, hasta Jesús Amavisca. Contra reloj.", "Tú: Pásame el cronómetro.")
+
+[sub_resource type="Resource" id="p2"]
+script = ExtResource("2")
+tipo = "ir_a"
+objetivo = "Súbete a un carro y ponte en la salida, junto a la Calzada Independencia Norte (bajada del Mirador)."
+nombre_lugar = "Salida"
+lugar = Vector3(3596.6, 0, -6643.1)
+radio = 12.0
+en_carro = true
+radio_alejarse = 1500.0
+motivo_alejarse = "Te rajaste de la carrera"
+
+[sub_resource type="Resource" id="p3"]
+script = ExtResource("2")
+tipo = "carrera"
+objetivo = "¡Contra reloj! Baja de Huentitán por los arcos antes de que se acabe el tiempo."
+lugar = Vector3(3596.6, 0, -6643.1)
+mostrar_marcador = false
+ruta = ExtResource("3")
+nombre_carrera = "Bajada de Huentitán"
+largo_carrera_m = 0.0
+lugar_maximo = 1
+rivales_carrera = 0
+premio_carrera_dinero = 1100
+premio_carrera_seguidores = 22
+limite_s = 420.0
+motivo_tiempo = "No llegaste a tiempo"
+
+[sub_resource type="Resource" id="p4"]
+script = ExtResource("2")
+tipo = "hablar"
+dialogo = PackedStringArray("El Brayan Turbo: ¡Nada mal! La próxima te pongo con los del barrio.")
+
+[resource]
+script = ExtResource("1")
+id = "historias_carrera_huentitan"
+titulo = "Carrera en la Barranca de Huentitán"
+quien_la_da = "El Brayan Turbo"
+inicio = Vector3(3566, 0, -6656.2)
+fama_minima = 0
+pasos = Array[ExtResource("2")]([SubResource("p1"), SubResource("p2"), SubResource("p3"), SubResource("p4")])
+premio_fama = 0
+premio_seguidores = 40
+premio_dinero = 0
+frase_cumplida = "Bajaste de Huentitán contra reloj."

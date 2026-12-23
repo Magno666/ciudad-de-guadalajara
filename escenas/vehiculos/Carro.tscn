@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/vehiculos/carro.gd" id="1"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/sedan.tscn" id="3"]
+
+[node name="Carro" type="VehicleBody3D"]
+script = ExtResource("1")
+modelo = ExtResource("3")

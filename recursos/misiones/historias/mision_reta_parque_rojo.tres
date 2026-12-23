@@ -1,0 +1,73 @@
+[gd_resource type="Resource" script_class="Mision" format=3]
+
+[ext_resource type="Script" path="res://scripts/misiones/mision.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/misiones/paso_mision.gd" id="2"]
+[ext_resource type="Resource" path="res://recursos/carreras/ruta_circuito.tres" id="3"]
+
+[sub_resource type="Resource" id="p1"]
+script = ExtResource("2")
+tipo = "hablar"
+dialogo = PackedStringArray("El Brayan Turbo: ¿Tú eres el nuevo del barrio? En el parque rojo dicen que nadie le gana a mi nave.", "Tú: Eso dicen hasta que se topan conmigo.", "El Brayan Turbo: Pues llégale al parque rojo, al poniente. En carro, eh; a pie no cuenta.")
+
+[sub_resource type="Resource" id="p2"]
+script = ExtResource("2")
+tipo = "llegar_en_carro"
+objetivo = "Llega EN CARRO al parque rojo, al poniente del Centro."
+nombre_lugar = "Parque Rojo"
+lugar = Vector3(-838, 0, 214)
+radio = 22.0
+radio_alejarse = 3000.0
+motivo_alejarse = "Te fuiste muy lejos de la reta"
+
+[sub_resource type="Resource" id="p3"]
+script = ExtResource("2")
+tipo = "hablar"
+dialogo = PackedStringArray("El Brayan Turbo: Llegaste. Va: arrancón por la avenida, tres arcos y la meta. El que pierda paga las tortas ahogadas.", "Tú: Ve pidiéndolas bien ahogadas.")
+
+[sub_resource type="Resource" id="p4"]
+script = ExtResource("2")
+tipo = "ir_a"
+objetivo = "Ponte en la salida de la reta."
+nombre_lugar = "Salida"
+lugar = Vector3(-825.4, 0, 300)
+radio = 12.0
+en_carro = true
+radio_alejarse = 600.0
+motivo_alejarse = "Te rajaste de la reta"
+
+[sub_resource type="Resource" id="p5"]
+script = ExtResource("2")
+tipo = "carrera"
+objetivo = "¡Gana la reta! Pasa por los arcos amarillos."
+lugar = Vector3(-825.4, 0, 300)
+mostrar_marcador = false
+ruta = ExtResource("3")
+nombre_carrera = "La reta del parque rojo"
+largo_carrera_m = 1000.0
+lugar_maximo = 1
+premio_carrera_dinero = 150
+premio_carrera_seguidores = 5
+
+[sub_resource type="Resource" id="p6"]
+script = ExtResource("2")
+tipo = "hablar"
+dialogo = PackedStringArray("El Brayan Turbo: ¡No manches, sí traías con qué! …Oye, ¿eso es una sirena?", "El Brayan Turbo: ¡Alguien le habló a la patrulla por el arrancón! ¡Cada quien por su lado!", "Tú: Las tortas me las debes.")
+
+[sub_resource type="Resource" id="p7"]
+script = ExtResource("2")
+tipo = "escapar"
+objetivo = "¡Pierde a la patrulla! Que no te vean un rato."
+estrellas = 1
+
+[resource]
+script = ExtResource("1")
+id = "historias_reta_parque_rojo"
+titulo = "La reta del parque rojo"
+quien_la_da = "El Brayan Turbo"
+inicio = Vector3(130, 0, -15)
+fama_minima = 0
+pasos = Array[ExtResource("2")]([SubResource("p1"), SubResource("p2"), SubResource("p3"), SubResource("p4"), SubResource("p5"), SubResource("p6"), SubResource("p7")])
+premio_fama = 0
+premio_seguidores = 60
+premio_dinero = 300
+frase_cumplida = "El Brayan Turbo paga las tortas ahogadas."

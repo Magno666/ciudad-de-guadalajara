@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="ConfigCarroReal" format=3]
+
+[ext_resource type="Script" path="res://scripts/herramientas/config_carro_real.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+tipo = "combi"
+archivo = "shvan92.glb"
+masa_kg = 2000.0
+nombre_original = "Shvan '92 - Low poly model"
+autor = "Daniel Zhabotinsky"
+url = "https://sketchfab.com/3d-models/shvan-92-low-poly-model-09d718c9cf72401b8534d265a06a803f"
+licencia = "CC-BY-4.0"
+giro_y = -90.0
+largo_m = 4.9
+materiales = {
+"Body": "pintura",
+"GENERIC_BADGES": "cromo",
+"Material_31": "omitir",
+"Numberplates": "placa",
+"RIMSTOCK_01": "textura",
+"SHVAN95_HEADLIGHTS": "textura",
+"UCB_BOTTOM": "textura",
+"UCB_GLASS_CLEAN": "vidrio"
+}
+omitir = PackedStringArray("interior", "seats", "gearknob", "steering", "dashboard", "doorcard", "_inner", "door_fr_ucb_bottom", "suspension", "exhaust", "engine_bay", "transfer_case")
+ruedas = PackedStringArray("wheel_")
+pintura = Color(0.85, 0.85, 0.82, 1)

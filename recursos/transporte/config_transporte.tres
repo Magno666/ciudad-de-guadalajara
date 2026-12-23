@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ConfigTransporte" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/transporte/config_transporte.gd" id="1"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/tren_ligero.tscn" id="2"]
+[ext_resource type="Resource" path="res://recursos/transporte/tren_carga.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+escena_carro_tren = ExtResource("2")
+tren_carga = ExtResource("3")
+con_macro = true
+con_parques = true
+con_estadios = true
+con_plazas = false
+con_ferrocarril = true
+con_paradas = true

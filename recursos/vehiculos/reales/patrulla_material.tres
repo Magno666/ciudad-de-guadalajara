@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://recursos/vehiculos/carro_real.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://recursos/vehiculos/reales/patrulla_atlas.png" id="2"]
+
+[resource]
+resource_name = "Pintura"
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/pintura = Color(0.930000, 0.940000, 0.950000, 1)
+shader_parameter/atlas = ExtResource("2")
+shader_parameter/franja_color = Color(0.070000, 0.170000, 0.500000, 1)
+shader_parameter/franja_y = Vector2(0.580000, 0.840000)

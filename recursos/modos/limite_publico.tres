@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="ConfigLimiteMapa" format=3]
+
+[ext_resource type="Script" path="res://scripts/modo/config_limite_mapa.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+centro_xz = Vector2(-14.3, -30.6)
+radio_m = 8000.0

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="ConfigVista" format=3]
+
+[ext_resource type="Script" path="res://scripts/vista/config_vista.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+nombre = "celular"
+etiqueta = "Celular"
+radio_carga_cuadros = 1
+radio_descarga_cuadros = 2
+factor_mobiliario = 0.45
+niebla_inicio_m = 120.0
+niebla_fin_m = 1200.0
+niebla_curva = 0.45
+niebla_densidad = 0.94
+camara_far_m = 1400.0
+sombras = false
+sombras_distancia_m = 40.0
+sombras_modo = 0
+sombras_tamano = 1024
+escala_3d = 0.65
+silueta = true
+silueta_radio_m = 1300.0
+silueta_detalle_m = 700.0
+niebla_fin_sin_silueta_m = 300.0

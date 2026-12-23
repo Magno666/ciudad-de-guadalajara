@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://recursos/vehiculos/carro_real.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://recursos/vehiculos/reales/taxi_atlas.png" id="2"]
+
+[resource]
+resource_name = "Pintura"
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/pintura = Color(0.900000, 0.710000, 0.200000, 1)
+shader_parameter/atlas = ExtResource("2")
+shader_parameter/franja_color = Color(0.080000, 0.200000, 0.550000, 1)
+shader_parameter/franja_y = Vector2(0.000000, 0.000000)

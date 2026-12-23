@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="EstacionRadio" format=3]
+
+[ext_resource type="Script" path="res://scripts/sonido/estacion_radio.gd" id="1"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/chapu_cancion_1.ogg" id="2"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/chapu_cancion_2.ogg" id="3"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/chapu_cancion_3.ogg" id="4"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/chapu_corte_1.ogg" id="5"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/chapu_corte_2.ogg" id="6"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/chapu_corte_3.ogg" id="7"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/chapu_corte_4.ogg" id="8"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Electro Chapu 107.7"
+lema = "Desde Chapultepec, donde el after empieza el martes"
+color = Color(0.850, 0.350, 1.000, 1)
+canciones = Array[AudioStream]([ExtResource("2"), ExtResource("3"), ExtResource("4")])
+titulos = PackedStringArray("«Glorieta en Loop» — Minerva Disco Club", "«Ácido de Jamaica» — Tejuino Techno", "«Atardecer en el Periférico» — Neón Tapatío")
+cortes = Array[AudioStream]([ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8")])
+textos_cortes = PackedStringArray("Electro Chapu, ciento siete punto siete. Música para manejar despacio por Chapultepec buscando dónde estacionarte.", "Café Tercera Ola. Nuestro café sabe a tierra, y eso es bueno. Pregúntale al barista, te va a explicar media hora.", "Son las tres de la mañana en Guadalajara. Si todavía vas manejando, saluda al de los hot dogs.", "Valet Parking El Ya Merito. Le cuidamos su carro, y a veces se lo regresamos.")
+canciones_por_corte = 1

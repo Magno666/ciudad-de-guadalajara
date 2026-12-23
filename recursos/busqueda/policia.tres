@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="ConfigEnemigo" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/combate/config_enemigo.gd" id="1"]
+[ext_resource type="Resource" path="res://recursos/personajes/ropa_policia.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Patrullero"
+vida = 70.0
+velocidad = 3.8
+vista = 60.0
+alcance = 1.2
+dano = 7.0
+cadencia = 1.1
+alcance_disparo = 45.0
+distancia_preferida = 11.0
+dano_disparo = 3.0
+cadencia_disparo = 1.3
+punteria = 0.5
+camiseta = Color(0.12, 0.19, 0.36, 1)
+short = Color(0.08, 0.1, 0.16, 1)
+tenis = Color(0.06, 0.06, 0.07, 1)
+detalle = Color(0.85, 0.7, 0.2, 1)
+ocre = Color(0.75, 0.6, 0.45, 1)
+ropa = ExtResource("2")

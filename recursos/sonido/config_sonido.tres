@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="ConfigSonido" format=3]
+
+[ext_resource type="Script" path="res://scripts/sonido/config_sonido.gd" id="1"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/motor_bajo.ogg" id="2"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/motor_carga.ogg" id="3"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/claxon.ogg" id="4"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/sirena.ogg" id="5"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/choque_1.ogg" id="6"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/choque_2.ogg" id="7"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/golpe_suave.ogg" id="8"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/paso_1.ogg" id="9"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/paso_2.ogg" id="10"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/paso_3.ogg" id="11"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/paso_4.ogg" id="12"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/ambiente_ciudad.ogg" id="13"]
+
+[resource]
+script = ExtResource("1")
+motor_bajo = ExtResource("2")
+motor_carga = ExtResource("3")
+claxon = ExtResource("4")
+sirena = ExtResource("5")
+choques = Array[AudioStream]([ExtResource("6"), ExtResource("7")])
+golpe_suave = ExtResource("8")
+pasos = Array[AudioStream]([ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12")])
+ambiente = ExtResource("13")

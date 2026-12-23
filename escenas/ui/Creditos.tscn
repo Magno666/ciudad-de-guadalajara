@@ -1,0 +1,82 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/creditos.gd" id="1"]
+
+[node name="Creditos" type="CanvasLayer"]
+process_mode = 3
+layer = 10
+script = ExtResource("1")
+
+[node name="Aviso" type="HBoxContainer" parent="."]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_bottom = -8.0
+grow_vertical = 0
+theme_override_constants/separation = 12
+
+[node name="Texto" type="Label" parent="Aviso"]
+layout_mode = 2
+mouse_filter = 2
+text = ""
+
+[node name="Boton" type="Button" parent="Aviso"]
+layout_mode = 2
+focus_mode = 0
+text = "Créditos"
+
+[node name="Pantalla" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Fondo" type="ColorRect" parent="Pantalla"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Panel" type="PanelContainer" parent="Pantalla"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = 40.0
+offset_right = -40.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Margen" type="MarginContainer" parent="Pantalla/Panel"]
+layout_mode = 2
+
+[node name="Columna" type="VBoxContainer" parent="Pantalla/Panel/Margen"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Titulo" type="Label" parent="Pantalla/Panel/Margen/Columna"]
+layout_mode = 2
+text = "Créditos"
+horizontal_alignment = 1
+
+[node name="Texto" type="RichTextLabel" parent="Pantalla/Panel/Margen/Columna"]
+layout_mode = 2
+size_flags_vertical = 3
+focus_mode = 2
+bbcode_enabled = true
+scroll_following = false
+selection_enabled = true
+
+[node name="Cerrar" type="Button" parent="Pantalla/Panel/Margen/Columna"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Cerrar"

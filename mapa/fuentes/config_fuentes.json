@@ -1,0 +1,672 @@
+{
+  "_nota": "Capas de datos abiertos del mapa (mapa/fuentes/). Ver mapa/fuentes/LEEME.md.",
+  "user_agent": "karavun-mapa/0.1",
+  "zoom_mosaicos": 14,
+  "zmg_bbox": [
+    20.3,
+    -103.75,
+    21.0,
+    -102.85
+  ],
+  "edificios": {
+    "_nota": "Huellas de edificios con ML. fuente: ms, google o ambas (principal gana). Limpieza: área en m2, simplificación Douglas-Peucker en m.",
+    "fuente": "ambas",
+    "principal": "google",
+    "area_min_m2": 15,
+    "area_max_m2": 60000,
+    "simplificar_m": 0.6,
+    "vertices_max": 16,
+    "altura_min_m": 2.5,
+    "altura_max_m": 250,
+    "ms": {
+      "lista_url": "https://minedbuildings.z5.web.core.windows.net/global-buildings/dataset-links.csv",
+      "confianza_min": 0.0,
+      "atribucion": "Microsoft Global ML Building Footprints, licencia ODbL 1.0 (https://github.com/microsoft/GlobalMLBuildingFootprints)"
+    },
+    "google": {
+      "tile_url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_4_gzip/843_buildings.csv.gz",
+      "confianza_min": 0.70,
+      "atribucion": "Google Open Buildings v3, licencia CC BY 4.0 (https://sites.research.google/open-buildings/)"
+    }
+  },
+  "denue": {
+    "_nota": "DENUE de INEGI (padrón oficial de negocios). Solo se guarda ubicación, giro SCIAN, tamaño y datos de zona; NUNCA nombre, razón social, teléfono, correo, web ni número exterior (ver LEEME.md).",
+    "url": "https://www.inegi.org.mx/contenidos/masiva/denue/denue_14_csv.zip",
+    "municipios": {
+      "039": "Guadalajara",
+      "120": "Zapopan",
+      "098": "San Pedro Tlaquepaque",
+      "101": "Tonalá",
+      "097": "Tlajomulco de Zúñiga",
+      "070": "El Salto",
+      "051": "Juanacatlán",
+      "044": "Ixtlahuacán de los Membrillos",
+      "124": "Zapotlanejo",
+      "002": "Acatlán de Juárez"
+    },
+    "atribucion": "Fuente: INEGI, Directorio Estadístico Nacional de Unidades Económicas (DENUE), 11/2026. Términos de Libre Uso de la Información del INEGI (https://www.inegi.org.mx/inegi/terminos.html)"
+  },
+  "denue_giros": {
+    "_nota": "SCIAN 2018 -> giro (fachada). La clave es un prefijo del código; gana el más largo. Si el giro no está en config_mapa.json locales.nombres no hay fachada todavía: el edificio queda con planta baja genérica y el giro sale en el reporte (mapa/fuentes/denue/capa/reporte_giros.json).",
+    "distancia_max_m": 14,
+    "_nota_busqueda": "Si no hay frente libre a distancia_max_m, se busca el frente libre más cercano de la misma manzana (sin cruzar una calle) hasta distancia_manzana_m. Cada edificio aguanta un local por cada ancho_local_m de su frente (varios locales por edificio).",
+    "distancia_manzana_m": 30,
+    "ancho_local_m": 4.5,
+    "_nota_frente": "Frente mínimo del edificio para poner un local (frente_min_local_m) y para los giros grandes de gancho.no_subdividir_giros (escuela, templo, hospital...: frente_min_grande_m).",
+    "frente_min_local_m": 3.0,
+    "frente_min_grande_m": 9.0,
+    "_nota_grandes": "Los giros de gancho.no_subdividir_giros (escuela, templo, hospital...) se quedan con el edificio entero (sin otros locales) y, si la huella no trae altura (Google/Microsoft o relleno), toman estos pisos.",
+    "pisos_grandes": {"escuela": 2, "templo": 3, "hospital": 3, "oficina_gobierno": 2, "taller_fabrica": 2, "bodega_mayoreo": 2, "supermercado": 2, "mercado_1": 2, "salon_fiestas": 1, "gasolinera": 1, "estacionamiento": 2},
+    "distancia_duplicado_osm_m": 15,
+    "cencom": {
+      "MERCADO PUBLICO": [
+        "mercado_1"
+      ],
+      "CENTRAL DE ABASTO": [
+        "mercado_1"
+      ],
+      "CENTRO Y PLAZA COMERCIAL": [
+        "plaza_1"
+      ]
+    },
+    "scian": {
+      "461110": [
+        "abarrotes_1",
+        "abarrotes_2"
+      ],
+      "461121": [
+        "carniceria_1"
+      ],
+      "461122": [
+        "polleria_1"
+      ],
+      "461123": [
+        "mariscos_1"
+      ],
+      "461130": [
+        "fruteria_1",
+        "recauderia_1"
+      ],
+      "461140": [
+        "recauderia_1"
+      ],
+      "461150": [
+        "cremeria_1"
+      ],
+      "461160": [
+        "dulceria_1"
+      ],
+      "461170": [
+        "neveria_1"
+      ],
+      "461190": [
+        "abarrotes_1",
+        "abarrotes_2"
+      ],
+      "461211": [
+        "vinos_licores"
+      ],
+      "461212": [
+        "deposito_cerveza"
+      ],
+      "461213": [
+        "purificadora_1"
+      ],
+      "461220": [
+        "abarrotes_1"
+      ],
+      "462111": [
+        "supermercado"
+      ],
+      "462112": [
+        "abarrotes_2",
+        "abarrotes_1"
+      ],
+      "462210": [
+        "depto_1"
+      ],
+      "463111": [
+        "merceria_1"
+      ],
+      "463112": [
+        "merceria_1"
+      ],
+      "463113": [
+        "merceria_1"
+      ],
+      "4632": [
+        "ropa_1",
+        "ropa_2"
+      ],
+      "463215": [
+        "joyeria_1"
+      ],
+      "463217": [
+        "abarrotes_1"
+      ],
+      "463310": [
+        "zapateria_1",
+        "zapateria_2"
+      ],
+      "464111": [
+        "farmacia_1",
+        "farmacia_2"
+      ],
+      "464112": [
+        "farmacia_2",
+        "farmacia_1"
+      ],
+      "464113": [
+        "naturista"
+      ],
+      "464121": [
+        "optica_1"
+      ],
+      "464122": [
+        "farmacia_1"
+      ],
+      "465111": [
+        "perfumeria"
+      ],
+      "465112": [
+        "joyeria_1"
+      ],
+      "465211": [
+        "regalos_1"
+      ],
+      "465212": [
+        "jugueteria"
+      ],
+      "465213": [
+        "bicicletas_1"
+      ],
+      "465215": [
+        "deportes"
+      ],
+      "465216": [
+        "regalos_1"
+      ],
+      "465311": [
+        "papeleria_1",
+        "papeleria_2"
+      ],
+      "465312": [
+        "libreria_1"
+      ],
+      "465313": [
+        "papeleria_1"
+      ],
+      "465911": [
+        "veterinaria_1"
+      ],
+      "465912": [
+        "regalos_1"
+      ],
+      "465913": [
+        "regalos_1"
+      ],
+      "465914": [
+        "desechables"
+      ],
+      "465915": [
+        "regalos_1"
+      ],
+      "465919": [
+        "bazar_1"
+      ],
+      "466111": [
+        "muebleria_1"
+      ],
+      "466112": [
+        "electronica_1"
+      ],
+      "466113": [
+        "muebleria_1"
+      ],
+      "466114": [
+        "bazar_1"
+      ],
+      "466211": [
+        "electronica_1"
+      ],
+      "466212": [
+        "celulares_1"
+      ],
+      "466311": [
+        "muebleria_1"
+      ],
+      "466312": [
+        "floreria_1"
+      ],
+      "466313": [
+        "bazar_1"
+      ],
+      "466314": [
+        "electronica_1"
+      ],
+      "466319": [
+        "regalos_1"
+      ],
+      "466410": [
+        "bazar_1"
+      ],
+      "467111": [
+        "ferreteria_1",
+        "ferreteria_2",
+        "tlapaleria_1"
+      ],
+      "467112": [
+        "materiales_construccion"
+      ],
+      "467113": [
+        "tlapaleria_1"
+      ],
+      "467114": [
+        "vidrieria"
+      ],
+      "467115": [
+        "articulos_limpieza"
+      ],
+      "467116": [
+        "materiales_construccion"
+      ],
+      "467117": [
+        "ferreteria_2"
+      ],
+      "468111": [
+        "agencia_autos_1"
+      ],
+      "468112": [
+        "agencia_autos_1"
+      ],
+      "468211": [
+        "refaccionaria_1"
+      ],
+      "468212": [
+        "refaccionaria_1"
+      ],
+      "468213": [
+        "vulcanizadora_1"
+      ],
+      "468311": [
+        "motos"
+      ],
+      "468319": [
+        "motos"
+      ],
+      "468411": [
+        "gasolinera"
+      ],
+      "468412": [
+        "gasolinera"
+      ],
+      "468413": [
+        "gasolinera"
+      ],
+      "468420": [
+        "refaccionaria_1"
+      ],
+      "43": [
+        "bodega_mayoreo"
+      ],
+      "431110": [
+        "abarrotes_2"
+      ],
+      "311812": [
+        "panaderia_1"
+      ],
+      "311811": [
+        "panaderia_1"
+      ],
+      "311830": [
+        "tortilleria_1",
+        "tortilleria_2"
+      ],
+      "311520": [
+        "neveria_1"
+      ],
+      "311910": [
+        "dulceria_1"
+      ],
+      "312112": [
+        "purificadora_1"
+      ],
+      "722110": [
+        "restaurante_1"
+      ],
+      "722511": [
+        "cocina_economica_1",
+        "restaurante_1"
+      ],
+      "722512": [
+        "mariscos_1",
+        "mariscos_2"
+      ],
+      "722513": [
+        "tacos_1",
+        "tortas_ahogadas_1",
+        "pozoleria_1",
+        "birria_1",
+        "birria_2"
+      ],
+      "722514": [
+        "tacos_1",
+        "tacos_2",
+        "tortas_ahogadas_1"
+      ],
+      "722515": [
+        "cafe_1",
+        "neveria_1",
+        "jugos_1",
+        "tejuino_1"
+      ],
+      "722516": [
+        "restaurante_1"
+      ],
+      "722517": [
+        "pizzeria_1",
+        "polleria_1"
+      ],
+      "722518": [
+        "cocina_economica_1"
+      ],
+      "722519": [
+        "cocina_economica_1",
+        "tacos_2"
+      ],
+      "7223": [
+        "cocina_economica_1"
+      ],
+      "722411": [
+        "bar_1"
+      ],
+      "722412": [
+        "bar_1",
+        "cantina_1"
+      ],
+      "7211": [
+        "hotel_1"
+      ],
+      "7213": [
+        "hotel_1"
+      ],
+      "812110": [
+        "estetica_1",
+        "estetica_2",
+        "peluqueria_1"
+      ],
+      "812210": [
+        "lavanderia_1"
+      ],
+      "812410": [
+        "estacionamiento"
+      ],
+      "811111": [
+        "taller_mecanico_1"
+      ],
+      "81111": [
+        "taller_mecanico_1"
+      ],
+      "811121": [
+        "hojalateria"
+      ],
+      "811122": [
+        "taller_mecanico_1"
+      ],
+      "811191": [
+        "vulcanizadora_1"
+      ],
+      "811192": [
+        "lavado_autos_1"
+      ],
+      "811199": [
+        "taller_mecanico_1"
+      ],
+      "811211": [
+        "electronica_1"
+      ],
+      "811219": [
+        "electronica_1",
+        "celulares_1"
+      ],
+      "811410": [
+        "electronica_1"
+      ],
+      "811420": [
+        "muebleria_1"
+      ],
+      "811430": [
+        "zapateria_1"
+      ],
+      "811491": [
+        "cerrajeria_1"
+      ],
+      "811492": [
+        "motos"
+      ],
+      "811493": [
+        "bicicletas_1"
+      ],
+      "811499": [
+        "sastreria_1"
+      ],
+      "315225": [
+        "sastreria_1"
+      ],
+      "561431": [
+        "papeleria_1"
+      ],
+      "561432": [
+        "ciber_1"
+      ],
+      "323119": [
+        "imprenta"
+      ],
+      "541941": [
+        "veterinaria_1"
+      ],
+      "6211": [
+        "consultorio_1"
+      ],
+      "6212": [
+        "consultorio_1"
+      ],
+      "6213": [
+        "consultorio_1"
+      ],
+      "6214": [
+        "consultorio_1"
+      ],
+      "6215": [
+        "laboratorio"
+      ],
+      "6221": [
+        "hospital"
+      ],
+      "6222": [
+        "hospital"
+      ],
+      "6223": [
+        "hospital"
+      ],
+      "713943": [
+        "gimnasio_1"
+      ],
+      "713941": [
+        "gimnasio_1"
+      ],
+      "611621": [
+        "gimnasio_1"
+      ],
+      "713120": [
+        "ciber_1"
+      ],
+      "713291": [
+        "papeleria_2"
+      ],
+      "5221": [
+        "banco_1"
+      ],
+      "5222": [
+        "banco_1"
+      ],
+      "522320": [
+        "banco_1"
+      ],
+      "522452": [
+        "casa_empeno"
+      ],
+      "561510": [
+        "agencia_viajes"
+      ],
+      "531113": [
+        "salon_fiestas"
+      ],
+      "61": [
+        "escuela"
+      ],
+      "813210": [
+        "templo"
+      ],
+      "93": [
+        "oficina_gobierno"
+      ],
+      "541": [
+        "despacho"
+      ],
+      "31": [
+        "taller_fabrica"
+      ],
+      "32": [
+        "taller_fabrica"
+      ],
+      "33": [
+        "taller_fabrica"
+      ],
+      "332320": [
+        "herreria"
+      ],
+      "337120": [
+        "carpinteria"
+      ],
+      "321910": [
+        "carpinteria"
+      ],
+      "811312": [
+        "taller_fabrica"
+      ],
+      "811314": [
+        "taller_fabrica"
+      ],
+      "531210": [
+        "despacho"
+      ],
+      "531311": [
+        "despacho"
+      ],
+      "531319": [
+        "despacho"
+      ],
+      "524210": [
+        "despacho"
+      ],
+      "561110": [
+        "despacho"
+      ],
+      "813230": [
+        "despacho"
+      ],
+      "813120": [
+        "despacho"
+      ],
+      "813110": [
+        "despacho"
+      ],
+      "236111": [
+        "despacho"
+      ],
+      "236221": [
+        "despacho"
+      ],
+      "236211": [
+        "despacho"
+      ],
+      "238210": [
+        "despacho"
+      ],
+      "811129": [
+        "hojalateria"
+      ],
+      "713991": [
+        "cantina_1"
+      ],
+      "523122": [
+        "banco_1"
+      ],
+      "532110": [
+        "agencia_autos_1"
+      ],
+      "532282": [
+        "salon_fiestas"
+      ],
+      "492110": [
+        "bodega_mayoreo"
+      ],
+      "492210": [
+        "bodega_mayoreo"
+      ],
+      "484129": [
+        "bodega_mayoreo"
+      ],
+      "488519": [
+        "bodega_mayoreo"
+      ]
+    }
+  },
+  "colonias": {
+    "_nota": "Rejilla de zonas (colonia, CP, municipio). paso_grados 0.0005 = ~52 m x 55 m en GDL.",
+    "paso_grados": 0.0005,
+    "radio_m": 250,
+    "vecinos": 9,
+    "suavizado_m": 20,
+    "osm_radio_m": 400
+  },
+  "numeracion": {
+    "_nota": "Rangos de número exterior por tramo de calle, agregados (nunca el número de un negocio). Ajuste lineal local por calle.",
+    "distancia_max_m": 40,
+    "ventana_m": 250,
+    "min_registros": 3,
+    "min_concordancia": 0.75,
+    "pendiente_min": 0.05,
+    "pendiente_max": 12,
+    "residuo_max": 60,
+    "num_max": 20000,
+    "_nota_suavizado": "Después del ajuste, los tramos que se tocan comparten el número del nodo y la calle se hace monótona sobre su eje (regresión isotónica). Se parte donde la numeración se reinicia: caída de más de max(reinicio_min, reinicio_frac * número). salto_max: diferencia en un nodo que cuenta como salto en el reporte.",
+    "salto_max": 10,
+    "reinicio_min": 50,
+    "reinicio_frac": 0.4
+  },
+  "gancho": {
+    "_nota": "Huellas ML: fracción máxima (de puntos de muestra) que puede caer sobre un edificio OSM o sobre una calle; si pasa, se descarta. Google entra desde edificios.google.confianza_min (0.70) solo en la ciudad densa (misma regla de densidad de calles que el relleno); fuera, desde confianza_min_rural.",
+    "traslape_max": 0.25,
+    "confianza_min_rural": 0.75,
+    "_nota_manzanas": "Arreglos de manzana (mapa/fuentes/manzanas.py). adelantar: fachada de la huella al paño de la banqueta si quedó metida hasta adelantar_max_m. lote_*: huellas ML de más de lote_area_min_m2 o con un frente de más de lote_frente_min_m (hasta lote_area_max_m2) se parten en lotes por fachada de lote_ancho_m de frente y lote_fondo_m de fondo, salvo que adentro haya un negocio DENUE de no_subdividir_giros con estrato >= no_subdividir_estrato. hueco_*: casas pegadas en huecos de hilera de hueco_min_m a hueco_max_m; hasta hueco_denso_max_m si el frente alrededor está lleno en hueco_denso_lleno.",
+    "arreglar_manzanas": true,
+    "adelantar_max_m": 3.5,
+    "lote_area_min_m2": 450,
+    "lote_area_max_m2": 20000,
+    "lote_frente_min_m": 20,
+    "lote_frente_dist_m": 8,
+    "lote_ancho_m": [6, 15],
+    "lote_fondo_m": [14, 26],
+    "lote_area_minima_m2": 12,
+    "no_subdividir_giros": ["escuela", "hospital", "supermercado", "taller_fabrica", "bodega_mayoreo", "templo", "oficina_gobierno", "plaza_1", "mercado_1", "depto_1", "hotel_1", "estacionamiento", "gasolinera", "salon_fiestas"],
+    "no_subdividir_estrato": 4,
+    "hueco_min_m": 0.8,
+    "hueco_max_m": 10,
+    "hueco_denso_max_m": 36,
+    "hueco_denso_lleno": 0.5,
+    "hueco_fondo_m": [6, 18],
+    "hueco_traslape_max": 0.12
+  }
+}

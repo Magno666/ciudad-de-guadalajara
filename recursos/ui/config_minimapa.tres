@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="ConfigMinimapa" format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/config_minimapa.gd" id="1"]
+[ext_resource type="Texture2D" path="res://recursos/ui/marco_minimapa.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+marco = ExtResource("2")

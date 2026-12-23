@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="ConfigEconomia" format=3]
+
+[ext_resource type="Script" path="res://scripts/economia/config_economia.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/economia/giro_tienda.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/economia/lugar_economia.gd" id="3"]
+
+[sub_resource type="Resource" id="agencia"]
+script = ExtResource("2")
+tipo = "agencia"
+nombre = "Agencia de autos"
+giros = PackedStringArray("agencia_autos_1")
+color = Color(0.4, 0.75, 1, 1)
+a_pie = true
+en_carro = true
+
+[sub_resource type="Resource" id="taller"]
+script = ExtResource("2")
+tipo = "taller"
+nombre = "Taller El Ponchado"
+giros = PackedStringArray("taller_mecanico_1", "vulcanizadora_1", "refaccionaria_1")
+color = Color(1, 0.6, 0.2, 1)
+a_pie = false
+en_carro = true
+texto_no_se_puede = "llega en carro"
+
+[sub_resource type="Resource" id="ropa"]
+script = ExtResource("2")
+tipo = "ropa"
+nombre = "Ropa y tenis La Pasarela"
+giros = PackedStringArray("ropa_1", "ropa_2", "zapateria_1", "zapateria_2")
+color = Color(1, 0.55, 0.8, 1)
+a_pie = true
+en_carro = false
+texto_no_se_puede = "bájate del carro"
+
+[sub_resource type="Resource" id="gimnasio"]
+script = ExtResource("2")
+tipo = "gimnasio"
+nombre = "Gym Genética Ancestral"
+giros = PackedStringArray("gimnasio_1")
+color = Color(0.75, 0.6, 1, 1)
+a_pie = true
+en_carro = false
+texto_no_se_puede = "bájate del carro"
+
+[sub_resource type="Resource" id="fonda"]
+script = ExtResource("2")
+tipo = "fonda"
+nombre = "Fonda y tacos"
+giros = PackedStringArray("tacos_1", "tacos_2", "birria_1", "birria_2", "cocina_economica_1", "tortas_ahogadas_1", "pozoleria_1")
+color = Color(1, 0.85, 0.35, 1)
+a_pie = true
+en_carro = false
+texto_no_se_puede = "bájate del carro"
+
+[sub_resource type="Resource" id="agencia_centro"]
+script = ExtResource("3")
+id = "agencia_centro"
+tipo = "agencia"
+nombre = "Agencia de autos del Centro"
+colonia = "Centro"
+posicion = Vector2(119.6, 46)
+rumbo_grados = 93.0
+
+[sub_resource type="Resource" id="guarida_analco"]
+script = ExtResource("3")
+id = "guarida_analco"
+tipo = "guarida"
+nombre = "Casa"
+colonia = "Analco"
+posicion = Vector2(714.3, 765)
+rumbo_grados = -21.0
+precio = 18000
+
+[sub_resource type="Resource" id="guarida_santa_tere"]
+script = ExtResource("3")
+id = "guarida_santa_tere"
+tipo = "guarida"
+nombre = "Casa"
+colonia = "Santa Tere"
+posicion = Vector2(-1767, -510.8)
+rumbo_grados = 90.0
+precio = 25000
+
+[sub_resource type="Resource" id="guarida_americana"]
+script = ExtResource("3")
+id = "guarida_americana"
+tipo = "guarida"
+nombre = "Casa"
+colonia = "Americana"
+posicion = Vector2(-1571.6, 241.6)
+rumbo_grados = -178.0
+precio = 40000
+
+[sub_resource type="Resource" id="guarida_oblatos"]
+script = ExtResource("3")
+id = "guarida_oblatos"
+tipo = "guarida"
+nombre = "Casa"
+colonia = "Oblatos"
+posicion = Vector2(5422.3, -1239)
+rumbo_grados = 125.0
+precio = 12000
+
+[sub_resource type="Resource" id="licenciado_centro"]
+script = ExtResource("3")
+id = "licenciado_centro"
+tipo = "soborno"
+nombre = "Licenciado"
+colonia = "Centro (afuera de la presidencia)"
+posicion = Vector2(35.6, -86.9)
+rumbo_grados = -90.0
+
+[resource]
+script = ExtResource("1")
+giros = Array[ExtResource("2")]([SubResource("agencia"), SubResource("taller"), SubResource("ropa"), SubResource("gimnasio"), SubResource("fonda")])
+lugares_fijos = Array[ExtResource("3")]([SubResource("agencia_centro")])
+guaridas = Array[ExtResource("3")]([SubResource("guarida_analco"), SubResource("guarida_santa_tere"), SubResource("guarida_americana"), SubResource("guarida_oblatos")])
+sobornos = Array[ExtResource("3")]([SubResource("licenciado_centro")])

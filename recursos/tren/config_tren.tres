@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ConfigTren" format=3]
+
+[ext_resource type="Script" path="res://scripts/tren/config_tren.gd" id="1"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/tren_ligero.tscn" id="2"]
+[ext_resource type="Resource" path="res://recursos/economia/config_economia.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+pasaje = 10
+estrellas_bloqueo = 2
+escena_tren = ExtResource("2")
+config_menu = ExtResource("3")

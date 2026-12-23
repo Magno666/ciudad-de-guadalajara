@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ConfigPeatones" format=3]
+
+[ext_resource type="Script" path="res://scripts/npc/config_peatones.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/npc/tipo_peaton.gd" id="2"]
+[ext_resource type="Resource" path="res://recursos/peatones/tipos/senora_mandado.tres" id="t1"]
+[ext_resource type="Resource" path="res://recursos/peatones/tipos/godinez.tres" id="t2"]
+[ext_resource type="Resource" path="res://recursos/peatones/tipos/estudiante.tres" id="t3"]
+[ext_resource type="Resource" path="res://recursos/peatones/tipos/muchacha.tres" id="t4"]
+[ext_resource type="Resource" path="res://recursos/peatones/tipos/abuelito.tres" id="t5"]
+[ext_resource type="Resource" path="res://recursos/peatones/tipos/vendedor.tres" id="t6"]
+[ext_resource type="Resource" path="res://recursos/peatones/tipos/albanil.tres" id="t7"]
+[ext_resource type="Resource" path="res://recursos/peatones/tipos/deportista.tres" id="t8"]
+[ext_resource type="Resource" path="res://recursos/peatones/tipos/nino_escolar.tres" id="t9"]
+[ext_resource type="Resource" path="res://recursos/peatones/tipos/teporocho.tres" id="t10"]
+
+[resource]
+script = ExtResource("1")
+tipos = Array[ExtResource("2")]([ExtResource("t1"), ExtResource("t2"), ExtResource("t3"), ExtResource("t4"), ExtResource("t5"), ExtResource("t6"), ExtResource("t7"), ExtResource("t8"), ExtResource("t9"), ExtResource("t10")])

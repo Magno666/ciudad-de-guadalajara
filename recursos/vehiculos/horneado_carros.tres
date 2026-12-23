@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ConfigHorneadoCarros" format=3]
+
+[ext_resource type="Script" path="res://scripts/herramientas/config_horneado_carros.gd" id="1"]
+[ext_resource type="Shader" path="res://recursos/vehiculos/carro.gdshader" id="2"]
+
+[resource]
+script = ExtResource("1")
+shader = ExtResource("2")
+modelos = PackedStringArray("compacto", "sedan", "taxi", "pickup", "patrulla", "combi", "camion_urbano", "moto_reparto", "bici_publica", "tren_ligero")

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="EstacionRadio" format=3]
+
+[ext_resource type="Script" path="res://scripts/sonido/estacion_radio.gd" id="1"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/chismografo_corte_1.ogg" id="2"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/chismografo_corte_2.ogg" id="3"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/chismografo_corte_3.ogg" id="4"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/chismografo_corte_4.ogg" id="5"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/chismografo_corte_5.ogg" id="6"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/chismografo_corte_6.ogg" id="7"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/chismografo_corte_7.ogg" id="8"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/chismografo_corte_8.ogg" id="9"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/chismografo_corte_9.ogg" id="10"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Chismógrafo 1460 AM"
+lema = "Noticias, tráfico y lo que se dice en la tiendita"
+color = Color(0.950, 0.950, 0.950, 1)
+canciones = Array[AudioStream]([])
+titulos = PackedStringArray()
+cortes = Array[AudioStream]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10")])
+textos_cortes = PackedStringArray("Chismógrafo, mil cuatrocientos sesenta, AM. La hora golden.", "En noticias: el bache de Avenida Vallarta cumplió quince años. Vecinos le organizaron fiesta con mariachi.", "Tráfico: el Periférico sigue en obras. Fuentes cercanas confirman que va a seguir en obras.", "Insólito: el Tren Ligero llegó a tiempo. Las autoridades ya investigan qué salió mal.", "Mueblería La Calzada. Salas, comedores y roperos que pesan más que tu deuda. Facilidades de pago hasta el dos mil cincuenta.", "Clima: en Guadalajara hace calor. En la noche, también. Lleve su suéter de todos modos, por si acaso.", "Deportes: el Real Mandil perdió otra vez, pero jugó bonito. La afición pide paciencia. La directiva pide tortas.", "Seguros Ya Valió. Cobertura contra baches, topes y el que se pasa el alto. Porque en esta ciudad, ya valió.", "Exclusiva: una señora de Tlaquepaque asegura haber encontrado estacionamiento en el centro a la primera. La ciencia no lo explica.")
+canciones_por_corte = 0

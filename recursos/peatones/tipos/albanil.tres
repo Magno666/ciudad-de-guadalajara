@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="TipoPeaton" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/npc/tipo_peaton.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+nombre = "albanil"
+peso = 6.0
+playera = PackedColorArray(0.6039, 0.5804, 0.5412, 1, 0.7098, 0.6471, 0.5412, 1, 0.6588, 0.4118, 0.3529, 1, 0.7882, 0.5608, 0.3529, 1, 0.5412, 0.5647, 0.5961, 1, 0.7412, 0.7137, 0.651, 1)
+pantalon = PackedColorArray(0.4353, 0.4549, 0.502, 1, 0.4902, 0.4549, 0.4078, 1, 0.3725, 0.4, 0.451, 1, 0.5412, 0.4902, 0.4078, 1)
+zapatos = PackedColorArray(0.3569, 0.2745, 0.1961, 1, 0.2902, 0.2275, 0.1647, 1)
+accesorio_a = PackedColorArray(0.6902, 0.6588, 0.5961, 1, 0.7529, 0.4157, 0.2275, 1, 0.4157, 0.4784, 0.5412, 1, 0.8471, 0.8157, 0.7529, 1)
+accesorio_b = PackedColorArray(0.3569, 0.2745, 0.1961, 1)
+accesorios = PackedStringArray("gorra")
+accesorios_azar = PackedStringArray("panza")
+probabilidad_azar = 0.3
+alto = Vector2(0.92, 1.02)
+ancho = Vector2(1.02, 1.14)
+cuerpos = PackedStringArray("p_albanil")
+tenir_arriba = 0.6
+tenir_abajo = 0.7

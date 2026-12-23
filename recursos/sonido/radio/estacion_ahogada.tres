@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="EstacionRadio" format=3]
+
+[ext_resource type="Script" path="res://scripts/sonido/estacion_radio.gd" id="1"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/ahogada_cancion_1.ogg" id="2"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/ahogada_cancion_2.ogg" id="3"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/ahogada_cancion_3.ogg" id="4"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/ahogada_corte_1.ogg" id="5"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/ahogada_corte_2.ogg" id="6"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/ahogada_corte_3.ogg" id="7"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/ahogada_corte_4.ogg" id="8"]
+
+[resource]
+script = ExtResource("1")
+nombre = "La Ahogada 104.9"
+lema = "Puro banda y norteño, bien bañado en salsa"
+color = Color(0.950, 0.450, 0.200, 1)
+canciones = Array[AudioStream]([ExtResource("2"), ExtResource("3"), ExtResource("4")])
+titulos = PackedStringArray("«El Corrido del Bache de Vallarta» — Banda La Salsa Picosa", "«Mi Troca No Arranca (Pero Te Quiero)» — Los Cuates del Periférico", "«Vals de la Calandria Perdida» — Mariachi-Banda Los de Tonalá Nomás")
+cortes = Array[AudioStream]([ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8")])
+textos_cortes = PackedStringArray("Estás escuchando La Ahogada, ciento cuatro punto nueve. La que te moja el bolillo.", "Tortas Ahogadas El Chorreado. Te ahogamos la torta, no los sueños. Pida su bolsita de salsa extra.", "Saludos a toda la raza que va atorada en López Mateos. Ánimo, compa, ya merito.", "Llantera El Ponchado de Zapopan. Si el bache te ganó, nosotros te desquitamos. Abierto veinticuatro horas, casi.")
+canciones_por_corte = 1

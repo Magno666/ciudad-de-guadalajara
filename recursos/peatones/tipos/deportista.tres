@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="TipoPeaton" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/npc/tipo_peaton.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+nombre = "deportista"
+peso = 5.0
+playera = PackedColorArray(0.8784, 0.1882, 0.4784, 1, 0.1804, 0.7686, 0.7137, 1, 0.6431, 0.8314, 0.2353, 1, 0.1098, 0.1098, 0.1098, 1, 0.9569, 0.9569, 0.9569, 1, 1, 0.4824, 0.1608, 1)
+pantalon = PackedColorArray(0.102, 0.102, 0.1176, 1, 0.1333, 0.1882, 0.2902, 1, 0.2902, 0.2902, 0.3216, 1)
+piernas_descubiertas = true
+calcetas = PackedColorArray(0.9569, 0.9569, 0.9569, 1)
+zapatos = PackedColorArray(0.9569, 0.9569, 0.9569, 1, 1, 0.3098, 0.5412, 1, 0.3529, 0.8196, 0.9098, 1, 0.7843, 0.9412, 0.2353, 1)
+pelo = PackedColorArray(0.08627, 0.07059, 0.05882, 1, 0.1686, 0.1137, 0.08235, 1, 0.2902, 0.1882, 0.1255, 1, 0.4784, 0.3137, 0.1882, 1)
+accesorio_a = PackedColorArray(0.1098, 0.1098, 0.1098, 1, 0.8784, 0.1882, 0.4784, 1, 0.9569, 0.9569, 0.9569, 1)
+accesorio_b = PackedColorArray(0.1098, 0.1098, 0.1098, 1)
+accesorios = PackedStringArray("chongo")
+accesorios_azar = PackedStringArray("gorra")
+probabilidad_azar = 0.3
+alto = Vector2(0.92, 1.0)
+ancho = Vector2(0.86, 0.94)
+cuerpos = PackedStringArray("p_deportista")

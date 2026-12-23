@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="ConfigCarroReal" format=3]
+
+[ext_resource type="Script" path="res://scripts/herramientas/config_carro_real.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+tipo = "compacto"
+archivo = "sigil07.glb"
+masa_kg = 1150.0
+nombre_original = "Sigil '07 - Low poly model"
+autor = "Daniel Zhabotinsky"
+url = "https://sketchfab.com/3d-models/sigil-07-low-poly-model-22abe5284d4c4b55920b8462eb24a8c1"
+licencia = "CC-BY-4.0"
+giro_y = 180.0
+largo_m = 4.2
+materiales = {
+"Chrome_lights": "cromo",
+"body": "pintura",
+"bottom": "textura",
+"chrome": "cromo",
+"glass": "vidrio",
+"grill": "textura",
+"headlight_glass": "textura",
+"plastic": "oscuro",
+"rimstock_14": "textura",
+"void": "oscuro"
+}
+omitir = PackedStringArray("interior")
+ruedas = PackedStringArray("wheel_")
+pintura = Color(0.16, 0.34, 0.62, 1)

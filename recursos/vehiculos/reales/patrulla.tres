@@ -1,0 +1,60 @@
+[gd_resource type="Resource" script_class="ConfigCarroReal" format=3]
+
+[ext_resource type="Script" path="res://scripts/herramientas/config_carro_real.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+tipo = "patrulla"
+archivo = "urban10.glb"
+masa_kg = 1800.0
+nombre_original = "Urban '10 - Low poly model"
+autor = "Daniel Zhabotinsky"
+url = "https://sketchfab.com/3d-models/urban-10-low-poly-model-2866efdfa943484391ef8313768e074d"
+licencia = "CC-BY-4.0"
+giro_y = -90.0
+largo_m = 4.6
+materiales = {
+"WX220_tier_1t": "textura",
+"dust_body": "pintura",
+"dust_bottom": "textura",
+"dust_glass": "vidrio",
+"dust_glass_rim": "oscuro",
+"dust_headlights": "textura",
+"dust_void": "oscuro"
+}
+omitir = PackedStringArray("interior")
+ruedas = PackedStringArray("wheels")
+pintura = Color(0.93, 0.94, 0.95, 1)
+franja_y = Vector2(0.58, 0.84)
+franja_color = Color(0.07, 0.17, 0.5, 1)
+calcas = Array[Dictionary]([{
+"centro": Vector2(0.1, 0.71),
+"imagen": "res://recursos/vehiculos/reales/calcas/patrulla_puerta.png",
+"lado": "izq",
+"tam": Vector2(1.25, 0.235)
+}, {
+"centro": Vector2(0.1, 0.71),
+"imagen": "res://recursos/vehiculos/reales/calcas/patrulla_puerta.png",
+"lado": "der",
+"tam": Vector2(1.25, 0.235)
+}, {
+"centro": Vector2(0, 1.0),
+"imagen": "res://recursos/vehiculos/reales/calcas/patrulla_numero.png",
+"lado": "atras",
+"tam": Vector2(0.6, 0.22)
+}])
+cajas = Array[Dictionary]([{
+"centro": Vector3(0, 1.68, 0.2),
+"color": Color(0.1, 0.1, 0.11, 1),
+"tam": Vector3(1.2, 0.08, 0.3)
+}, {
+"centro": Vector3(-0.3, 1.76, 0.2),
+"color": Color(0.15, 0.3, 1, 1),
+"rugosidad": 0.15,
+"tam": Vector3(0.56, 0.1, 0.24)
+}, {
+"centro": Vector3(0.3, 1.76, 0.2),
+"color": Color(1, 0.12, 0.1, 1),
+"rugosidad": 0.15,
+"tam": Vector3(0.56, 0.1, 0.24)
+}])

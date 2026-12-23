@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="RopaPersonaje" format=3]
+
+[ext_resource type="Script" path="res://scripts/personajes/ropa_personaje.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+variante = "policia"
+camiseta = Color(0.1059, 0.1647, 0.2902, 1)
+short = Color(0.0902, 0.1255, 0.2275, 1)
+tenis = Color(0.06667, 0.06667, 0.06667, 1)
+marino = Color(0.7882, 0.6353, 0.1529, 1)
+tenir_arriba = 1.0
+tenir_abajo = 1.0
+tenir_zapatos = 0.0
+numero = -1

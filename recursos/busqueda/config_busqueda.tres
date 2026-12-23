@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ConfigBusqueda" format=3]
+
+[ext_resource type="Script" path="res://scripts/busqueda/config_busqueda.gd" id="1"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/reales/patrulla.tscn" id="2"]
+[ext_resource type="Resource" path="res://recursos/vehiculos/config_patrulla.tres" id="3"]
+[ext_resource type="Resource" path="res://recursos/busqueda/policia.tres" id="4"]
+[ext_resource type="Resource" path="res://recursos/combate/armas/pistola.tres" id="5"]
+[ext_resource type="PackedScene" path="res://escenas/vehiculos/modelos/pickup.tscn" id="6"]
+[ext_resource type="Resource" path="res://recursos/vehiculos/config_pickup.tres" id="7"]
+[ext_resource type="Resource" path="res://recursos/busqueda/tropa.tres" id="8"]
+
+[resource]
+script = ExtResource("1")
+modelo = ExtResource("2")
+config_carro = ExtResource("3")
+config_policia = ExtResource("4")
+arma_policia = ExtResource("5")
+modelo_tropa = ExtResource("6")
+config_carro_tropa = ExtResource("7")
+config_tropa = ExtResource("8")

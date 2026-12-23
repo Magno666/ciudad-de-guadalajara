@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ConfigDesnivel" format=3]
+
+[ext_resource type="Script" path="res://scripts/fisica/config_desnivel.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+paso_m = 2.0
+max_muestras = 96
+limite_m = 1.6
+alto_lleno_m = 3.0
+alto_cero_m = 14.0
+alto_mueble_m = 3.0
+excluidos = PackedStringArray("estadio_jalisco", "quetzalcoatl")

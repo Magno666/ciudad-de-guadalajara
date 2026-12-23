@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RopaPersonaje" format=3]
+
+[ext_resource type="Script" path="res://scripts/personajes/ropa_personaje.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+variante = "p_hombre"
+camiseta = Color(0.71, 0.19, 0.16, 1)
+short = Color(0.2, 0.25, 0.36, 1)
+tenis = Color(0.92, 0.92, 0.9, 1)
+marino = Color(0.95, 0.95, 0.92, 1)
+tenir_arriba = 1.0
+tenir_abajo = 1.0
+tenir_zapatos = 0.0
+numero = -1
+piel_color = Color(0.69, 0.5, 0.37, 1)
+tenir_piel = 1.0

@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="ConfigSilueta" format=3]
+
+[ext_resource type="Script" path="res://scripts/vista/config_silueta.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+celda_m = 50.0

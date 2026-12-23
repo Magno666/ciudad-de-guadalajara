@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="RutaCarrera" format=3]
+
+[ext_resource type="Script" path="res://scripts/carreras/ruta_carrera.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+nombre = "Arrancón de la Avenida"
+trazo = PackedVector2Array(382.35, 177.04, 369.13, 174.96, 215.86, 179.88, 41.09, 185.97, -118.94, 190.4, -289.05, 196.67, -477.13, 202.53, -640.53, 208.33, -801.91, 214.3, -968.59, 218.98, -1194.79, 224.69, -1355.13, 228.88, -1508.1, 232.99, -1775.27, 241.01, -1960.02, 245.14, -2117.85, 249.39, -2279.33, 253.97, -2465.11, 259.1)
+anchos = PackedFloat32Array(7.2, 7.2, 12.8, 12.8, 12.8, 12.8, 12.8, 12.8, 12.8, 12.8, 12.8, 12.8, 12.8, 12.8, 12.8, 12.8, 12.8, 12.8)
+controles = PackedFloat32Array(316.54, 633.09, 949.63, 1266.18, 1582.72, 1899.26, 2215.81, 2532.35, 2848.9)
+premio_dinero = 800
+premio_seguidores = 15

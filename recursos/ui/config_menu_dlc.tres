@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ConfigMenuDlc" format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/config_menu_dlc.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+modos = PackedStringArray("historias_tapatias", "guerra_pandillas", "zombies")
+prefijo = "Ciudad de Guadalajara: "
+leyenda_mayusculas = true
+columnas = 2
+titulo = "Elige tu historia"

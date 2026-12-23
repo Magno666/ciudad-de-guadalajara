@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ConfigRadio" format=3]
+
+[ext_resource type="Script" path="res://scripts/sonido/config_radio.gd" id="1"]
+[ext_resource type="Resource" path="res://recursos/sonido/radio/estacion_ahogada.tres" id="2"]
+[ext_resource type="Resource" path="res://recursos/sonido/radio/estacion_minerva.tres" id="3"]
+[ext_resource type="Resource" path="res://recursos/sonido/radio/estacion_chapu.tres" id="5"]
+[ext_resource type="Resource" path="res://recursos/sonido/radio/estacion_chismografo.tres" id="6"]
+[ext_resource type="AudioStream" path="res://recursos/sonido/radio/radio_estatica.ogg" id="7"]
+[ext_resource type="Script" path="res://scripts/sonido/estacion_radio.gd" id="8"]
+[ext_resource type="Texture2D" path="res://recursos/ui/radio/la_ahogada.png" id="9"]
+[ext_resource type="Texture2D" path="res://recursos/ui/radio/radio_minerva.png" id="10"]
+[ext_resource type="Texture2D" path="res://recursos/ui/radio/electro_chapu.png" id="12"]
+[ext_resource type="Texture2D" path="res://recursos/ui/radio/chismografo.png" id="13"]
+
+[resource]
+script = ExtResource("1")
+estaciones = Array[ExtResource("8")]([ExtResource("2"), ExtResource("3"), ExtResource("5"), ExtResource("6")])
+estatica = ExtResource("7")
+logos = Array[Texture2D]([ExtResource("9"), ExtResource("10"), ExtResource("12"), ExtResource("13")])

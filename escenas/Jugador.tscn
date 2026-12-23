@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/jugador.gd" id="1"]
+[ext_resource type="Resource" path="res://recursos/config_jugador.tres" id="2"]
+[ext_resource type="Script" path="res://scripts/cuerpo_jugador.gd" id="3"]
+
+[sub_resource type="CapsuleShape3D" id="forma"]
+radius = 0.35
+height = 1.8
+
+[node name="Jugador" type="CharacterBody3D"]
+script = ExtResource("1")
+config = ExtResource("2")
+
+[node name="Colision" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("forma")
+
+[node name="Modelo" type="Node3D" parent="."]
+
+[node name="Cuerpo" type="Node3D" parent="Modelo"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+script = ExtResource("3")
+
+[node name="PivoteCamara" type="Node3D" parent="."]
+
+[node name="Inclinacion" type="Node3D" parent="PivoteCamara"]
+transform = Transform3D(1, 0, 0, 0, 0.9659258, -0.25881904, 0, 0.25881904, 0.9659258, 0, 0, 0)
+
+[node name="Brazo" type="SpringArm3D" parent="PivoteCamara/Inclinacion"]
+spring_length = 4.0
+margin = 0.2
+
+[node name="Camara" type="Camera3D" parent="PivoteCamara/Inclinacion/Brazo"]
+far = 700.0
+near = 0.1
+current = true

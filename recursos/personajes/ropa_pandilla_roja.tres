@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="RopaPersonaje" format=3]
+
+[ext_resource type="Script" path="res://scripts/personajes/ropa_personaje.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+variante = "pandillero"
+camiseta = Color(0.6588, 0.149, 0.1686, 1)
+short = Color(0.1373, 0.149, 0.1804, 1)
+tenis = Color(0.9412, 0.9412, 0.9412, 1)
+marino = Color(0.06667, 0.06667, 0.06667, 1)
+tenir_arriba = 1.0
+tenir_abajo = 0.0
+tenir_zapatos = 0.0
+numero = 13

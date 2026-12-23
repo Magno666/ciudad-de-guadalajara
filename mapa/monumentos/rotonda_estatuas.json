@@ -1,0 +1,345 @@
+{
+ "_nota": "Estatuas de bronce de la plaza de la Rotonda de los Jaliscienses Ilustres. 31 según en.wikipedia (sección Statues) + 4 develadas en noviembre de 2023 (Consuelo Velázquez, Pepe Guízar, Guillermo González Camarena, Luis Manuel Rojas; The Guadalajara Reporter, Milenio). FLANCO (Alcalde = poniente, Hidalgo = sur, Liceo = oriente, Independencia = norte): 'ubicacion' 'confirmada' = el flanco lo da Isabel Juárez Becerra, «Entre esculturas y escultores: la Plaza de los Jaliscienses Ilustres (1953-2015)», Letras Históricas (UdeG, 2018); 'aproximada' = sin fuente, puesta donde hay lugar. El ORDEN dentro de cada flanco es aproximado. Gestos tomados de esa fuente: Rita Pérez (hija en brazos), Agustín de la Rosa (niño al lado), Clemente Aguirre (brazos abiertos, dirigiendo), Silva Romero y Hernández Loza (brazo levantado, discurso), Irene Robledo (mano sobre el continente americano, libro), Matute Remus (planos y libro), Arreola (mano levantada, taburete con libro), Barragán (manzana y andadera), González Luna (libro). Los demás atuendos y gestos están DEDUCIDOS de época y oficio. Hernández Loza mide 1.70-1.75 m (las demás 1.90-2.10). Textos de las placas: recursos/placas/placas.json (mismo id).",
+ "estatuas": [
+  {
+   "id": "ilustre_ignacio_l_vallarta",
+   "nombre": "Ignacio L. Vallarta",
+   "flanco": "poniente",
+   "ubicacion": "confirmada",
+   "atuendo": "levita",
+   "gesto": "libro",
+   "pelo": "corto",
+   "barba": "barba"
+  },
+  {
+   "id": "ilustre_pedro_moreno",
+   "nombre": "Pedro Moreno",
+   "flanco": "poniente",
+   "ubicacion": "confirmada",
+   "atuendo": "uniforme_militar",
+   "gesto": "espada",
+   "pelo": "corto",
+   "robusto": 0.2
+  },
+  {
+   "id": "ilustre_rita_perez_jimenez",
+   "nombre": "Rita Pérez Jiménez",
+   "flanco": "poniente",
+   "ubicacion": "aproximada",
+   "atuendo": "vestido",
+   "pose": "paso",
+   "gesto": "nino_brazos",
+   "pelo": "chongo"
+  },
+  {
+   "id": "ilustre_valentin_gomez_farias",
+   "nombre": "Valentín Gómez Farías",
+   "flanco": "poniente",
+   "ubicacion": "confirmada",
+   "atuendo": "levita",
+   "gesto": "mano_pecho",
+   "pelo": "calvo",
+   "barba": "patillas"
+  },
+  {
+   "id": "ilustre_manuel_lopez_cotilla",
+   "nombre": "Manuel López Cotilla",
+   "flanco": "poniente",
+   "ubicacion": "confirmada",
+   "atuendo": "levita",
+   "gesto": "libro",
+   "pelo": "corto"
+  },
+  {
+   "id": "ilustre_mariano_otero",
+   "nombre": "Mariano Otero",
+   "flanco": "poniente",
+   "ubicacion": "aproximada",
+   "atuendo": "levita",
+   "gesto": "pergamino",
+   "pelo": "corto",
+   "barba": "patillas"
+  },
+  {
+   "id": "ilustre_enrique_diaz_de_leon",
+   "nombre": "Enrique Díaz de León",
+   "flanco": "poniente",
+   "ubicacion": "confirmada",
+   "atuendo": "traje",
+   "gesto": "libro",
+   "pelo": "corto",
+   "barba": "bigote"
+  },
+  {
+   "id": "ilustre_francisco_silva_romero",
+   "nombre": "Francisco Silva Romero",
+   "flanco": "poniente",
+   "ubicacion": "confirmada",
+   "atuendo": "traje",
+   "gesto": "brazo_extendido",
+   "pelo": "corto",
+   "barba": "bigote"
+  },
+  {
+   "id": "ilustre_heliodoro_hernandez_loza",
+   "nombre": "Heliodoro Hernández Loza",
+   "flanco": "poniente",
+   "ubicacion": "confirmada",
+   "atuendo": "traje",
+   "gesto": "brazo_extendido",
+   "pelo": "corto",
+   "alto": 1.75,
+   "robusto": 0.5
+  },
+  {
+   "id": "ilustre_rafael_preciado_hernandez",
+   "nombre": "Rafael Preciado Hernández",
+   "flanco": "poniente",
+   "ubicacion": "confirmada",
+   "atuendo": "traje",
+   "gesto": "libro",
+   "pelo": "calvo"
+  },
+  {
+   "id": "ilustre_manuel_m_dieguez",
+   "nombre": "Manuel M. Diéguez",
+   "flanco": "sur",
+   "ubicacion": "confirmada",
+   "atuendo": "uniforme_militar",
+   "gesto": "mano_cadera",
+   "pelo": "corto",
+   "barba": "bigote",
+   "tocado": "kepi"
+  },
+  {
+   "id": "ilustre_leonardo_oliva",
+   "nombre": "Leonardo Oliva",
+   "flanco": "sur",
+   "ubicacion": "confirmada",
+   "atuendo": "levita",
+   "gesto": "libro",
+   "pelo": "corto",
+   "barba": "barba"
+  },
+  {
+   "id": "ilustre_dr_atl",
+   "nombre": "Gerardo Murillo, Dr. Atl",
+   "flanco": "sur",
+   "ubicacion": "confirmada",
+   "atuendo": "traje",
+   "gesto": "baston",
+   "pelo": "calvo",
+   "barba": "barba"
+  },
+  {
+   "id": "ilustre_maria_izquierdo",
+   "nombre": "María Izquierdo",
+   "flanco": "sur",
+   "ubicacion": "aproximada",
+   "atuendo": "vestido_corto",
+   "gesto": "paleta",
+   "pelo": "chongo"
+  },
+  {
+   "id": "ilustre_efrain_gonzalez_luna",
+   "nombre": "Efraín González Luna",
+   "flanco": "sur",
+   "ubicacion": "confirmada",
+   "atuendo": "traje",
+   "gesto": "libro",
+   "pelo": "corto"
+  },
+  {
+   "id": "ilustre_jose_clemente_orozco",
+   "nombre": "José Clemente Orozco",
+   "flanco": "sur",
+   "ubicacion": "confirmada",
+   "atuendo": "traje",
+   "gesto": "",
+   "pelo": "calvo"
+  },
+  {
+   "id": "ilustre_gabriel_flores_garcia",
+   "nombre": "Gabriel Flores García",
+   "flanco": "sur",
+   "ubicacion": "aproximada",
+   "atuendo": "traje",
+   "gesto": "paleta",
+   "pelo": "rizado"
+  },
+  {
+   "id": "ilustre_marcelino_garcia_barragan",
+   "nombre": "Marcelino García Barragán",
+   "flanco": "sur",
+   "ubicacion": "confirmada",
+   "atuendo": "uniforme_militar",
+   "gesto": "espada",
+   "pelo": "corto",
+   "tocado": "kepi",
+   "robusto": 0.5
+  },
+  {
+   "id": "ilustre_enrique_gonzalez_martinez",
+   "nombre": "Enrique González Martínez",
+   "flanco": "esquina_se",
+   "ubicacion": "confirmada",
+   "atuendo": "traje",
+   "gesto": "libro",
+   "pelo": "calvo",
+   "barba": "bigote"
+  },
+  {
+   "id": "ilustre_agustin_de_la_rosa",
+   "nombre": "Agustín de la Rosa",
+   "flanco": "oriente",
+   "ubicacion": "confirmada",
+   "atuendo": "sotana",
+   "gesto": "nino_lado",
+   "pelo": "calvo"
+  },
+  {
+   "id": "ilustre_agustin_yanez",
+   "nombre": "Agustín Yáñez",
+   "flanco": "oriente",
+   "ubicacion": "confirmada",
+   "atuendo": "traje",
+   "gesto": "libro",
+   "pelo": "corto"
+  },
+  {
+   "id": "ilustre_jose_guadalupe_zuno",
+   "nombre": "José Guadalupe Zuno",
+   "flanco": "oriente",
+   "ubicacion": "confirmada",
+   "atuendo": "traje",
+   "gesto": "mano_pecho",
+   "pelo": "corto",
+   "barba": "bigote"
+  },
+  {
+   "id": "ilustre_luis_barragan",
+   "nombre": "Luis Barragán",
+   "flanco": "oriente",
+   "ubicacion": "confirmada",
+   "atuendo": "traje",
+   "gesto": "andadera",
+   "pelo": "calvo",
+   "robusto": 0.6
+  },
+  {
+   "id": "ilustre_juan_jose_arreola",
+   "nombre": "Juan José Arreola",
+   "flanco": "oriente",
+   "ubicacion": "aproximada",
+   "atuendo": "traje",
+   "gesto": "declama",
+   "pelo": "rizado",
+   "extra": "taburete"
+  },
+  {
+   "id": "ilustre_jorge_matute_remus",
+   "nombre": "Jorge Matute Remus",
+   "flanco": "oriente",
+   "ubicacion": "confirmada",
+   "atuendo": "traje",
+   "gesto": "planos",
+   "pelo": "corto"
+  },
+  {
+   "id": "ilustre_clemente_aguirre",
+   "nombre": "Clemente Aguirre",
+   "flanco": "esquina_ne",
+   "ubicacion": "confirmada",
+   "atuendo": "levita",
+   "gesto": "dirige",
+   "pelo": "corto",
+   "barba": "bigote"
+  },
+  {
+   "id": "ilustre_jacobo_galvez",
+   "nombre": "Jacobo Gálvez",
+   "flanco": "norte",
+   "ubicacion": "confirmada",
+   "atuendo": "levita",
+   "gesto": "pergamino",
+   "pelo": "corto",
+   "barba": "barba"
+  },
+  {
+   "id": "ilustre_luis_perez_verdia",
+   "nombre": "Luis Pérez Verdía",
+   "flanco": "norte",
+   "ubicacion": "confirmada",
+   "atuendo": "levita",
+   "gesto": "libro",
+   "pelo": "corto",
+   "barba": "bigote"
+  },
+  {
+   "id": "ilustre_francisco_rojas_gonzalez",
+   "nombre": "Francisco Rojas González",
+   "flanco": "norte",
+   "ubicacion": "confirmada",
+   "atuendo": "traje",
+   "gesto": "libro",
+   "pelo": "corto"
+  },
+  {
+   "id": "ilustre_irene_robledo_garcia",
+   "nombre": "Irene Robledo García",
+   "flanco": "norte",
+   "ubicacion": "aproximada",
+   "atuendo": "vestido_corto",
+   "gesto": "continente",
+   "pelo": "chongo"
+  },
+  {
+   "id": "ilustre_fray_antonio_alcalde",
+   "nombre": "Fray Antonio Alcalde",
+   "flanco": "norte",
+   "ubicacion": "aproximada",
+   "atuendo": "habito",
+   "gesto": "manos_juntas",
+   "pelo": "calvo",
+   "tocado": "solideo"
+  },
+  {
+   "id": "ilustre_consuelo_velazquez",
+   "nombre": "Consuelo Velázquez",
+   "flanco": "norte",
+   "ubicacion": "aproximada",
+   "atuendo": "vestido_corto",
+   "gesto": "mano_pecho",
+   "pelo": "chongo"
+  },
+  {
+   "id": "ilustre_jose_guizar",
+   "nombre": "José «Pepe» Guízar",
+   "flanco": "norte",
+   "ubicacion": "aproximada",
+   "atuendo": "traje",
+   "gesto": "",
+   "pelo": "corto",
+   "barba": "bigote"
+  },
+  {
+   "id": "ilustre_guillermo_gonzalez_camarena",
+   "nombre": "Guillermo González Camarena",
+   "flanco": "norte",
+   "ubicacion": "aproximada",
+   "atuendo": "traje",
+   "gesto": "libro",
+   "pelo": "corto"
+  },
+  {
+   "id": "ilustre_luis_manuel_rojas",
+   "nombre": "Luis Manuel Rojas",
+   "flanco": "norte",
+   "ubicacion": "aproximada",
+   "atuendo": "traje",
+   "gesto": "pergamino",
+   "pelo": "corto",
+   "barba": "bigote"
+  }
+ ]
+}

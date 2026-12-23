@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="ConfigCarroReal" format=3]
+
+[ext_resource type="Script" path="res://scripts/herramientas/config_carro_real.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+tipo = "pickup"
+archivo = "conquer89.glb"
+masa_kg = 1700.0
+nombre_original = "Conquer '89 Pickup - Low poly model"
+autor = "Daniel Zhabotinsky"
+url = "https://sketchfab.com/3d-models/conquer-89-pickup-low-poly-model-6c48c94be8974dc7a5932f697c0ba68f"
+licencia = "CC-BY-4.0"
+giro_y = -90.0
+largo_m = 5.0
+materiales = {
+"GEN4DR_INTERIOR": "omitir",
+"Numberplates": "placa",
+"RB4_StampedEuro_black": "textura",
+"Riverside88_lights": "textura",
+"UCB_BOTTOM": "textura",
+"UCB_GLASS_CLEAN": "vidrio",
+"body": "pintura"
+}
+omitir = PackedStringArray("interior", "seats", "dashboard", "steering", "doorcard", "engine", "suspension", "hood_inner", "door_inner", "trunk_door_inner")
+ruedas = PackedStringArray("wheel_")
+pintura = Color(0.78, 0.76, 0.7, 1)
