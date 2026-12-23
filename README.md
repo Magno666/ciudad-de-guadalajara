@@ -10,7 +10,11 @@ Hecho por **Producciones Chafas**. Ahí están este juego y los demás proyectos
 
 🎮 **[Juega gratis en el navegador](https://ciudad.produccioneschafas.com)**
 
-![Ciudad de Guadalajara: Historias Tapatías](recursos/ui/titulo.png)
+![Catedral de Guadalajara](capturas/catedral.jpg)
+
+| Centro | Templo Expiatorio | Hospicio Cabañas |
+|---|---|---|
+| ![Centro](capturas/centro.jpg) | ![Expiatorio](capturas/expiatorio.jpg) | ![Cabañas](capturas/cabanas.jpg) |
 
 ## Qué hay aquí
 
